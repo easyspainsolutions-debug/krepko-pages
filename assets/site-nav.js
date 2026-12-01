@@ -181,7 +181,7 @@ window.addEventListener('hashchange', watchButtons);
 document.addEventListener('toggle', function (e) {
 var d = e.target;
 if (!d || d.tagName !== 'DETAILS' || !d.open) return;
-if (d.closest('.home-faq')) return;
+if (d.closest('.home-faq') || d.classList.contains('lang-sw')) return;
 var group = d.closest('.faq__list') || d.parentElement;
 if (!group) return;
 var top = d.getBoundingClientRect().top;
@@ -228,4 +228,37 @@ trigger.removeEventListener('blur', off);
 }
 try { trigger.focus({ preventScroll: true }); } catch (_) {}
 });
+})();
+(function () {
+var sw = document.querySelector('.lang-sw');
+if (!sw) return;
+var btn = sw.querySelector('summary');
+var bar = sw.closest('.topbar');
+var y = 0;
+function close(focus) {
+if (!sw.open) return;
+sw.open = false;
+if (focus && btn) { try { btn.focus({ preventScroll: true }); } catch (_) { btn.focus(); } }
+}
+sw.addEventListener('toggle', function () {
+if (bar) bar.classList.toggle('is-lang-open', sw.open);
+y = window.pageYOffset || 0;
+});
+sw.addEventListener('click', function (e) {
+if (e.target.closest && e.target.closest('.lang-sw__cur')) close(false);
+});
+document.addEventListener(window.PointerEvent ? 'pointerdown' : 'click', function (e) {
+if (sw.open && !sw.contains(e.target)) close(false);
+});
+document.addEventListener('keydown', function (e) {
+if ((e.key !== 'Escape' && e.key !== 'Esc') || !sw.open) return;
+close(!document.querySelector('dialog[open]') && sw.contains(document.activeElement));
+});
+document.addEventListener('focusin', function (e) {
+if (sw.open && !sw.contains(e.target)) close(false);
+});
+window.addEventListener('scroll', function () {
+if (sw.open && Math.abs((window.pageYOffset || 0) - y) > 24) close(false);
+}, { passive: true });
+window.addEventListener('pageshow', function (e) { if (e.persisted) close(false); });
 })();
