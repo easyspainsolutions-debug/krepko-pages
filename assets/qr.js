@@ -1,9 +1,16 @@
 (function () {
 'use strict';
-var box = document.querySelector('.final-cta .desk-alt');
-var btn = document.querySelector('.final-cta a[data-cta="final"]');
-if (!box || !btn || !window.matchMedia) return;
-var wide = window.matchMedia('(min-width: 1024px) and (hover: hover) and (pointer: fine)');
+if (!window.matchMedia) return;
+var FINE = ' and (hover: hover) and (pointer: fine)';
+var spots = [];
+function spot(box, btn, mq, px) {
+if (box && btn) spots.push({ box: box, btn: btn, mq: window.matchMedia(mq + FINE), px: px || 0 });
+}
+spot(document.querySelector('.final-cta .desk-alt'),
+document.querySelector('.final-cta a[data-cta="final"]'), '(min-width: 1024px)');
+var card = document.querySelector('body[data-quiet] .pillar-split[data-svc-layout="rail"] .pillar-doc > .sell-head');
+if (card) spot(card.querySelector('.desk-alt'), card.querySelector('.sell-cta a[href*="wa.me/"]'), '(min-width: 1280px)', 2);
+if (!spots.length) return;
 var ECC = [0, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28];
 var BLOCKS = [0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8];
 function mul(x, y) {
@@ -237,7 +244,7 @@ applyMask(best);
 format(best);
 return m;
 }
-function qrUrl() {
+function qrUrl(btn, box) {
 var u;
 try { u = new URL(btn.getAttribute('href'), location.href); } catch (e) { return null; }
 var text = u.searchParams.get('text') || '';
@@ -262,15 +269,18 @@ var s = n + 2 * q;
 return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + s + ' ' + s +
 '" shape-rendering="crispEdges" focusable="false"><path fill="currentColor" d="' + d + '"/></svg>';
 }
-function draw() {
-if (!wide.matches || box.classList.contains('is-on')) return;
-var url = qrUrl();
-var m = url && qrMatrix(url);
+var drawn = {};
+function draw(sp) {
+var box = sp.box;
+if (!sp.mq.matches || box.classList.contains('is-on')) return;
+var url = qrUrl(sp.btn, box);
+var m = url && (drawn[url] || (drawn[url] = qrMatrix(url)));
 if (!m) return;
 var code = document.createElement('span');
 code.className = 'desk-alt__qr';
 code.setAttribute('aria-hidden', 'true');
 code.innerHTML = svg(m);
+if (sp.px) code.style.setProperty('--qr-side', (m.length + 2) * sp.px + 'px');
 var note = document.createElement('span');
 note.className = 'desk-alt__t';
 note.textContent = box.getAttribute('data-t') || '';
@@ -279,7 +289,10 @@ box.appendChild(note);
 box.hidden = false;
 box.classList.add('is-on');
 }
-draw();
-if (wide.addEventListener) wide.addEventListener('change', draw);
-else if (wide.addListener) wide.addListener(draw);
+spots.forEach(function (sp) {
+var go = function () { draw(sp); };
+go();
+if (sp.mq.addEventListener) sp.mq.addEventListener('change', go);
+else if (sp.mq.addListener) sp.mq.addListener(go);
+});
 })();
