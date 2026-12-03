@@ -105,7 +105,7 @@ for (i = 0; i < e._ts.length; i++) {
 if (e._ts[i] === qs) return 80;
 if (e._ts[i].indexOf(qs) === 0) return 62;
 }
-if (e._title.indexOf(raw) !== -1) return 45;
+if (raw.length >= 4 && e._title.indexOf(raw) !== -1) return 45;
 var lo = raw.replace(/[аяоеєуюіїиыьй]$/, '');
 if (lo !== raw && lo.length >= 3) {
 if (!e._tw) e._tw = e._title.split(/[^0-9a-zа-яіїєґ]+/);

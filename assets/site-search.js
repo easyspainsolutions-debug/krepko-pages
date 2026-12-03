@@ -122,14 +122,18 @@ var qs = stem(raw), i;
 if (e._title.indexOf(raw) === 0) return 120;
 for (i = 0; i < e._ts.length; i++) {
 if (e._ts[i] === qs) return 80;
+}
+for (i = 0; i < e._ts.length; i++) {
 if (e._ts[i].indexOf(qs) === 0) return 62;
 }
-if (e._title.indexOf(raw) !== -1) return 45;
+if (raw.length >= 4 && e._title.indexOf(raw) !== -1) return 58;
+for (i = 0; i < e._ks.length; i++) {
+if (e._ks[i] === qs) return 55;
+}
 for (i = 0; i < e._cs.length; i++) {
 if (e._cs[i].indexOf(qs) === 0) return 32;
 }
 for (i = 0; i < e._ks.length; i++) {
-if (e._ks[i] === qs) return 26;
 if (e._ks[i].indexOf(qs) === 0) return 18;
 }
 for (i = 0; i < e._kcs.length; i++) {
@@ -397,10 +401,25 @@ return r;
 }
 return loading;
 }
+function lockPage() {
+if (!desk.matches || root.hasAttribute('data-search-lock')) return;
+var before = root.clientWidth;
+root.setAttribute('data-search-lock', '');
+var lost = root.clientWidth - before;
+if (lost > 0) {
+root.style.paddingRight = (parseFloat(window.getComputedStyle(root).paddingRight) || 0) + lost + 'px';
+}
+}
+function unlockPage() {
+if (!root.hasAttribute('data-search-lock')) return;
+root.removeAttribute('data-search-lock');
+root.style.paddingRight = '';
+}
 function open(from) {
 trigger = from || null;
 input.value = '';
 dlg.classList.remove('is-shown');
+lockPage();
 place();
 render();
 dlg.showModal();
@@ -411,6 +430,7 @@ try { input.focus({ preventScroll: true }); } catch (e) { input.focus(); }
 setTimeout(function () { input.focus(); }, 50);
 }
 dlg.addEventListener('close', function () {
+unlockPage();
 dlg.classList.remove('is-shown');
 setSearchWa(false);
 });
@@ -464,5 +484,12 @@ open(null);
 });
 function realign() { if (dlg.open) { place(); render(); } }
 window.addEventListener('resize', realign);
+function relock() {
+if (!dlg.open) return;
+if (desk.matches) lockPage(); else unlockPage();
+realign();
+}
+if (desk.addEventListener) desk.addEventListener('change', relock);
+else if (desk.addListener) desk.addListener(relock);
 window.addEventListener('scroll', function () { if (dlg.open && desk.matches) place(); }, { passive: true });
 })();

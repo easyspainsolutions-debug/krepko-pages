@@ -11,23 +11,118 @@ var sync = function () { box.open = !mq.matches; };
 sync();
 if (mq.addEventListener) mq.addEventListener('change', sync);
 }
-var links = document.querySelectorAll('.article-toc a');
-if (!links.length || !('IntersectionObserver' in window)) return;
-var map = {};
+var links = document.querySelectorAll('.article-toc a[href^="#"]');
+if (!links.length) return;
+var map = {}, heads = [];
 links.forEach(function (a) {
-var id = a.getAttribute('href').slice(1);
-(map[id] = map[id] || []).push(a);
+var id = hashId(a.getAttribute('href'));
+if (!map[id]) {
+map[id] = [];
+var h = document.getElementById(id);
+if (h) heads.push(h);
+}
+map[id].push(a);
 });
-var io = new IntersectionObserver(function (entries) {
-entries.forEach(function (e) {
-if (!e.isIntersecting) return;
-links.forEach(function (a) { a.classList.remove('is-on'); });
-(map[e.target.id] || []).forEach(function (a) { a.classList.add('is-on'); });
+if (!heads.length) return;
+heads.sort(function (a, b) {
+return a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1;
 });
-}, { rootMargin: '-170px 0px -70% 0px' });
-document.querySelectorAll('.article-body h2[id]').forEach(function (h) {
-io.observe(h);
+var TOL = 24, line = 0, current = null;
+var lock = null, lockHard = false, userMoved = false, queued = false;
+var root = document.scrollingElement || document.documentElement;
+function measure() {
+var pad = parseFloat(getComputedStyle(root).scrollPaddingTop) || 0;
+var mar = parseFloat(getComputedStyle(heads[0]).scrollMarginTop) || 0;
+if (!pad && !mar) {
+var bar = document.querySelector('.site-nav, header');
+mar = bar ? bar.getBoundingClientRect().height : 0;
+}
+line = pad + mar;
+}
+function setActive(id) {
+if (id === current) return;
+if (current) (map[current] || []).forEach(function (a) {
+a.classList.remove('is-on');
+a.removeAttribute('aria-current');
 });
+current = id;
+if (id) (map[id] || []).forEach(function (a) {
+a.classList.add('is-on');
+a.setAttribute('aria-current', 'location');
+});
+}
+function byPosition() {
+var vh = window.innerHeight, id = null;
+for (var i = 0; i < heads.length; i++) {
+if (heads[i].getBoundingClientRect().top <= line + TOL) id = heads[i].id;
+else break;
+}
+if (root.scrollTop + vh >= root.scrollHeight - 2) {
+var last = heads[heads.length - 1], r = last.getBoundingClientRect();
+if (r.top < vh && r.bottom > 0) id = last.id;
+}
+return id;
+}
+function update() {
+queued = false;
+if (lock && !lockHard) {
+var h = document.getElementById(lock);
+var t = h ? h.getBoundingClientRect().top : -1e9;
+var atEnd = root.scrollTop + window.innerHeight >= root.scrollHeight - 2;
+if (!(Math.abs(t - line) <= TOL || (atEnd && t >= 0 && t < window.innerHeight))) lock = null;
+}
+setActive(lock || byPosition());
+}
+function schedule() {
+if (queued) return;
+queued = true;
+window.requestAnimationFrame(update);
+}
+document.addEventListener('click', function (e) {
+if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+var a = e.target.closest && e.target.closest('.article-toc a[href^="#"]');
+if (!a) return;
+var id = hashId(a.getAttribute('href'));
+if (!map[id] || !document.getElementById(id)) return;
+lock = id; lockHard = true; userMoved = false;
+setActive(id);
+});
+['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (type) {
+window.addEventListener(type, function () { if (lock) userMoved = true; },
+{ passive: true, capture: true });
+});
+window.addEventListener('scroll', function () {
+if (lock && lockHard && userMoved) lock = null;
+schedule();
+}, { passive: true });
+function fromAddress() {
+var id = hashId(location.hash);
+if (id && id === lock) return;
+lock = id && map[id] ? id : null;
+lockHard = false;
+schedule();
+}
+window.addEventListener('hashchange', fromAddress);
+window.addEventListener('popstate', fromAddress);
+window.addEventListener('resize', function () { measure(); schedule(); }, { passive: true });
+window.addEventListener('load', schedule);
+function navType() {
+try {
+var n = performance.getEntriesByType('navigation')[0];
+if (n && n.type) return n.type;
+} catch (e) {}
+return 'navigate';
+}
+measure();
+var first = hashId(location.hash);
+if (first && map[first] && document.getElementById(first) && navType() === 'navigate') {
+lock = first; lockHard = true; userMoved = false;
+} else if (location.hash) fromAddress();
+update();
+}
+function hashId(h) {
+h = (h || '').replace(/^#/, '');
+try { return decodeURIComponent(h); } catch (e) { return h; }
 }
 function more() {
 var nav = document.getElementById('cat-nav');
