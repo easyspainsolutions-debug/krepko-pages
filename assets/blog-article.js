@@ -134,13 +134,7 @@ if (typeof ARTICLES === 'undefined') return;
 var slug = location.pathname.replace(/\/$/, '').split('/').pop().replace('.html', '');
 var cur = ARTICLES.find(function (a) { return a.slug === slug; });
 if (!cur) return;
-var pool = ARTICLES.filter(function (a) { return a.cat === cur.cat && a.slug !== slug; });
-if (pool.length < 3) {
-pool = pool.concat(ARTICLES.filter(function (a) {
-return a.cat !== cur.cat && a.slug !== slug;
-}));
-}
-var rel = pool.slice(0, 3);
+var rel = related(cur, 3);
 if (!navReady) {
 nav.className = 'article-topics';
 nav.innerHTML = '<span class="article-topics__label">Темы блога</span>' +
@@ -156,15 +150,78 @@ var tags = a.tag.split('·').map(function (t) {
 return '<span class="blog-card__tag">' + t.trim() + '</span>';
 }).join('');
 return '<a class="blog-card" data-cat="' + a.cat + '" href="/blog/' + a.slug + '/">' +
-'<span class="blog-card__top"></span>' +
 '<span class="blog-card__body">' +
-'<span class="blog-card__kicker">Блог&nbsp;· ' + (CATS[a.cat] || '') + '</span>' +
 '<span class="blog-card__tags">' + tags + '</span>' +
 '<span class="blog-card__title">' + a.title + '</span>' +
 '<span class="blog-card__date">~' + a.time + ' мин чтения</span>' +
 '</span></a>';
 }).join('');
 box.insertAdjacentHTML('beforebegin', '<h2 class="article-more__h">Читайте также</h2>');
+}
+function tagParts(a) {
+var out = {};
+String(a.tag || '').split('·').forEach(function (t) {
+t = t.trim();
+if (t) out[t] = true;
+});
+return out;
+}
+var L = 'a-z0-9а-яёіїєґ';
+var UA_WORD = new RegExp('(?:^|[^' + L + '])(?:дії|дію|дією|дия)(?![' + L + '])');
+var RU_WORD = new RegExp('(?:^|[^' + L + '])(?:рф(?![' + L + '])|росі|rusia|russia)');
+function country(a) {
+var slug = String(a.slug || '').toLowerCase();
+var text = (slug + ' ' + (a.title || '') + ' ' + (a.tag || '')).toLowerCase();
+var ua = /украин|україн|пфу|дія|ukrain|ucrani/.test(text) || UA_WORD.test(text) ||
+/временн\S*\s+защит/.test(text);
+var ru = /росси/.test(text) || RU_WORD.test(text) || slug.indexOf('rossi') >= 0;
+if (ua && ru) return 'both';
+return ua ? 'ua' : ru ? 'ru' : null;
+}
+function side(c) { return c === 'both' ? null : c; }
+var SLUG_STOP = ('v iz na dlya po o ot s u i k za do bez ili kak chto esli pod cherez ' +
+'gde ne net de la el en y drugoy kazhdye goda let delat').split(' ');
+function slugStems(a) {
+var out = [];
+String(a.slug || '').toLowerCase().split('-').forEach(function (w) {
+if (!w || /^\d+$/.test(w) || SLUG_STOP.indexOf(w) >= 0 ||
+w.indexOf('ispan') === 0 || w.indexOf('dokument') === 0) return;
+var stem = w.slice(0, 5);
+if (out.indexOf(stem) < 0) out.push(stem);
+});
+return out;
+}
+function stemsMatch(a, b) {
+return a === b || (a.length === 4 && b.indexOf(a) === 0) ||
+(b.length === 4 && a.indexOf(b) === 0);
+}
+function sharedStems(a, b) {
+var left = a.filter(function (x) { return b.some(function (y) { return stemsMatch(x, y); }); });
+var right = b.filter(function (y) { return a.some(function (x) { return stemsMatch(x, y); }); });
+return Math.min(left.length, right.length, 3);
+}
+function related(cur, n) {
+var idx = ARTICLES.indexOf(cur), total = ARTICLES.length;
+var parts = tagParts(cur), own = side(country(cur)), stems = slugStems(cur), scored = [];
+ARTICLES.forEach(function (a, i) {
+if (i === idx || a.slug === cur.slug) return;
+var c = country(a);
+if (own && c && c !== own) return;
+var tp = tagParts(a), score = a.cat === cur.cat ? 1 : 0;
+Object.keys(parts).forEach(function (t) { if (tp[t]) score += 2; });
+score += 2 * sharedStems(stems, slugStems(a));
+scored.push({ a: a, c: side(c), score: score, dist: ((i - idx) % total + total) % total });
+});
+scored.sort(function (x, y) { return y.score - x.score || x.dist - y.dist; });
+var out = [], seen = own, slugs = {};
+for (var k = 0; k < scored.length && out.length < n; k++) {
+var s = scored[k];
+if (slugs[s.a.slug] || (s.c && seen && s.c !== seen)) continue;
+slugs[s.a.slug] = true;
+seen = seen || s.c;
+out.push(s.a);
+}
+return out;
 }
 function init() {
 toc();

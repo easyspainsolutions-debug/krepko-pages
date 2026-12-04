@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="/assets/module-process.css?v=196c0e75e4">
 <script src="/assets/site-nav.js?v=99030b9ac8" defer></script>
   <script src="/assets/cursor.js?v=bf0d6e8b67" defer></script>
-  <link rel="stylesheet" href="/assets/blog-grid.css?v=ab6a733ac8">
+  <link rel="stylesheet" href="/assets/blog-grid.css?v=7cf1e16904">
   <link rel="stylesheet" href="/assets/krepko-base.css?v=4f15a801f8">
   <link rel="stylesheet" href="/assets/cookie-consent.css?v=606d9f4677">
   <script src="/assets/cookie-consent.js?v=8b99c2e09e" defer></script>
@@ -32,7 +32,7 @@
   <link rel="stylesheet" href="/assets/desktop.css?v=8b8743c64a" media="(min-width: 900px)">
   <meta name="yandex-verification" content="b4ef32829d6a1b94">
   <title>Документи й життя в Іспанії — блог | Krepko</title>
-  <meta name="description" content="Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами; частина статей — російською.">
+  <meta name="description" content="Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами.">
   <meta name="keywords" content="блог про Іспанію українською, документи з України в Іспанії, посвідка на проживання в Іспанії, нотаріус в Іспанії українською, українці в Іспанії">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="language" content="Ukrainian">
@@ -46,7 +46,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://krepko.es/uk/blog/">
   <meta property="og:title" content="Блог Krepko — документи й життя в Іспанії українською">
-  <meta property="og:description" content="Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами; частина статей — російською.">
+  <meta property="og:description" content="Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами.">
   <meta property="og:locale" content="uk_UA">
     <meta property="og:image" content="https://krepko.es/og-image-uk.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Krepko — нотаріус, посвідка, документи в Іспанії">
   <meta property="og:site_name" content="Krepko">
@@ -68,275 +68,8 @@
       padding: 0  20px 0;
     }
 
-    .card {
-      width: 100%;
-      max-width: 480px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .back-link {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      color: #6B6B6B;
-      text-decoration: none;
-      font-size: 13px;
-      margin-bottom: 4px;
-      transition: color 0.15s;
-    }
-    .back-link:hover { color: #C75B39; }
-
-    .avatar {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      background: #F5F0EB;
-      border: 2px solid #C75B39;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-      font-weight: 900;
-      color: #C75B39;
-      letter-spacing: -1px;
-      margin-bottom: 2px;
-    }
-
-    .name {
-      font-size: 18px;
-      font-weight: 700;
-      color: #2D2D2D;
-      text-align: center;
-    }
-
-    .sub {
-      font-size: 12px;
-      color: #4A4A4A;
-      text-align: center;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-
-    .blog-eyebrow {
-      width: 100%;
-      display: block;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.18em;
-      color: #C75B39;
-      text-transform: uppercase;
-      margin: 8px 0 8px;
-    }
-    .blog-heading {
-      width: 100%;
-      font-size: 26px;
-      font-weight: 800;
-      color: #2D2D2D;
-      text-align: left;
-      padding: 0 0 2px;
-      letter-spacing: -0.4px;
-      line-height: 1.2;
-    }
-    .blog-heading .accent { color: #C75B39; }
-
-    .blog-sub {
-      width: 100%;
-      font-size: 14px;
-      color: #4A4A4A;
-      text-align: left;
-      margin-bottom: 6px;
-      line-height: 1.55;
-    }
-    .blog-sub strong { color: #2D2D2D; }
-
-    .article-card {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      width: 100%;
-      padding: 16px 18px;
-      border-radius: 11px;
-      text-decoration: none;
-      border: 1px solid #E8DFD1;
-      background: #F5F0EB;
-      color: #2D2D2D;
-      transition: background 0.15s, border-color 0.15s, transform 0.12s, box-shadow 0.15s;
-    }
-    .article-card:hover {
-      background: #F5F0EB;
-      border-color: rgba(199, 91, 57, 0.45);
-      box-shadow: 0 0 14px rgba(199, 91, 57, 0.12);
-      transform: translateX(3px);
-    }
-
-    .article-tag {
-      font-size: 10px;
-      font-weight: 700;
-      color: #C75B39;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-    .article-tag .tag-icon { width: 13px; height: 13px; flex-shrink: 0; }
-
-    .article-title {
-      font-size: 15px;
-      font-weight: 700;
-      color: #2D2D2D;
-      line-height: 1.35;
-    }
-
-    .article-desc {
-      font-size: 13px;
-      color: #6B6B6B;
-      line-height: 1.5;
-    }
-
-    .article-meta {
-      font-size: 11px;
-      color: #E8DFD1;
-      margin-top: 2px;
-    }
-
-    .filter-bar {
-      width: 100%;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 4px;
-    }
-    .filter-btn {
-      padding: 6px 12px;
-      border-radius: 20px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      border: 1px solid #E8DFD1;
-      background: #F5F0EB;
-      color: #6B6B6B;
-      transition: background 0.15s, color 0.15s, border-color 0.15s;
-    }
-    .filter-btn:hover { color: #C75B39; border-color: #C75B39; }
-    .filter-btn.active { background: #C75B39; border-color: #C75B39; color: #FFFBF7; }
-    .filter-btn .cnt { font-size: 10px; opacity: 0.7; margin-left: 2px; }
-
-    .article-card.hidden { display: none; }
-
-    .divider {
-      width: 100%;
-      height: 1px;
-      background: #EFE7DA;
-      margin: 2px 0;
-    }
-
-    .cta-block {
-      width: 100%;
-      background: #F5F0EB;
-      border: 1px solid #E8DFD1;
-      border-radius: 11px;
-      padding: 16px 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-top: 4px;
-    }
-
-    .cta-block-title {
-      font-size: 14px;
-      font-weight: 700;
-      color: #2D2D2D;
-    }
-
-    .cta-block-sub {
-      font-size: 13px;
-      color: #6B6B6B;
-      line-height: 1.5;
-      margin-top: -4px;
-    }
-
-    
-    .article-card--featured {
-      background: linear-gradient(180deg, rgba(199, 91, 57, 0.10) 0%, #F5F0EB 60%);
-      border: 1px solid rgba(199, 91, 57, 0.40);
-      border-top: 2px solid rgba(199, 91, 57, 0.65);
-      box-shadow: 0 0 18px rgba(199, 91, 57, 0.10);
-    }
-    .article-card--featured:hover {
-      border-color: #C75B39;
-      box-shadow: 0 0 22px rgba(199, 91, 57, 0.20);
-    }
-    .article-card--featured .article-tag {
-      color: #C75B39;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-    }
-    .article-card--featured .article-meta {
-      color: #C75B39;
-      font-weight: 700;
-    }
-
-    
-    .article-card--suggest {
-      background: rgba(199, 91, 57, 0.06);
-      border: 1px dashed rgba(199, 91, 57, 0.45);
-    }
-    .article-card--suggest:hover {
-      background: rgba(199, 91, 57, 0.12);
-      border-color: #C75B39;
-    }
-    .article-card--suggest .article-tag {
-      color: #C75B39;
-      font-weight: 700;
-    }
-    .article-card--suggest .article-title {
-      color: #2D2D2D;
-    }
-
-    .btn {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      width: 100%;
-      padding: 13px 16px;
-      border-radius: 11px;
-      text-decoration: none;
-      transition: background 0.15s, transform 0.12s;
-      border: 1px solid #E8DFD1;
-      background: #C75B39;
-      color: #FFFBF7;
-    }
-    .btn:hover { background: #B04E2F; transform: translateX(3px); }
-
-    .btn-icon { font-size: 18px; flex-shrink: 0; }
-    .btn-icon svg { width: 20px; height: 20px; display: block; }
-    .btn-title { font-size: 14px; font-weight: 700; }
-
-    
     @media (max-width: 719px) {
       body { padding: 0 16px 0; }
-      .blog-heading { font-size: 22px; letter-spacing: -0.3px; line-height: 1.2; margin-bottom: 6px; }
-      .blog-sub { font-size: 13px; line-height: 1.5; margin-bottom: 14px; }
-      .article-card { padding: 13px 14px; gap: 5px; border-radius: 10px; }
-      .article-title { font-size: 14px; line-height: 1.3; }
-      .article-desc { font-size: 12.5px; line-height: 1.45; }
-      .article-meta { font-size: 11px; gap: 6px; }
-      .article-tag { font-size: 9.5px; padding: 2px 7px; }
-      .filter-btn { padding: 5px 10px; font-size: 11.5px; }
-      .article-card--featured { padding: 14px 14px; }
-      .article-card--suggest { padding: 12px 13px; }
-      .cta-block { padding: 14px 14px; gap: 8px; }
-      .cta-block-title { font-size: 16px; }
-      .cta-block-sub { font-size: 12.5px; line-height: 1.45; }
-      .btn { padding: 11px 14px; gap: 8px; }
-      .btn-title { font-size: 13px; }
-      .btn-icon svg { width: 18px; height: 18px; }
     }
     h2.blog-grid__sep { grid-column: 1 / -1; margin: var(--space-4) 0 0; font-family: var(--k-font-text); font-size: var(--k-fs-body); font-weight: var(--k-w-strong); line-height: var(--k-lh-ui); letter-spacing: 0; color: var(--k-heading); }
     h2.blog-grid__sep:first-child { margin-top: 0; }
@@ -347,8 +80,8 @@
 <link rel="stylesheet" href="/assets/site-search.css?v=58e21e23c8">
   <link rel="stylesheet" href="/assets/cursor.css?v=ab607cd5b4">
 <script src="/assets/site-search.js?v=fb3f47eb27" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://krepko.es/uk/blog/","dateModified":"2026-11-24","inLanguage":"uk","isPartOf":{"@type":"WebSite","name":"Krepko","url":"https://krepko.es/"},"name":"Документи й життя в Іспанії — блог | Krepko","description":"Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами; частина статей — російською."}</script>
-<link rel="stylesheet" href="/assets/sticky-cta.css?v=1b625a8155">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://krepko.es/uk/blog/","dateModified":"2026-12-04","inLanguage":"uk","isPartOf":{"@type":"WebSite","name":"Krepko","url":"https://krepko.es/"},"name":"Документи й життя в Іспанії — блог | Krepko","description":"Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами."}</script>
+<link rel="stylesheet" href="/assets/sticky-cta.css?v=087973c3aa">
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&amp;display=swap" rel="stylesheet" data-theme-fonts>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&amp;text=Krepko&amp;display=swap" rel="stylesheet" data-theme-fonts>
 <link rel="stylesheet" href="/assets/theme-b.css?v=fff524b38f" data-theme-skin>
@@ -522,7 +255,7 @@
 
     <div class="blog-head">
       <h1 class="blog-head__h1">Життя в Іспанії: як усе влаштовано</h1>
-      <p class="blog-head__dek">Розбираємо процедури, через які зазвичай втрачають час і гроші: документи, посвідка на проживання, банки, податки. Пишемо за першоджерелами. Частина статей уже є українською, решта — російською.</p>
+      <p class="blog-head__dek">Розбираємо процедури, через які зазвичай втрачають час і гроші: документи, посвідка на проживання, банки, податки. Пишемо за першоджерелами.</p>
     </div>
 
         <div class="blog-layout">
@@ -530,961 +263,135 @@
         <span class="blog-filter__label">Теми</span><button class="blog-filter__pill is-on" data-filter="all">Усі теми</button><button class="blog-filter__pill" data-filter="vnzh">Посвідка та статус</button><button class="blog-filter__pill" data-filter="docs">Документи</button><button class="blog-filter__pill" data-filter="finance">Гроші</button><button class="blog-filter__pill" data-filter="work">Робота</button><button class="blog-filter__pill" data-filter="life">Життя тут</button><button class="blog-filter__pill" data-filter="social">Соціальні питання</button></div>
 
       <div class="blog-grid">
-      <a class="blog-card" data-cat="finance" href="/uk/blog/modelo-210-pustaya-kvartira-nerezident/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">Нерухомість</span></span>
-          <h2 class="blog-card__title">Квартира в Іспанії порожня, а ви не резидент: Modelo 210 до 31 грудня</h2>
-          <span class="blog-card__desc">Податок нерезидента за порожню квартиру в Іспанії: хто подає Modelo 210, а хто IRPF, 1,1 % або 2 % кадастрової вартості, ставки 19 і 24 %, строк за 2025 рік.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/apostil-na-ukrainskiy-dokument-iz-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Апостиль на український документ, якщо ви в Іспанії: яке відомство його ставить</h2>
-          <span class="blog-card__desc">Хто в Україні ставить апостиль: Мін’юст, МОН, МВС чи МЗС. Оригінал чи копія, що робити з радянським бланком і як отримати апостиль, перебуваючи в Іспанії.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/apostil-na-ispanskiy-dokument-dlya-ukrainy/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Апостиль на іспанський документ для України: хто ставить і куди подати</h2>
-          <span class="blog-card__desc">Хто в Іспанії ставить апостиль на свідоцтво про народження, довіреність або довідку про несудимість для України, як перевірити його онлайн і що з перекладом.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="life" href="/uk/blog/mashina-na-ukrainskih-nomerah-v-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Життя тут</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Транспорт</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Машина на українських номерах в Іспанії: скільки їздити і коли ставити на облік</h2>
-          <span class="blog-card__desc">Скільки можна їздити на українських номерах в Іспанії, як поставити машину на іспанський облік і коли належить звільнення від податку на реєстрацію.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/vnzh-rodstvenniku-grazhdanina-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Посвідка на проживання батькам, дітям і партнеру громадянина Іспанії у 2026 році</h2>
-          <span class="blog-card__desc">Кому з сім’ї громадянина Іспанії належить посвідка на 5 років: діти до 26 років, батьки на утриманні, партнер. Як довести утримання, де подавати, строки, збори.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/dohod-dlya-vossoedineniya-semi-2026/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Скільки грошей потрібно для возз’єднання сім’ї в Іспанії у 2026 році</h2>
-          <span class="blog-card__desc">Дохід для возз’єднання сім’ї в Іспанії у 2026 році: IPREM 600 €, 900 € на місяць на двох і +300 € на кожного наступного, що зараховують і чим це довести.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="work" href="/uk/blog/sa-ili-sl-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Робота</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Бізнес</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">SA чи SL в Іспанії: капітал, відповідальність і що обрати іноземцю</h2>
-          <span class="blog-card__desc">Чим іспанська SA відрізняється від SL: капітал 60 000 € проти 1 €, акції та частки, передача часток у нотаріуса, кроки заснування. Що обрати малому бізнесу.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/prodlenie-padrona-kazhdye-2-goda/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Прописка</span></span>
-          <h2 class="blog-card__title">Продовження прописки кожні 2 роки: кого стосується і що буде, якщо пропустити</h2>
-          <span class="blog-card__desc">Кому з іноземців продовжувати падрон раз на два роки, як рахують строк, що таке baja por caducidad і що робити, якщо прописку вже зняли.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/kak-otozvat-doverennost/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Як відкликати довіреність, якщо ви живете в Іспанії: іспанську та українську</h2>
-          <span class="blog-card__desc">Іспанську довіреність відкликають у нотаріуса, українську з Іспанії — через консула та Єдиний реєстр довіреностей. Кого повідомити і чим небезпечно змовчати.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/razvod-v-ukraine-zhivya-v-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Як розлучитися в Україні, живучи в Іспанії: ДРАЦС, суд і довіреність</h2>
-          <span class="blog-card__desc">Розлучення в Україні без поїздки: коли досить ДРАЦС, коли потрібен суд, що підписати в іспанського нотаріуса, апостиль, переклад і який документ ви отримаєте.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/svidetelstvo-o-razvode-ukraina-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Свідоцтво про розірвання шлюбу з України, не виїжджаючи з Іспанії: який документ замовити і що прийме Registro Civil</h2>
-          <span class="blog-card__desc">Розлучення в ДРАЦС чи через суд дає різні документи. Що замовити в Україні з Іспанії, що просить Registro Civil для нового шлюбу, апостиль і переклад.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/propiska-rebenka-soglasie-vtorogo-roditelya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Прописка дитини, коли другий із батьків в Україні: яка згода потрібна</h2>
-          <span class="blog-card__desc">Дитину прописують за згодою обох батьків. Що просять мерії Аліканте й Валенсії та як оформити згоду з України з апостилем або в нотаріуса в Іспанії.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/spravka-o-dohodah-ukraina-dlya-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Довідка про доходи з України для Іспанії: яку замовити і куди</h2>
-          <span class="blog-card__desc">Відомості податкової, ОК-5, ОК-7, довідка про пенсію чи з роботи: який український документ про доходи потрібен для посвідки, банку й податкової в Іспанії.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/diplom-iz-ukrainy-dlya-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span><span class="blog-card__tag">Освіта</span></span>
-          <h2 class="blog-card__title">Український диплом в Іспанії: апостиль, переклад, омологація або еквіваленція</h2>
-          <span class="blog-card__desc">Український вишівський диплом в Іспанії: омологація чи еквіваленція за RD 889/2022, апостиль МОН на диплом і додаток, присяжний переклад, подання і збір.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="social" href="/uk/blog/omologaciya-attestata-ukraina-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Соціальні питання</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Освіта</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Омологація українського атестата в Іспанії: як подати і що дає volante</h2>
-          <span class="blog-card__desc">Український атестат в Іспанії: норма RD 104/1988, апостиль МОН і переклад, збір 079 — 49,76 €, volante на 6 місяців, щоб вступати до рішення.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/arraigo-socioformativo/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Arraigo</span><span class="blog-card__tag">Навчання</span></span>
-          <h2 class="blog-card__title">Arraigo socioformativo: посвідка через навчання і які курси підходять</h2>
-          <span class="blog-card__desc">Arraigo socioformativo за RD 1155/2024: два роки в Іспанії, які курси зараховують, робота до 30 годин, продовження, перехід на іншу посвідку, тимчасовий захист.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/poteryal-tie-chto-delat/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Документи</span></span>
-          <h2 class="blog-card__title">Втратили TIE або її вкрали: дублікат і чи можна виїхати з Іспанії без картки</h2>
-          <span class="blog-card__desc">Втратили TIE або її вкрали: заява до поліції, дублікат за формою EX-17, збір 790-012 і autorización de regreso, щоб виїхати й повернутися без картки.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/vossoedinenie-s-roditelyami-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Як перевезти батьків до Іспанії: возз’єднання з ascendientes</h2>
-          <span class="blog-card__desc">Возз’єднання з батьками в Іспанії: потрібна посвідка larga duración, батькам 65+, утримання, дохід від 900 € на місяць. Тимчасовий захист і батьки іспанця.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="finance" href="/uk/blog/rezhim-bekhema-dlya-kochevnika/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">Віддалена робота</span></span>
-          <h2 class="blog-card__title">Режим Бекхема для цифрового кочівника: 24 % і 6 місяців на Modelo 149</h2>
-          <span class="blog-card__desc">Чи може цифровий кочівник перейти на режим Бекхема: умови ст. 93 LIRPF, строк 6 місяців на Modelo 149, ставки 24 % і 47 %, декларація Modelo 151.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="work" href="/uk/blog/kupit-gotovuyu-sl-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Робота</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Бізнес</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Готова SL (sociedad preconstituida): що перевірити до підписання в нотаріуса</h2>
-          <span class="blog-card__desc">Купівля готової SL в Іспанії: передача часток у нотаріуса, згода учасників, довідки про відсутність боргів, бенефіціар, зміна адміністратора і NIE покупця.</span>
-          <span class="blog-card__date">24 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/notarialnyy-perevod-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Нотаріальний переклад іспанською: де його приймуть в Іспанії та що подати замість нього</h2>
-          <span class="blog-card__desc">Українського нотаріального перекладу немає в переліку міграційної служби, не бере його й Registro Civil. Де він підходить і як отримати присяжний переклад.</span>
-          <span class="blog-card__date">20 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/konsulstvo-ili-notarius-dokumenty-dlya-ukrainy/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Консульство чи іспанський нотаріус: де оформити документ для України, якщо ви в Іспанії</h2>
-          <span class="blog-card__desc">Довіреність, згода чи заява для України з Іспанії: коли вистачає іспанського нотаріуса з апостилем, коли потрібен консул і чого не зробить ніхто.</span>
-          <span class="blog-card__date">20 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-na-bankovskiy-schet-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Фінанси</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Як іспанський банк перевіряє довіреність на рахунок і що до неї вписати</h2>
-          <span class="blog-card__desc">Довіреність на банківський рахунок в Іспанії: які повноваження шукає банк, як іде перевірка (bastanteo), іноземна довіреність з апостилем, закриття рахунку.</span>
-          <span class="blog-card__date">20 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/vybory-29-noyabrya-vremennaya-zashita/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span>
-          <h2 class="blog-card__title">Вибори 29 листопада й тимчасовий захист: які правила змінює лише ЄС, а які — Іспанія</h2>
-          <span class="blog-card__desc">Вибори 29 листопада 2026 і тимчасовий захист: строк до 4 березня 2028 змінює лише Рада ЄС, картки TIE — наказ МВС, перехід на посвідку — декрет та інструкція.</span>
-          <span class="blog-card__date">18 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/ccse-dele-2027-ekzameny-na-grazhdanstvo/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Громадянство</span><span class="blog-card__tag">Іспити</span></span>
-          <h2 class="blog-card__title">Іспити на громадянство Іспанії у 2027 році: дати CCSE і DELE A2 та як записатися</h2>
-          <span class="blog-card__desc">Іспити на громадянство Іспанії 2027: дати CCSE і DELE A2, запис на DELE з 18 листопада, на CCSE з 23 листопада 2026, хто звільнений, коли замовляти документи.</span>
-          <span class="blog-card__date">18 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Спадщина</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Спадщина в Іспанії, якщо спадкоємець живе за кордоном: що оформити і в які строки</h2>
-          <span class="blog-card__desc">Спадщина в Іспанії, якщо спадкоємець живе за кордоном: NIE, довіреність з апостилем і перекладом, документи щодо померлого й шість місяців на податок.</span>
-          <span class="blog-card__date">18 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/soglasie-supruga-na-prodazhu-v-ukraine/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Згода другого з подружжя на продаж нерухомості в Україні: як оформити в Іспанії</h2>
-          <span class="blog-card__desc">Згода другого з подружжя на продаж квартири в Україні з Іспанії: з кінця травня 2026 року — лише нотаріально посвідчена. Коли не потрібна, що вписати, апостиль.</span>
-          <span class="blog-card__date">18 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/nasledstvo-v-ukraine-iz-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Спадщина</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Як прийняти спадщину в Україні, живучи в Іспанії</h2>
-          <span class="blog-card__desc">Спадщина в Україні з Іспанії: шість місяців на заяву, чому її не подають за довіреністю, як підписати в іспанського нотаріуса й надіслати в Україну.</span>
-          <span class="blog-card__date">18 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/kak-poluchit-spravku-o-peresechenii-granicy/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Довідка про перетин кордону України: як отримати з Іспанії, якщо в паспорті немає штампа</h2>
-          <span class="blog-card__desc">Довідка ДПСУ про перетин кордону: самостійно й безкоштовно (до 30 календарних днів) або через адвоката (на практиці 5–20 робочих днів). Апостиль не ставлять.</span>
-          <span class="blog-card__date">18 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/net-shtampa-v-pasporte-ukraina/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span><span class="blog-card__tag">Тимчасовий захист</span></span>
-          <h2 class="blog-card__title">Немає штампа про виїзд у паспорті: як підтвердити перетин кордону з Іспанії</h2>
-          <span class="blog-card__desc">Громадянам України штамп про виїзд ставлять лише на прохання, з 2026 року не штампує й Шенген (EES). Заднім числом штамп не ставлять, залишається довідка ДПСУ.</span>
-          <span class="blog-card__date">18 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="social" href="/uk/blog/soglasie-na-vyezd-rebenka-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Соціальні питання</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Згода на виїзд дитини: чому поліція Іспанії її не видає</h2>
-          <span class="blog-card__desc">Поліцейський дозвіл на виїзд дають лише громадянам Іспанії. Для української чи російської дитини — нотаріальний шлях: коли згода потрібна і як її оформити.</span>
-          <span class="blog-card__date">18 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/identifikaciya-pensionerov-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span></span>
-          <h2 class="blog-card__title">Ідентифікація пенсіонера для ПФУ: як пройти з Іспанії до 31 грудня</h2>
-          <span class="blog-card__desc">Щорічна ідентифікація в ПФУ до 31 грудня: Дія.Підпис за 15 хв, відеодзвінок із фондом або консульство. Покроково з Іспанії — і що робити, якщо строк пропущено.</span>
-          <span class="blog-card__date">18 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/prodlenie-certificado-digital/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span>
-          <h2 class="blog-card__title">Як продовжити certificado digital FNMT онлайн і що робити, якщо вже не можна</h2>
-          <span class="blog-card__desc">Як продовжити електронний підпис FNMT (certificado digital) онлайн: останні 60 днів строку, лише один раз, три кроки. Що робити, якщо онлайн уже не можна.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/mezhdunarodnoe-voditelskoe-udostoverenie/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Транспорт</span></span>
-          <h2 class="blog-card__title">Міжнародне посвідчення водія в Іспанії: кому його видають і де воно потрібне</h2>
-          <span class="blog-card__desc">Міжнародне посвідчення водія в Іспанії: кому його видає DGT, скільки воно коштує й діє, де вистачає іспанських прав і що робити з українськими.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/srok-deystviya-spravok-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Реєстрація</span></span>
-          <h2 class="blog-card__title">Довідка «не старше 3 місяців»: хто в Іспанії встановлює цей строк</h2>
-          <span class="blog-card__desc">Скільки діє довідка про прописку (certificado de empadronamiento): за законом строку немає. Хто вимагає «не старше 3 місяців» і коли довідки не просять зовсім.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="finance" href="/uk/blog/obyazatelnaya-deklaraciya-irpf/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">IRPF</span></span>
-          <h2 class="blog-card__title">Чи потрібна декларація IRPF, якщо дохід менше 22 000 €</h2>
-          <span class="blog-card__desc">Чи потрібна декларація IRPF, якщо дохід менше 22 000 €: коли поріг 15 876 €, хто подає за будь-якого доходу й коли подати вигідно заради повернення податку.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="finance" href="/uk/blog/opozdanie-s-deklaraciey-irpf/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">IRPF</span></span>
-          <h2 class="blog-card__title">Запізнилися з декларацією IRPF: скільки доплатити і коли буває штраф</h2>
-          <span class="blog-card__desc">Запізнилися з декларацією IRPF: надбавка 1 % і ще 1 % за повний місяць, після року — 15 %, можливий штраф 100 € за декларацію до повернення і що змінює вимога.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="finance" href="/uk/blog/numero-de-referencia-renta/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">IRPF</span></span>
-          <h2 class="blog-card__title">Номер референції (número de referencia): як подати Renta за NIE</h2>
-          <span class="blog-card__desc">Як отримати номер референції (número de referencia) для Renta за NIE: номер носія з TIE, сума з минулої декларації або IBAN і скільки діє номер.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="work" href="/uk/blog/erte-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Робота</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Робота</span><span class="blog-card__tag">Податки</span></span>
-          <h2 class="blog-card__title">ERTE в Іспанії: що це означає для працівника і як отримати допомогу</h2>
-          <span class="blog-card__desc">ERTE в Іспанії: що це означає для працівника, хто й у який строк подає заявку на допомогу в SEPE, скільки платять і коли після ERTE потрібна декларація IRPF.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/ne-skachivaetsya-certificado-fnmt/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span>
-          <h2 class="blog-card__title">Не завантажується сертифікат FNMT після візиту в офіс: що перевірити</h2>
-          <span class="blog-card__desc">Не завантажується сертифікат FNMT після візиту в офіс: той самий комп’ютер і браузер, програма FNMT (Configurador), пароль, помилки і коли потрібен новий запит.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/gde-podtverdit-lichnost-fnmt/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span>
-          <h2 class="blog-card__title">Де підтвердити особу для certificado digital, якщо у вас NIE</h2>
-          <span class="blog-card__desc">Де підтвердити особу для сертифіката FNMT (certificado digital) за NIE: які офіси приймають, як знайти найближчий, як записатися і що взяти із собою.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/perenos-certificado-digital/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span>
-          <h2 class="blog-card__title">Як перенести certificado digital на інший комп’ютер або телефон</h2>
-          <span class="blog-card__desc">Як перенести сертифікат FNMT на інший комп’ютер чи телефон: копія .pfx або .p12 з паролем, експорт та імпорт за інструкціями FNMT і чому другий не потрібен.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/clave-registraciya-nie/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span>
-          <h2 class="blog-card__title">Cl@ve для іноземців з NIE: як зареєструватися</h2>
-          <span class="blog-card__desc">Як зареєструватися в Cl@ve з NIE: лист-запрошення, електронний сертифікат або візит до офісу, де знайти номер носія на TIE і що робити в разі помилок.</span>
-          <span class="blog-card__date">11 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/generalnaya-doverennost-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Генеральна довіреність в Іспанії: що за нею можна зробити, а що ні</h2>
-          <span class="blog-card__desc">Генеральна довіреність в Іспанії: що за нею може представник, чому продати чи заставити майно можна лише за прямим повноваженням і що вписати.</span>
-          <span class="blog-card__date">5 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/prodat-kvartiru-v-ispanii-po-doverennosti/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Нерухомість</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Як продати квартиру в Іспанії, якщо ви виїжджаєте: довіреність і податок продавця-нерезидента</h2>
-          <span class="blog-card__desc">Як продати квартиру в Іспанії за довіреністю, якщо ви виїжджаєте: що вписати, де підписати, утримання 3 %, Modelo 210 і муніципальний податок (plusvalía).</span>
-          <span class="blog-card__date">5 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/svidetelstvo-o-brake-ukraina-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Свідоцтво про шлюб з України, не виїжджаючи з Іспанії: дублікат, витяг, апостиль</h2>
-          <span class="blog-card__desc">Свідоцтво про шлюб з України для Іспанії: де його просять, коли замість дубліката дають витяг, чи потрібен апостиль і який переклад, чи є строк дії.</span>
-          <span class="blog-card__date">5 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="finance" href="/uk/blog/modelo-720-kvartira-v-ukraine-ili-rossii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">Modelo 720</span></span>
-          <h2 class="blog-card__title">Modelo 720 до 31 березня 2027: квартира й рахунки в Україні чи Росії</h2>
-          <span class="blog-card__desc">Modelo 720 за 2026 рік подають до 31 березня 2027. Як рахувати квартиру в Україні чи Росії — куплену, успадковану, приватизовану — і за яким курсом.</span>
-          <span class="blog-card__date">5 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/modifikaciya-vremennoy-zashity/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span>
-          <h2 class="blog-card__title">Модифікація тимчасового захисту в Іспанії: кому посвідка на 4 роки, а кому на рік</h2>
-          <span class="blog-card__desc">Модифікація тимчасового захисту в Іспанії за ст. 191: кому посвідка на 4 роки, кому на рік, умови для найму та ФОП (autónomo) і як не втратити захист.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/s-vremennoy-zashity-na-vizu-kochevnika/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span>
-          <h2 class="blog-card__title">З тимчасового захисту на посвідку цифрового кочівника: подання в UGE з Іспанії</h2>
-          <span class="blog-card__desc">Віза цифрового кочівника для українців на тимчасовому захисті: з 16 квітня 2026 року подають з Іспанії, без консульства. Умови, ФОП, соцстрах і податки.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/semya-tsifrovogo-kochevnika/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Віза цифрового кочівника із сім’єю: хто може їхати й що довести кожному</h2>
-          <span class="blog-card__desc">Віза цифрового кочівника й сім’я: чоловік чи дружина, діти й батьки подають з вами або пізніше. Це не возз’єднання, рік чекати не треба. Що довести кожному.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-iz-ispanii-v-rossiyu/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Росія</span></span>
-          <h2 class="blog-card__title">Як оформити довіреність в Іспанії для Росії у 2026 році</h2>
-          <span class="blog-card__desc">Як оформити довіреність в Іспанії для Росії: іспанський нотаріус, апостиль, переклад у Росії, що вписати для Росреєстру, закон 284-ФЗ.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="social" href="/uk/blog/grazhdanstvo-rebenku-rodivshemusya-v-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Соціальні питання</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Громадянство</span></span>
-          <h2 class="blog-card__title">Громадянство дитині, яка народилася в Іспанії: коли подавати і з чого почати</h2>
-          <span class="blog-card__desc">Дитина, народжена в Іспанії, може отримати громадянство не з народження, а через рік проживання за своєю посвідкою. Коли подавати й яка посвідка потім у батьків.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/otkaz-ot-vremennoy-zashity/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span>
-          <h2 class="blog-card__title">Відмова від тимчасового захисту: як подати й що зробити до неї</h2>
-          <span class="blog-card__desc">Відмову від тимчасового захисту подають після схвалення нової посвідки й до запиту картки TIE. Куди й як подати, як оформити за дитину, що зробити з правами.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/grazhdanstvo-po-braku-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Громадянство Іспанії за шлюбом: посвідка чоловікові чи дружині на 5 років і подання через рік</h2>
-          <span class="blog-card__desc">Громадянство Іспанії за шлюбом: коли подавати після року шлюбу й проживання. Посвідка дружині чи чоловіку іспанця на 5 років, партнерам і з тимчасового захисту.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/prosrochennyy-pasport-notarius-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Прострочений паспорт України: що можна підписати в нотаріуса в Іспанії</h2>
-          <span class="blog-card__desc">Паспорт України прострочений: іспанський нотаріус прийме чинну TIE, а картки тимчасового захисту продовжено до 4 березня 2027. Що підписати зараз і що далі.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/prodlenie-vnzh-kochevnika/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Віддалена робота</span></span>
-          <h2 class="blog-card__title">Продовження посвідки цифрового кочівника: коли подаватися і що перевірить UGE</h2>
-          <span class="blog-card__desc">Продовження посвідки цифрового кочівника в Іспанії: на два роки, якщо умови збереглися. Коли подаватися, що перевірить UGE і чим небезпечна перерва у внесках.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/otvet-na-requerimiento-uge-viza-kochevnika/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Віддалена робота</span></span>
-          <h2 class="blog-card__title">Запит UGE щодо візи кочівника: як відповісти за 10 днів</h2>
-          <span class="blog-card__desc">Запит UGE (requerimiento) щодо візи цифрового кочівника: як рахувати 10 робочих днів, коли просити ще 5 днів і чим закрити часті пункти 2026 року.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/grazhdanstvo-ispanii-cherez-10-let/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Громадянство</span></span>
-          <h2 class="blog-card__title">Громадянство Іспанії через 10 років: як рахувати строк і які документи готувати заздалегідь</h2>
-          <span class="blog-card__desc">Громадянство Іспанії через 10 років: з якої дати рахувати строк, чи зарахують тимчасовий захист і які документи з України та Росії замовити заздалегідь.</span>
-          <span class="blog-card__date">1 листопада 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/otvet-na-requerimiento-extranjeria-soglasie-roditelya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Запит Extranjería на згоду другого з батьків: як відповісти за 10 днів</h2>
-          <span class="blog-card__desc">Запит Extranjería за ст. 160 (посвідка дитини) просить нотаріальну згоду другого з батьків. Як рахувати 10 робочих днів, який акт приймуть, хто подає відповідь.</span>
-          <span class="blog-card__date">24 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-iz-ispanii-v-ukrainu/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Довіреність з Іспанії для України: як оформити у 2026 році</h2>
-          <span class="blog-card__desc">Як оформити в Іспанії довіреність для України: в іспанського нотаріуса чи в консульстві, апостиль, переклад, надсилання оригіналу, що вписати в текст.</span>
-          <span class="blog-card__date">2 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/vremennaya-zashita-bez-shtampa/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Тимчасовий захист</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Тимчасовий захист в Іспанії без штампа: чим довести виїзд</h2>
-          <span class="blog-card__desc">З 5 серпня 2026 року нові заявники на тимчасовий захист доводять виїзд з України. Чому штампа немає, чим його замінити й кого правило не стосується.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/vremennaya-zashita-pereezd-iz-drugoy-strany-es/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span>
-          <h2 class="blog-card__title">З Польщі чи Німеччини до Іспанії на тимчасовий захист: що змінилося у 2026 році</h2>
-          <span class="blog-card__desc">Переїзд з Польщі чи Німеччини до Іспанії — нова заява на тимчасовий захист і перевірка виїзду з України. Орієнтир 90 днів, «Резерв+» і довідка ДПСУ.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/net-shtampa-o-vezde-v-ispaniyu/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Немає штампа про в’їзд до Іспанії: EES і як довести дату в’їзду</h2>
-          <span class="blog-card__desc">З 10 квітня 2026 року Шенген записує в’їзди в EES замість штампа, Україна штампує на прохання. Чим підтвердити дату: EES, заява про в’їзд, довідка ДПСУ.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/larga-duracion-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span>
-          <h2 class="blog-card__title">ПМП в Іспанії після тимчасового захисту: коли подаватися і що перевірити заздалегідь</h2>
-          <span class="blog-card__desc">Роки на тимчасовому захисті входять у 5 років для довгострокової резиденції (larga duración). Коли подаватися, як рахувати поїздки, що з пропискою й довідками.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/dohod-dlya-vizy-nomada/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Віза</span><span class="blog-card__tag">Віддалена робота</span></span>
-          <h2 class="blog-card__title">Дохід для візи цифрового кочівника у 2026 році: скільки потрібно й як довести</h2>
-          <span class="blog-card__desc">Поріг 2026 року для візи цифрового кочівника: 34 188 € брутто на рік, це 2 442 € при 14 виплатах або 2 849 € при 12. Надбавки на сім’ю й чим підтвердити дохід.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/ukrainskie-prava-v-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Транспорт</span></span>
-          <h2 class="blog-card__title">Українські права в Іспанії: скільки за ними можна їздити і як обміняти без помилок</h2>
-          <span class="blog-card__desc">За тимчасового захисту українські права діють, поки діє захист. Коли їх міняти, збори 2026 року, медична довідка на 90 днів і коли обмін неможливий.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="social" href="/uk/blog/posobiya-imv-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Соціальні питання</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Допомоги</span><span class="blog-card__tag">Тимчасовий захист</span></span>
-          <h2 class="blog-card__title">Допомоги в Іспанії у 2026 році: що реально належить із тимчасовим захистом</h2>
-          <span class="blog-card__desc">IMV у 2026-му — до 733,60 € на місяць на одного, дитяча надбавка — до 115 € на дитину. Кому належить із тимчасовим захистом, куди подавати, що доплатить регіон.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/spravka-o-semeynom-polozhenii-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Шлюб в Іспанії: який документ про сімейний стан з України потрібен РАЦСу</h2>
-          <span class="blog-card__desc">Довідку про сімейний стан в Україні не видають. Що подавати замість неї до іспанського РАЦСу чи нотаріусу, як бути чоловікам 18–60 і тим, хто вже був у шлюбі.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/svidetelstvo-o-rozhdenii-ukraina-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Свідоцтво про народження з України, не виїжджаючи з Іспанії</h2>
-          <span class="blog-card__desc">Повторне свідоцтво про народження чи шлюб з України рівноцінне оригіналу. Хто отримає його за вас, чому радянський бланк не апостилюють і що потрібно в Іспанії.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="finance" href="/uk/blog/proishozhdenie-sredstv-bank-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Фінанси</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Банк запитав, звідки гроші: які документи підготувати</h2>
-          <span class="blog-card__desc">Чому іспанський банк і нотаріус перевіряють походження коштів і які документи потрібні для грошей від продажу квартири в Україні, спадщини, подарунка й позики.</span>
-          <span class="blog-card__date">1 жовтня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/konsulskie-uslugi-muzhchinam/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Консульство відмовило чоловікові 18–60 років: що робити з документами</h2>
-          <span class="blog-card__desc">З серпня 2026 консульство приймає чоловіків 18–60 лише з військово-обліковим документом. Кого стосується, винятки, як зробити довіреність у нотаріуса в Іспанії.</span>
-          <span class="blog-card__date">15 серпня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/spravka-o-nesudimosti-ispaniya-ukraina/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span>
-          <h2 class="blog-card__title">Довідка про несудимість: дві різні довідки, які плутають</h2>
-          <span class="blog-card__desc">Іспанська certificado de antecedentes penales і українська довідка про несудимість — різні документи. Яка потрібна вам, як отримати з Іспанії, що з апостилем.</span>
-          <span class="blog-card__date">15 серпня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="social" href="/uk/blog/rebenok-rodilsya-v-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Соціальні питання</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Документи</span></span>
-          <h2 class="blog-card__title">Дитина народилася в Іспанії: які документи потрібні українській родині</h2>
-          <span class="blog-card__desc">Посольство не видає українського свідоцтва дитині, народженій в Іспанії. Реальний порядок: Registro Civil, апостиль, переклад, громадянство й паспорт.</span>
-          <span class="blog-card__date">15 серпня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/nasledstvo-v-ispanii/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Спадщина</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Спадщина в Іспанії: що робити в перші місяці</h2>
-          <span class="blog-card__desc">Спадщина в Іспанії: шість місяців на податок (impuesto de sucesiones), довідка про заповіт, довіреність замість перельотів. Розбираємо порядок крок за кроком.</span>
-          <span class="blog-card__date">15 серпня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/separacion-de-bienes-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Шлюбний контракт (separación de bienes) в Іспанії: як захистити активи</h2>
-          <span class="blog-card__desc">Як оформити роздільне володіння майном (separación de bienes) в Іспанії в нотаріуса. Коли потрібен шлюбний контракт, документи, визнання в Україні/РФ.</span>
-          <span class="blog-card__date">29 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/razvod-ispaniya-notarius/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Розлучення в Іспанії через нотаріуса: швидше й дешевше, ніж суд</h2>
-          <span class="blog-card__desc">Розлучення за згодою в Іспанії через нотаріуса за 1-2 зустрічі, без суду. Умови, документи, визнання в Україні/РФ.</span>
-          <span class="blog-card__date">29 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-na-russkom/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Довіреність в Іспанії російською мовою за 30 хвилин</h2>
-          <span class="blog-card__desc">Довіреність в Іспанії за 30 хвилин рідною мовою (РОС/УКР/ENG). Нотаріально засвідчена: банки, продаж, представництво.</span>
-          <span class="blog-card__date">28 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/carta-de-invitacion-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Carta de invitación в Іспанії через нотаріуса — день у день замість 2 місяців у поліції</h2>
-          <span class="blog-card__desc">Запрошення родича з України чи Росії (carta de invitación) оформлюємо в нотаріуса в Аліканте день у день, без запису в поліцію. Ставимо апостиль.</span>
-          <span class="blog-card__date">28 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/matrimonio-ispaniya-inostrancev/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Сім’я</span></span>
-          <h2 class="blog-card__title">Весілля в Іспанії для іноземців: шлюб у нотаріуса чи в РАЦСі</h2>
-          <span class="blog-card__desc">Шлюб в Іспанії для іноземців: boda civil у нотаріуса або в Registro Civil. Документи, строки. Супровід рідною мовою.</span>
-          <span class="blog-card__date">28 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/modelo-030/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Податкова</span></span>
-          <h2 class="blog-card__title">Modelo 030: реєстрація та зміна даних у податковій Іспанії</h2>
-          <span class="blog-card__desc">Modelo 030: форма реєстрації та зміни даних у Hacienda. Кому потрібен, як заповнити, подання онлайн і особисто. Короткий гайд.</span>
-          <span class="blog-card__date">26 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/certificado-digital/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span>
-          <h2 class="blog-card__title">Certificado digital: електронний підпис в Іспанії 2026</h2>
-          <span class="blog-card__desc">Електронний підпис (certificado digital) в Іспанії: запит у FNMT, візит з NIE, встановлення в браузер. Безкоштовно, до 4 років. Ведемо до готового підпису.</span>
-          <span class="blog-card__date">26 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/certificado-empadronamiento/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span></span>
-          <h2 class="blog-card__title">Certificado de empadronamiento: як отримати виписку з падрону</h2>
-          <span class="blog-card__desc">Довідка про прописку (certificado de empadronamiento): види, як отримати в мерії або онлайн. Розберемо, яка версія потрібна для посвідки, школи чи банку.</span>
-          <span class="blog-card__date">25 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/arraigo-laboral-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span></span>
-          <h2 class="blog-card__title">Arraigo laboral — посвідка на проживання через 2 роки роботи в Іспанії</h2>
-          <span class="blog-card__desc">Arraigo laboral: посвідка на проживання в Іспанії через 2 роки роботи. Умови, документи, відмінність від arraigo social, строки. Гід 2026.</span>
-          <span class="blog-card__date">25 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="life" href="/uk/blog/seguro-hogar-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Життя тут</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Житло</span></span>
-          <h2 class="blog-card__title">Страховка житла в Іспанії: як вибрати seguro de hogar</h2>
-          <span class="blog-card__desc">Страховка житла в Іспанії (seguro de hogar): коли її вимагає банк чи орендодавець, чим continente відрізняється від contenido. Розбираємо поліс до підпису.</span>
-          <span class="blog-card__date">25 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/arraigo-social-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span></span>
-          <h2 class="blog-card__title">Arraigo social — посвідка на проживання через 2 роки життя в Іспанії</h2>
-          <span class="blog-card__desc">Посвідка за соціальним укоріненням (arraigo social): два роки життя в Іспанії, падрон, несудимість, договір або кошти. Рахуємо ваш строк і збираємо комплект.</span>
-          <span class="blog-card__date">24 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/zamena-pasporta-ukraina-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span></span>
-          <h2 class="blog-card__title">Заміна українського паспорта в Іспанії 2026</h2>
-          <span class="blog-card__desc">Заміна українського паспорта в Іспанії 2026: паспортні сервіси у Валенсії, Мадриді та Барселоні, консульства, внутрішній паспорт, ціни й чесні строки.</span>
-          <span class="blog-card__date">24 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="work" href="/uk/blog/otkryt-sl-biznes-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Робота</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Бізнес</span><span class="blog-card__tag">Юридичне</span></span>
-          <h2 class="blog-card__title">Як відкрити SL (ТОВ) в Іспанії: покроковий гайд 2026</h2>
-          <span class="blog-card__desc">Як відкрити Sociedad Limitada (SL/ТОВ) в Іспанії: статутний капітал, нотаріус, реєстрація, податки. Покроковий гайд для іноземців 2026.</span>
-          <span class="blog-card__date">10 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="finance" href="/uk/blog/neobanki-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Банки</span><span class="blog-card__tag">Фінанси</span></span>
-          <h2 class="blog-card__title">Необанки в Іспанії 2026: Wise, Revolut, N26 для нерезидентів і українців</h2>
-          <span class="blog-card__desc">Wise, Revolut, N26 — чи можна користуватися ними замість іспанського банку? Порівняння необанків для українців і нерезидентів в Іспанії 2026.</span>
-          <span class="blog-card__date">1 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="social" href="/uk/blog/socialnye-posobiya-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Соціальні питання</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Допомоги</span><span class="blog-card__tag">Соціальна допомога</span></span>
-          <h2 class="blog-card__title">Соціальні допомоги в Іспанії для українців 2026: IMV, RMI, пільги</h2>
-          <span class="blog-card__desc">Які соціальні допомоги доступні українцям в Іспанії у 2026 році: IMV, регіональні допомоги, допомога з житлом, пільги. Хто має право і як подати заяву.</span>
-          <span class="blog-card__date">1 квітня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/viza-tsifrovogo-nomada-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Віза</span><span class="blog-card__tag">Віддалена робота</span></span>
-          <h2 class="blog-card__title">Віза цифрового кочівника в Іспанії 2026: вимоги, документи, підводні камені</h2>
-          <span class="blog-card__desc">Digital Nomad Visa Іспанія 2026: хто може отримати, вимоги до доходу, документи, податкові наслідки. Для віддалених працівників і фрилансерів.</span>
-          <span class="blog-card__date">20 березня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/vossoedineniye-semi-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Сім’я</span><span class="blog-card__tag">Посвідка на проживання</span></span>
-          <h2 class="blog-card__title">Возз’єднання сім’ї в Іспанії (reagrupación familiar): хто може і як</h2>
-          <span class="blog-card__desc">Reagrupación familiar в Іспанії: хто може перевезти сім’ю, документи, умови, строки. Для українців і російськомовних із посвідкою на проживання в Іспанії.</span>
-          <span class="blog-card__date">15 березня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="social" href="/uk/blog/shkola-deti-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Соціальні питання</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Сім’я</span><span class="blog-card__tag">Освіта</span></span>
-          <h2 class="blog-card__title">Як записати дитину до школи в Іспанії: гід для українських батьків</h2>
-          <span class="blog-card__desc">Як записати дитину до іспанської школи: colegios, документи, мовні класи для українських дітей. Покроковий гід для батьків-українців.</span>
-          <span class="blog-card__date">5 березня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="life" href="/uk/blog/tarjeta-sanitaria-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Життя тут</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Здоров’я</span><span class="blog-card__tag">Медицина</span></span>
-          <h2 class="blog-card__title">Tarjeta Sanitaria в Іспанії: як отримати медичну картку</h2>
-          <span class="blog-card__desc">Як отримати tarjeta sanitaria (медичну картку) в Іспанії. Хто має право, які документи потрібні, картка SIP у різних регіонах.</span>
-          <span class="blog-card__date">1 березня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="work" href="/uk/blog/irpf-nalogi-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Робота</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">IRPF</span></span>
-          <h2 class="blog-card__title">IRPF і податки в Іспанії 2026: хто платить, скільки й коли</h2>
-          <span class="blog-card__desc">Податок на доходи (IRPF) в Іспанії: хто вважається резидентом, ставки 2026, строки подання декларації та штрафи. Перевіримо ваш статус і подамо за вас.</span>
-          <span class="blog-card__date">20 лютого 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/zamena-prav-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Транспорт</span></span>
-          <h2 class="blog-card__title">Заміна українських водійських прав на іспанські 2026: покроковий гайд</h2>
-          <span class="blog-card__desc">Заміна українських прав на іспанські без іспиту (canje): збір DGT 28,87 €, на обмін є 6 місяців після переїзду. Перевіримо ваш випадок до запису в DGT.</span>
-          <span class="blog-card__date">15 лютого 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="life" href="/uk/blog/arenda-zhilya-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Життя тут</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Житло</span><span class="blog-card__tag">Оренда</span></span>
-          <h2 class="blog-card__title">Як орендувати квартиру в Іспанії: повний гайд для українців і російськомовних</h2>
-          <span class="blog-card__desc">Як орендувати квартиру в Іспанії: contrato de arrendamiento, депозит, комуналка, що перевірити перед підписанням. Гід для українців.</span>
-          <span class="blog-card__date">10 лютого 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/vnzh-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Статус</span></span>
-          <h2 class="blog-card__title">Як отримати посвідку на проживання в Іспанії: повний гід для українців і російськомовних</h2>
-          <span class="blog-card__desc">Види посвідок в Іспанії: тимчасовий захист і укоріненість (arraigo) — соціальна, трудова, сімейна. Звіряємо вимоги вашої провінції й ведемо подання.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="vnzh" href="/uk/blog/temporalnaya-zashita/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Посвідка та статус</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Тимчасовий захист</span><span class="blog-card__tag">2026</span></span>
-          <h2 class="blog-card__title">Тимчасовий захист в Іспанії: що змінилося 5 серпня</h2>
-          <span class="blog-card__desc">Що насправді змінилося для українців із 5 серпня 2026 року. Розбираємо три неточності, які розійшлися мережами, — кожна змінює висновок.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/nie-tie-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Статус</span></span>
-          <h2 class="blog-card__title">NIE і TIE в Іспанії: у чому різниця і як отримати</h2>
-          <span class="blog-card__desc">Номер іноземця (NIE) і картка резидента (TIE): у чому різниця, де й у якому порядку отримувати. Знаходимо запис, заповнюємо форми, супроводжуємо на прийомі.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/padron-municipal/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Реєстрація</span></span>
-          <h2 class="blog-card__title">Прописка в Іспанії (padrón municipal): навіщо потрібна і як оформити</h2>
-          <span class="blog-card__desc">Прописка (padrón) в Іспанії: які документи просить мерія, як стати на облік без договору оренди й NIE, строк довідки. Супроводжуємо рідною мовою.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="docs" href="/uk/blog/apostil-perevod/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Документи</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span>
-          <h2 class="blog-card__title">Апостиль і присяжний переклад в Іспанії: що це й навіщо потрібно</h2>
-          <span class="blog-card__desc">Апостиль чи присяжний переклад в Іспанії: різниця, де отримати, ціна, строки. Гід для українців і російськомовних.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="finance" href="/uk/blog/bank-nerezident/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Банк</span><span class="blog-card__tag">Фінанси</span></span>
-          <h2 class="blog-card__title">Як відкрити рахунок в іспанському банку іноземцю</h2>
-          <span class="blog-card__desc">Як відкрити рахунок в іспанському банку іноземцю — резиденту й нерезиденту. Скільки це триває, що просять банки, що робити в разі відмови.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="finance" href="/uk/blog/perevod-deneg-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Гроші</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Фінанси</span><span class="blog-card__tag">Перекази</span></span>
-          <h2 class="blog-card__title">Як переказати гроші в Іспанію у 2026 році</h2>
-          <span class="blog-card__desc">Як переказати гроші в Іспанію з України та Росії у 2026 році: що працює легально, ліміти, строки. Чому банк заморожує переказ і що робити.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="work" href="/uk/blog/autonomo-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Робота</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Autónomo</span><span class="blog-card__tag">Податки</span></span>
-          <h2 class="blog-card__title">Реєстрація autónomo в Іспанії: податки, внески, як працювати легально</h2>
-          <span class="blog-card__desc">Реєстрація autónomo в Іспанії: tarifa plana, внески RETA, квартальні IRPF та IVA, реальні витрати. Гід для українців.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="life" href="/uk/blog/meditsinskaya-strahovka-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Життя тут</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Страхування</span><span class="blog-card__tag">Медицина</span></span>
-          <h2 class="blog-card__title">Медичне страхування в Іспанії: державне й приватне</h2>
-          <span class="blog-card__desc">Tarjeta sanitaria в Іспанії та приватні страховки (Sanitas, Adeslas, Asisa) для посвідки на проживання. Ціни, плюси й мінуси.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      <a class="blog-card" data-cat="life" href="/uk/blog/pokupka-nedvizhimosti-ispaniya/">
-        <span class="blog-card__body">
-          <span class="blog-card__kicker">Блог&nbsp;· Життя тут</span>
-          <span class="blog-card__tags"><span class="blog-card__tag">Нерухомість</span><span class="blog-card__tag">Інвестиції</span></span>
-          <h2 class="blog-card__title">Купівля нерухомості в Іспанії: покроковий гід для іноземців</h2>
-          <span class="blog-card__desc">Як іноземцю купити нерухомість в Іспанії: процес від NIE до нотаріуса, податки IVA та ITP, іпотека для нерезидентів, типові підводні камені.</span>
-          <span class="blog-card__date">15 січня 2026</span>
-        </span>
-      </a>
-      </div>
+<a class="blog-card" data-cat="docs" href="/uk/blog/prodat-kvartiru-v-ukraine-iz-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Продати квартиру в Україні, живучи в Іспанії: яка потрібна довіреність</h2><span class="blog-card__desc">Як продати квартиру в Україні, якщо ви живете в Іспанії: довіреність в іспанського нотаріуса, згода другого з подружжя, право отримати гроші, апостиль, строки.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/spravka-o-nesudimosti-iz-rossii-dlya-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Росія</span></span><h2 class="blog-card__title">Довідка про несудимість з Росії для arraigo та громадянства Іспанії</h2><span class="blog-card__desc">Яку довідку про несудимість з Росії приймуть Extranjería і Мін’юст Іспанії: паперова довідка МВС з апостилем, країни за п’ять років, строк до подання, переклад.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/doverennost-na-bank-v-ukraine-iz-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Рахунок чи депозит у банку України, а ви в Іспанії: що вирішить довіреність</h2><span class="blog-card__desc">Депозит, рахунок, готівка чи комірка в банку України, а ви в Іспанії: що представник зробить за довіреністю, що ні і як її приймає банк.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/kak-dokazat-rodstvo-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Як довести спорідненість в Іспанії, якщо прізвища в документах різні</h2><span class="blog-card__desc">Прізвище за шлюбом, після розлучення, інша латиниця: яке свідоцтво закриває кожен розрив у ланцюжку і коли допомагає нотаріальний акт в Іспанії.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/svidetelstvo-o-rozhdenii-iz-rossii-dlya-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Росія</span></span><h2 class="blog-card__title">Свідоцтво про народження з Росії для Іспанії: старе чи повторне</h2><span class="blog-card__desc">Яке російське свідоцтво про народження приймуть в Іспанії для шлюбу, посвідки й громадянства: старий бланк чи повторне, апостиль, присяжний переклад.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-na-pokupku-kvartiry-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Нерухомість</span></span><h2 class="blog-card__title">Довіреність на купівлю квартири в Іспанії, якщо не можете приїхати</h2><span class="blog-card__desc">Купуєте квартиру в іншому місті Іспанії або з-за кордону? Які кроки угоди закриває довіреність, що в неї вписати і де її підписати.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/soglasie-supruga-na-prodazhu-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Нерухомість</span></span><h2 class="blog-card__title">Згода другого з подружжя на продаж квартири в Іспанії, якщо чоловік чи дружина за кордоном</h2><span class="blog-card__desc">Продаєте квартиру в Іспанії, а чоловік чи дружина в іншій країні? Коли нотаріус вимагатиме згоду, в якій формі її приймуть і як підписати без поїздки.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/svidetelstvo-o-brake-iz-rossii-dlya-vnzh/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Росія</span></span><h2 class="blog-card__title">Свідоцтво про шлюб з Росії для посвідки на проживання та громадянства: апостиль і переклад</h2><span class="blog-card__desc">Російське свідоцтво про шлюб для возз’єднання сім’ї, посвідки чоловіку чи дружині й громадянства: чому старе можуть не прийняти, апостиль, переклад, строк.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/zaverenie-podpisi-dlya-drugoy-strany/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Як засвідчити підпис у нотаріуса в Іспанії для документа в іншу країну</h2><span class="blog-card__desc">Як засвідчити підпис у нотаріуса в Іспанії під заявою, згодою чи анкетою для Грузії, Казахстану, Ізраїлю або України: форма, мова, апостиль.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/zaverennaya-kopiya-dlya-drugoy-strany/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Апостиль</span></span><h2 class="blog-card__title">Засвідчена копія іспанського документа для іншої країни з апостилем</h2><span class="blog-card__desc">Просять нотаріальну копію диплома, TIE чи довідки з апостилем для іншої країни: коли вистачить копії, що засвідчує нотаріус і хто ставить апостиль.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/nasledstvo-v-rossii-iz-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Росія</span></span><h2 class="blog-card__title">Спадщина в Росії з Іспанії: що підписати за шість місяців</h2><span class="blog-card__desc">Як прийняти спадщину в Росії, якщо ви живете в Іспанії: заява або довіреність в іспанського нотаріуса, апостиль і строк шість місяців.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/kak-uznat-o-nasledstve-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Спадщина</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Як дізнатися про спадщину в Іспанії, якщо родич помер, а ви далеко</h2><span class="blog-card__desc">Родич помер в Іспанії: як дізнатися, чи був заповіт, квартира, рахунок або страховка. Довідки Мін’юсту, Registro de la Propiedad, Catastro і банки.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/otkaz-ot-nasledstva-s-dolgami/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Спадщина</span></span><h2 class="blog-card__title">Спадщина з боргами в Іспанії: як відмовитися і скільки у вас часу</h2><span class="blog-card__desc">Борги померлого в Іспанії: відмова в нотаріуса, прийняття з описом, 30 днів після вимоги кредитора, що вважають прийняттям і як підписати відмову з-за кордону.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/svidetelstvo-o-razvode-iz-rossii-dlya-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Росія</span></span><h2 class="blog-card__title">Свідоцтво про розлучення з Росії для весілля та документів в Іспанії</h2><span class="blog-card__desc">Новий шлюб в Іспанії після розлучення в Росії: чим його довести, чому рішення суду підходить не завжди, де ставлять апостиль і що потрібно для Registro Civil.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-na-avtomobil-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Довіреність на машину в Іспанії: продати або зняти з обліку без вас</h2><span class="blog-card__desc">Коли в Tráfico вистачить бланка DGT, а коли потрібна довіреність у нотаріуса, що в неї вписати, щоб машину продали або зняли з обліку без вас.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/sponsorskoe-pismo-dlya-vizy-v-ispaniyu/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Спонсорський лист для візи до Іспанії: хто платить і навіщо нотаріус</h2><span class="blog-card__desc">Родич їде до Іспанії за ваш рахунок: чим спонсорський лист відрізняється від запрошення, що перевіряє консульство і коли підпис засвідчують у нотаріуса.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/spravka-o-semeynom-polozhenii-iz-rossii-dlya-braka/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Росія</span></span><h2 class="blog-card__title">Довідка про сімейний стан з Росії для шлюбу в Іспанії</h2><span class="blog-card__desc">Який російський документ замінює certificado de estado civil для шлюбу в Іспанії: довідка № 15, апостиль, присяжний переклад і що потрібно розлученим.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/zayavlenie-pod-prisyagoy-u-notariusa/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Declaración jurada в Іспанії: чи вистачить бланка, чи потрібен нотаріус</h2><span class="blog-card__desc">Просять заяву під присягою (declaración jurada): коли вистачає бланка, коли потрібен нотаріус, що дадуть заяви сусідів для arraigo і де потрібен апостиль.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/pareja-de-hecho-dlya-inostrancev/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Посвідка на проживання</span></span><h2 class="blog-card__title">Pareja de hecho в Іспанії для іноземців: де оформити й чи дає вона посвідку на проживання</h2><span class="blog-card__desc">Pareja de hecho у Мадриді, Валенсії, Аліканте, Мурсії, Барселоні та Малазі: реєстр чи нотаріус, довідки для іноземця і що союз дає для посвідки.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/brak-po-doverennosti-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Сім’я</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Шлюб в Іспанії за довіреністю, якщо наречений чи наречена не може приїхати</h2><span class="blog-card__desc">Шлюб в Іспанії, якщо наречений чи наречена не може приїхати: коли закон дозволяє шлюб за довіреністю, як оформити її в Україні і хто вирішує, чи її приймуть.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/dokumenty-dlya-ipoteki-inostrancu/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Фінанси</span><span class="blog-card__tag">Документи</span></span><h2 class="blog-card__title">Іпотека в Іспанії іноземцю: які документи попросить банк</h2><span class="blog-card__desc">Які довідки про доходи, декларації та виписки банк в Іспанії просить в іноземця, коли потрібні апостиль і присяжний переклад і через що пакет повертають.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/dogovor-zayma-na-kvartiru-ot-roditeley/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Фінанси</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Батьки дають гроші на квартиру в Іспанії: як оформити позику</h2><span class="blog-card__desc">Гроші від батьків на квартиру в Іспанії: чим позика відрізняється від подарунка для Hacienda і банку, навіщо договір і Modelo 600, що дає нотаріус.</span><span class="blog-card__date">4 грудня 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/modelo-210-pustaya-kvartira-nerezident/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">Нерухомість</span></span><h2 class="blog-card__title">Квартира в Іспанії порожня, а ви не резидент: Modelo 210 до 31 грудня</h2><span class="blog-card__desc">Податок нерезидента за порожню квартиру в Іспанії: хто подає Modelo 210, а хто IRPF, 1,1 % або 2 % кадастрової вартості, ставки 19 і 24 %, строк за 2025 рік.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/apostil-na-ukrainskiy-dokument-iz-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Апостиль на український документ, якщо ви в Іспанії: яке відомство його ставить</h2><span class="blog-card__desc">Хто в Україні ставить апостиль: Мін’юст, МОН, МВС чи МЗС. Оригінал чи копія, що робити з радянським бланком і як отримати апостиль, перебуваючи в Іспанії.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/apostil-na-ispanskiy-dokument-dlya-ukrainy/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Апостиль на іспанський документ для України: хто ставить і куди подати</h2><span class="blog-card__desc">Хто в Іспанії ставить апостиль на свідоцтво про народження, довіреність або довідку про несудимість для України, як перевірити його онлайн і що з перекладом.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="life" href="/uk/blog/mashina-na-ukrainskih-nomerah-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Транспорт</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Машина на українських номерах в Іспанії: скільки їздити і коли ставити на облік</h2><span class="blog-card__desc">Скільки можна їздити на українських номерах в Іспанії, як поставити машину на іспанський облік і коли належить звільнення від податку на реєстрацію.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/vnzh-rodstvenniku-grazhdanina-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Посвідка на проживання батькам, дітям і партнеру громадянина Іспанії у 2026 році</h2><span class="blog-card__desc">Кому з сім’ї громадянина Іспанії належить посвідка на 5 років: діти до 26 років, батьки на утриманні, партнер. Як довести утримання, де подавати, строки, збори.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/dohod-dlya-vossoedineniya-semi-2026/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Скільки грошей потрібно для возз’єднання сім’ї в Іспанії у 2026 році</h2><span class="blog-card__desc">Дохід для возз’єднання сім’ї в Іспанії у 2026 році: IPREM 600 €, 900 € на місяць на двох і +300 € на кожного наступного, що зараховують і чим це довести.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="work" href="/uk/blog/sa-ili-sl-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Бізнес</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">SA чи SL в Іспанії: капітал, відповідальність і що обрати іноземцю</h2><span class="blog-card__desc">Чим іспанська SA відрізняється від SL: капітал 60 000 € проти 1 €, акції та частки, передача часток у нотаріуса, кроки заснування. Що обрати малому бізнесу.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/prodlenie-padrona-kazhdye-2-goda/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Прописка</span></span><h2 class="blog-card__title">Продовження прописки кожні 2 роки: кого стосується і що буде, якщо пропустити</h2><span class="blog-card__desc">Кому з іноземців продовжувати падрон раз на два роки, як рахують строк, що таке baja por caducidad і що робити, якщо прописку вже зняли.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/kak-otozvat-doverennost/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Як відкликати довіреність, якщо ви живете в Іспанії: іспанську та українську</h2><span class="blog-card__desc">Іспанську довіреність відкликають у нотаріуса, українську з Іспанії — через консула та Єдиний реєстр довіреностей. Кого повідомити і чим небезпечно змовчати.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/razvod-v-ukraine-zhivya-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Як розлучитися в Україні, живучи в Іспанії: ДРАЦС, суд і довіреність</h2><span class="blog-card__desc">Розлучення в Україні без поїздки: коли досить ДРАЦС, коли потрібен суд, що підписати в іспанського нотаріуса, апостиль, переклад і який документ ви отримаєте.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/svidetelstvo-o-razvode-ukraina-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Свідоцтво про розірвання шлюбу з України, не виїжджаючи з Іспанії: який документ замовити і що прийме Registro Civil</h2><span class="blog-card__desc">Розлучення в ДРАЦС чи через суд дає різні документи. Що замовити в Україні з Іспанії, що просить Registro Civil для нового шлюбу, апостиль і переклад.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/propiska-rebenka-soglasie-vtorogo-roditelya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Прописка дитини, коли другий із батьків в Україні: яка згода потрібна</h2><span class="blog-card__desc">Дитину прописують за згодою обох батьків. Що просять мерії Аліканте й Валенсії та як оформити згоду з України з апостилем або в нотаріуса в Іспанії.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/spravka-o-dohodah-ukraina-dlya-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Довідка про доходи з України для Іспанії: яку замовити і куди</h2><span class="blog-card__desc">Відомості податкової, ОК-5, ОК-7, довідка про пенсію чи з роботи: який український документ про доходи потрібен для посвідки, банку й податкової в Іспанії.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/diplom-iz-ukrainy-dlya-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span><span class="blog-card__tag">Освіта</span></span><h2 class="blog-card__title">Український диплом в Іспанії: апостиль, переклад, омологація або еквіваленція</h2><span class="blog-card__desc">Український вишівський диплом в Іспанії: омологація чи еквіваленція за RD 889/2022, апостиль МОН на диплом і додаток, присяжний переклад, подання і збір.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="social" href="/uk/blog/omologaciya-attestata-ukraina-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Освіта</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Омологація українського атестата в Іспанії: як подати і що дає volante</h2><span class="blog-card__desc">Український атестат в Іспанії: норма RD 104/1988, апостиль МОН і переклад, збір 079 — 49,76 €, volante на 6 місяців, щоб вступати до рішення.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/arraigo-socioformativo/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Arraigo</span><span class="blog-card__tag">Навчання</span></span><h2 class="blog-card__title">Arraigo socioformativo: посвідка через навчання і які курси підходять</h2><span class="blog-card__desc">Arraigo socioformativo за RD 1155/2024: два роки в Іспанії, які курси зараховують, робота до 30 годин, продовження, перехід на іншу посвідку, тимчасовий захист.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/poteryal-tie-chto-delat/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Документи</span></span><h2 class="blog-card__title">Втратили TIE або її вкрали: дублікат і чи можна виїхати з Іспанії без картки</h2><span class="blog-card__desc">Втратили TIE або її вкрали: заява до поліції, дублікат за формою EX-17, збір 790-012 і autorización de regreso, щоб виїхати й повернутися без картки.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/vossoedinenie-s-roditelyami-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Як перевезти батьків до Іспанії: возз’єднання з ascendientes</h2><span class="blog-card__desc">Возз’єднання з батьками в Іспанії: потрібна посвідка larga duración, батькам 65+, утримання, дохід від 900 € на місяць. Тимчасовий захист і батьки іспанця.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/rezhim-bekhema-dlya-kochevnika/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">Віддалена робота</span></span><h2 class="blog-card__title">Режим Бекхема для цифрового кочівника: 24 % і 6 місяців на Modelo 149</h2><span class="blog-card__desc">Чи може цифровий кочівник перейти на режим Бекхема: умови ст. 93 LIRPF, строк 6 місяців на Modelo 149, ставки 24 % і 47 %, декларація Modelo 151.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="work" href="/uk/blog/kupit-gotovuyu-sl-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Бізнес</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Готова SL (sociedad preconstituida): що перевірити до підписання в нотаріуса</h2><span class="blog-card__desc">Купівля готової SL в Іспанії: передача часток у нотаріуса, згода учасників, довідки про відсутність боргів, бенефіціар, зміна адміністратора і NIE покупця.</span><span class="blog-card__date">24 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/notarialnyy-perevod-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Нотаріальний переклад іспанською: де його приймуть в Іспанії та що подати замість нього</h2><span class="blog-card__desc">Українського нотаріального перекладу немає в переліку міграційної служби, не бере його й Registro Civil. Де він підходить і як отримати присяжний переклад.</span><span class="blog-card__date">20 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/konsulstvo-ili-notarius-dokumenty-dlya-ukrainy/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Консульство чи іспанський нотаріус: де оформити документ для України, якщо ви в Іспанії</h2><span class="blog-card__desc">Довіреність, згода чи заява для України з Іспанії: коли вистачає іспанського нотаріуса з апостилем, коли потрібен консул і чого не зробить ніхто.</span><span class="blog-card__date">20 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-na-bankovskiy-schet-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Фінанси</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Як іспанський банк перевіряє довіреність на рахунок і що до неї вписати</h2><span class="blog-card__desc">Довіреність на банківський рахунок в Іспанії: які повноваження шукає банк, як іде перевірка (bastanteo), іноземна довіреність з апостилем, закриття рахунку.</span><span class="blog-card__date">20 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/vybory-29-noyabrya-vremennaya-zashita/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span><h2 class="blog-card__title">Вибори 29 листопада й тимчасовий захист: які правила змінює лише ЄС, а які — Іспанія</h2><span class="blog-card__desc">Вибори 29 листопада 2026 і тимчасовий захист: строк до 4 березня 2028 змінює лише Рада ЄС, картки TIE — наказ МВС, перехід на посвідку — декрет та інструкція.</span><span class="blog-card__date">18 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/ccse-dele-2027-ekzameny-na-grazhdanstvo/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Громадянство</span><span class="blog-card__tag">Іспити</span></span><h2 class="blog-card__title">Іспити на громадянство Іспанії у 2027 році: дати CCSE і DELE A2 та як записатися</h2><span class="blog-card__desc">Іспити на громадянство Іспанії 2027: дати CCSE і DELE A2, запис на DELE з 18 листопада, на CCSE з 23 листопада 2026, хто звільнений, коли замовляти документи.</span><span class="blog-card__date">18 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Спадщина</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Спадщина в Іспанії, якщо спадкоємець живе за кордоном: що оформити і в які строки</h2><span class="blog-card__desc">Спадщина в Іспанії, якщо спадкоємець живе за кордоном: NIE, довіреність з апостилем і перекладом, документи щодо померлого й шість місяців на податок.</span><span class="blog-card__date">18 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/soglasie-supruga-na-prodazhu-v-ukraine/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Згода другого з подружжя на продаж нерухомості в Україні: як оформити в Іспанії</h2><span class="blog-card__desc">Згода другого з подружжя на продаж квартири в Україні з Іспанії: з кінця травня 2026 року — лише нотаріально посвідчена. Коли не потрібна, що вписати, апостиль.</span><span class="blog-card__date">18 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/nasledstvo-v-ukraine-iz-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Спадщина</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Як прийняти спадщину в Україні, живучи в Іспанії</h2><span class="blog-card__desc">Спадщина в Україні з Іспанії: шість місяців на заяву, чому її не подають за довіреністю, як підписати в іспанського нотаріуса й надіслати в Україну.</span><span class="blog-card__date">18 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/kak-poluchit-spravku-o-peresechenii-granicy/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Довідка про перетин кордону України: як отримати з Іспанії, якщо в паспорті немає штампа</h2><span class="blog-card__desc">Довідка ДПСУ про перетин кордону: самостійно й безкоштовно (до 30 календарних днів) або через адвоката (на практиці 5–20 робочих днів). Апостиль не ставлять.</span><span class="blog-card__date">18 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/net-shtampa-v-pasporte-ukraina/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span><span class="blog-card__tag">Тимчасовий захист</span></span><h2 class="blog-card__title">Немає штампа про виїзд у паспорті: як підтвердити перетин кордону з Іспанії</h2><span class="blog-card__desc">Громадянам України штамп про виїзд ставлять лише на прохання, з 2026 року не штампує й Шенген (EES). Заднім числом штамп не ставлять, залишається довідка ДПСУ.</span><span class="blog-card__date">18 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="social" href="/uk/blog/soglasie-na-vyezd-rebenka-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Згода на виїзд дитини: чому поліція Іспанії її не видає</h2><span class="blog-card__desc">Поліцейський дозвіл на виїзд дають лише громадянам Іспанії. Для української чи російської дитини — нотаріальний шлях: коли згода потрібна і як її оформити.</span><span class="blog-card__date">18 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/identifikaciya-pensionerov-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span></span><h2 class="blog-card__title">Ідентифікація пенсіонера для ПФУ: як пройти з Іспанії до 31 грудня</h2><span class="blog-card__desc">Щорічна ідентифікація в ПФУ до 31 грудня: Дія.Підпис за 15 хв, відеодзвінок із фондом або консульство. Покроково з Іспанії — і що робити, якщо строк пропущено.</span><span class="blog-card__date">18 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/prodlenie-certificado-digital/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span><h2 class="blog-card__title">Як продовжити certificado digital FNMT онлайн і що робити, якщо вже не можна</h2><span class="blog-card__desc">Як продовжити електронний підпис FNMT (certificado digital) онлайн: останні 60 днів строку, лише один раз, три кроки. Що робити, якщо онлайн уже не можна.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/mezhdunarodnoe-voditelskoe-udostoverenie/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Транспорт</span></span><h2 class="blog-card__title">Міжнародне посвідчення водія в Іспанії: кому його видають і де воно потрібне</h2><span class="blog-card__desc">Міжнародне посвідчення водія в Іспанії: кому його видає DGT, скільки воно коштує й діє, де вистачає іспанських прав і що робити з українськими.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/srok-deystviya-spravok-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Реєстрація</span></span><h2 class="blog-card__title">Довідка «не старше 3 місяців»: хто в Іспанії встановлює цей строк</h2><span class="blog-card__desc">Скільки діє довідка про прописку (certificado de empadronamiento): за законом строку немає. Хто вимагає «не старше 3 місяців» і коли довідки не просять зовсім.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/obyazatelnaya-deklaraciya-irpf/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">IRPF</span></span><h2 class="blog-card__title">Чи потрібна декларація IRPF, якщо дохід менше 22 000 €</h2><span class="blog-card__desc">Чи потрібна декларація IRPF, якщо дохід менше 22 000 €: коли поріг 15 876 €, хто подає за будь-якого доходу й коли подати вигідно заради повернення податку.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/opozdanie-s-deklaraciey-irpf/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">IRPF</span></span><h2 class="blog-card__title">Запізнилися з декларацією IRPF: скільки доплатити і коли буває штраф</h2><span class="blog-card__desc">Запізнилися з декларацією IRPF: надбавка 1 % і ще 1 % за повний місяць, після року — 15 %, можливий штраф 100 € за декларацію до повернення і що змінює вимога.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/numero-de-referencia-renta/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">IRPF</span></span><h2 class="blog-card__title">Номер референції (número de referencia): як подати Renta за NIE</h2><span class="blog-card__desc">Як отримати номер референції (número de referencia) для Renta за NIE: номер носія з TIE, сума з минулої декларації або IBAN і скільки діє номер.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="work" href="/uk/blog/erte-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Робота</span><span class="blog-card__tag">Податки</span></span><h2 class="blog-card__title">ERTE в Іспанії: що це означає для працівника і як отримати допомогу</h2><span class="blog-card__desc">ERTE в Іспанії: що це означає для працівника, хто й у який строк подає заявку на допомогу в SEPE, скільки платять і коли після ERTE потрібна декларація IRPF.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/ne-skachivaetsya-certificado-fnmt/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span><h2 class="blog-card__title">Не завантажується сертифікат FNMT після візиту в офіс: що перевірити</h2><span class="blog-card__desc">Не завантажується сертифікат FNMT після візиту в офіс: той самий комп’ютер і браузер, програма FNMT (Configurador), пароль, помилки і коли потрібен новий запит.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/gde-podtverdit-lichnost-fnmt/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span><h2 class="blog-card__title">Де підтвердити особу для certificado digital, якщо у вас NIE</h2><span class="blog-card__desc">Де підтвердити особу для сертифіката FNMT (certificado digital) за NIE: які офіси приймають, як знайти найближчий, як записатися і що взяти із собою.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/perenos-certificado-digital/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span><h2 class="blog-card__title">Як перенести certificado digital на інший комп’ютер або телефон</h2><span class="blog-card__desc">Як перенести сертифікат FNMT на інший комп’ютер чи телефон: копія .pfx або .p12 з паролем, експорт та імпорт за інструкціями FNMT і чому другий не потрібен.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/clave-registraciya-nie/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span><h2 class="blog-card__title">Cl@ve для іноземців з NIE: як зареєструватися</h2><span class="blog-card__desc">Як зареєструватися в Cl@ve з NIE: лист-запрошення, електронний сертифікат або візит до офісу, де знайти номер носія на TIE і що робити в разі помилок.</span><span class="blog-card__date">11 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/generalnaya-doverennost-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Генеральна довіреність в Іспанії: що за нею можна зробити, а що ні</h2><span class="blog-card__desc">Генеральна довіреність в Іспанії: що за нею може представник, чому продати чи заставити майно можна лише за прямим повноваженням і що вписати.</span><span class="blog-card__date">5 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/prodat-kvartiru-v-ispanii-po-doverennosti/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Нерухомість</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Як продати квартиру в Іспанії, якщо ви виїжджаєте: довіреність і податок продавця-нерезидента</h2><span class="blog-card__desc">Як продати квартиру в Іспанії за довіреністю, якщо ви виїжджаєте: що вписати, де підписати, утримання 3 %, Modelo 210 і муніципальний податок (plusvalía).</span><span class="blog-card__date">5 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/svidetelstvo-o-brake-ukraina-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Свідоцтво про шлюб з України, не виїжджаючи з Іспанії: дублікат, витяг, апостиль</h2><span class="blog-card__desc">Свідоцтво про шлюб з України для Іспанії: де його просять, коли замість дубліката дають витяг, чи потрібен апостиль і який переклад, чи є строк дії.</span><span class="blog-card__date">5 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/modelo-720-kvartira-v-ukraine-ili-rossii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">Modelo 720</span></span><h2 class="blog-card__title">Modelo 720 до 31 березня 2027: квартира й рахунки в Україні чи Росії</h2><span class="blog-card__desc">Modelo 720 за 2026 рік подають до 31 березня 2027. Як рахувати квартиру в Україні чи Росії — куплену, успадковану, приватизовану — і за яким курсом.</span><span class="blog-card__date">5 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/modifikaciya-vremennoy-zashity/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span><h2 class="blog-card__title">Модифікація тимчасового захисту в Іспанії: кому посвідка на 4 роки, а кому на рік</h2><span class="blog-card__desc">Модифікація тимчасового захисту в Іспанії за ст. 191: кому посвідка на 4 роки, кому на рік, умови для найму та ФОП (autónomo) і як не втратити захист.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/s-vremennoy-zashity-na-vizu-kochevnika/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span><h2 class="blog-card__title">З тимчасового захисту на посвідку цифрового кочівника: подання в UGE з Іспанії</h2><span class="blog-card__desc">Віза цифрового кочівника для українців на тимчасовому захисті: з 16 квітня 2026 року подають з Іспанії, без консульства. Умови, ФОП, соцстрах і податки.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/semya-tsifrovogo-kochevnika/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Віза цифрового кочівника із сім’єю: хто може їхати й що довести кожному</h2><span class="blog-card__desc">Віза цифрового кочівника й сім’я: чоловік чи дружина, діти й батьки подають з вами або пізніше. Це не возз’єднання, рік чекати не треба. Що довести кожному.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-iz-ispanii-v-rossiyu/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Росія</span></span><h2 class="blog-card__title">Як оформити довіреність в Іспанії для Росії у 2026 році</h2><span class="blog-card__desc">Як оформити довіреність в Іспанії для Росії: іспанський нотаріус, апостиль, переклад у Росії, що вписати для Росреєстру, закон 284-ФЗ.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="social" href="/uk/blog/grazhdanstvo-rebenku-rodivshemusya-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Громадянство</span></span><h2 class="blog-card__title">Громадянство дитині, яка народилася в Іспанії: коли подавати і з чого почати</h2><span class="blog-card__desc">Дитина, народжена в Іспанії, може отримати громадянство не з народження, а через рік проживання за своєю посвідкою. Коли подавати й яка посвідка потім у батьків.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/otkaz-ot-vremennoy-zashity/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span><h2 class="blog-card__title">Відмова від тимчасового захисту: як подати й що зробити до неї</h2><span class="blog-card__desc">Відмову від тимчасового захисту подають після схвалення нової посвідки й до запиту картки TIE. Куди й як подати, як оформити за дитину, що зробити з правами.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/grazhdanstvo-po-braku-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Громадянство Іспанії за шлюбом: посвідка чоловікові чи дружині на 5 років і подання через рік</h2><span class="blog-card__desc">Громадянство Іспанії за шлюбом: коли подавати після року шлюбу й проживання. Посвідка дружині чи чоловіку іспанця на 5 років, партнерам і з тимчасового захисту.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/prosrochennyy-pasport-notarius-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Прострочений паспорт України: що можна підписати в нотаріуса в Іспанії</h2><span class="blog-card__desc">Паспорт України прострочений: іспанський нотаріус прийме чинну TIE, а картки тимчасового захисту продовжено до 4 березня 2027. Що підписати зараз і що далі.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/prodlenie-vnzh-kochevnika/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Віддалена робота</span></span><h2 class="blog-card__title">Продовження посвідки цифрового кочівника: коли подаватися і що перевірить UGE</h2><span class="blog-card__desc">Продовження посвідки цифрового кочівника в Іспанії: на два роки, якщо умови збереглися. Коли подаватися, що перевірить UGE і чим небезпечна перерва у внесках.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/otvet-na-requerimiento-uge-viza-kochevnika/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Віддалена робота</span></span><h2 class="blog-card__title">Запит UGE щодо візи кочівника: як відповісти за 10 днів</h2><span class="blog-card__desc">Запит UGE (requerimiento) щодо візи цифрового кочівника: як рахувати 10 робочих днів, коли просити ще 5 днів і чим закрити часті пункти 2026 року.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/grazhdanstvo-ispanii-cherez-10-let/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Громадянство</span></span><h2 class="blog-card__title">Громадянство Іспанії через 10 років: як рахувати строк і які документи готувати заздалегідь</h2><span class="blog-card__desc">Громадянство Іспанії через 10 років: з якої дати рахувати строк, чи зарахують тимчасовий захист і які документи з України та Росії замовити заздалегідь.</span><span class="blog-card__date">1 листопада 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/otvet-na-requerimiento-extranjeria-soglasie-roditelya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Запит Extranjería на згоду другого з батьків: як відповісти за 10 днів</h2><span class="blog-card__desc">Запит Extranjería за ст. 160 (посвідка дитини) просить нотаріальну згоду другого з батьків. Як рахувати 10 робочих днів, який акт приймуть, хто подає відповідь.</span><span class="blog-card__date">24 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-iz-ispanii-v-ukrainu/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Довіреність з Іспанії для України: як оформити у 2026 році</h2><span class="blog-card__desc">Як оформити в Іспанії довіреність для України: в іспанського нотаріуса чи в консульстві, апостиль, переклад, надсилання оригіналу, що вписати в текст.</span><span class="blog-card__date">2 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/vremennaya-zashita-bez-shtampa/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Тимчасовий захист</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Тимчасовий захист в Іспанії без штампа: чим довести виїзд</h2><span class="blog-card__desc">З 5 серпня 2026 року нові заявники на тимчасовий захист доводять виїзд з України. Чому штампа немає, чим його замінити й кого правило не стосується.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/vremennaya-zashita-pereezd-iz-drugoy-strany-es/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span><h2 class="blog-card__title">З Польщі чи Німеччини до Іспанії на тимчасовий захист: що змінилося у 2026 році</h2><span class="blog-card__desc">Переїзд з Польщі чи Німеччини до Іспанії — нова заява на тимчасовий захист і перевірка виїзду з України. Орієнтир 90 днів, «Резерв+» і довідка ДПСУ.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/net-shtampa-o-vezde-v-ispaniyu/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Немає штампа про в’їзд до Іспанії: EES і як довести дату в’їзду</h2><span class="blog-card__desc">З 10 квітня 2026 року Шенген записує в’їзди в EES замість штампа, Україна штампує на прохання. Чим підтвердити дату: EES, заява про в’їзд, довідка ДПСУ.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/larga-duracion-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Тимчасовий захист</span></span><h2 class="blog-card__title">ПМП в Іспанії після тимчасового захисту: коли подаватися і що перевірити заздалегідь</h2><span class="blog-card__desc">Роки на тимчасовому захисті входять у 5 років для довгострокової резиденції (larga duración). Коли подаватися, як рахувати поїздки, що з пропискою й довідками.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/dohod-dlya-vizy-nomada/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Віза</span><span class="blog-card__tag">Віддалена робота</span></span><h2 class="blog-card__title">Дохід для візи цифрового кочівника у 2026 році: скільки потрібно й як довести</h2><span class="blog-card__desc">Поріг 2026 року для візи цифрового кочівника: 34 188 € брутто на рік, це 2 442 € при 14 виплатах або 2 849 € при 12. Надбавки на сім’ю й чим підтвердити дохід.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/ukrainskie-prava-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Транспорт</span></span><h2 class="blog-card__title">Українські права в Іспанії: скільки за ними можна їздити і як обміняти без помилок</h2><span class="blog-card__desc">За тимчасового захисту українські права діють, поки діє захист. Коли їх міняти, збори 2026 року, медична довідка на 90 днів і коли обмін неможливий.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="social" href="/uk/blog/posobiya-imv-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Допомоги</span><span class="blog-card__tag">Тимчасовий захист</span></span><h2 class="blog-card__title">Допомоги в Іспанії у 2026 році: що реально належить із тимчасовим захистом</h2><span class="blog-card__desc">IMV у 2026-му — до 733,60 € на місяць на одного, дитяча надбавка — до 115 € на дитину. Кому належить із тимчасовим захистом, куди подавати, що доплатить регіон.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/spravka-o-semeynom-polozhenii-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Шлюб в Іспанії: який документ про сімейний стан з України потрібен РАЦСу</h2><span class="blog-card__desc">Довідку про сімейний стан в Україні не видають. Що подавати замість неї до іспанського РАЦСу чи нотаріусу, як бути чоловікам 18–60 і тим, хто вже був у шлюбі.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/svidetelstvo-o-rozhdenii-ukraina-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Свідоцтво про народження з України, не виїжджаючи з Іспанії</h2><span class="blog-card__desc">Повторне свідоцтво про народження чи шлюб з України рівноцінне оригіналу. Хто отримає його за вас, чому радянський бланк не апостилюють і що потрібно в Іспанії.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/proishozhdenie-sredstv-bank-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Фінанси</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Банк запитав, звідки гроші: які документи підготувати</h2><span class="blog-card__desc">Чому іспанський банк і нотаріус перевіряють походження коштів і які документи потрібні для грошей від продажу квартири в Україні, спадщини, подарунка й позики.</span><span class="blog-card__date">1 жовтня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/konsulskie-uslugi-muzhchinam/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Консульство відмовило чоловікові 18–60 років: що робити з документами</h2><span class="blog-card__desc">З серпня 2026 консульство приймає чоловіків 18–60 лише з військово-обліковим документом. Кого стосується, винятки, як зробити довіреність у нотаріуса в Іспанії.</span><span class="blog-card__date">15 серпня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/spravka-o-nesudimosti-ispaniya-ukraina/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Україна</span></span><h2 class="blog-card__title">Довідка про несудимість: дві різні довідки, які плутають</h2><span class="blog-card__desc">Іспанська certificado de antecedentes penales і українська довідка про несудимість — різні документи. Яка потрібна вам, як отримати з Іспанії, що з апостилем.</span><span class="blog-card__date">15 серпня 2026</span></span></a>
+<a class="blog-card" data-cat="social" href="/uk/blog/rebenok-rodilsya-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Діти</span><span class="blog-card__tag">Документи</span></span><h2 class="blog-card__title">Дитина народилася в Іспанії: які документи потрібні українській родині</h2><span class="blog-card__desc">Посольство не видає українського свідоцтва дитині, народженій в Іспанії. Реальний порядок: Registro Civil, апостиль, переклад, громадянство й паспорт.</span><span class="blog-card__date">15 серпня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/nasledstvo-v-ispanii/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Спадщина</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Спадщина в Іспанії: що робити в перші місяці</h2><span class="blog-card__desc">Спадщина в Іспанії: шість місяців на податок (impuesto de sucesiones), довідка про заповіт, довіреність замість перельотів. Розбираємо порядок крок за кроком.</span><span class="blog-card__date">15 серпня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/separacion-de-bienes-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Шлюбний контракт (separación de bienes) в Іспанії: як захистити активи</h2><span class="blog-card__desc">Як оформити роздільне володіння майном (separación de bienes) в Іспанії в нотаріуса. Коли потрібен шлюбний контракт, документи, визнання в Україні/РФ.</span><span class="blog-card__date">29 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/razvod-ispaniya-notarius/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Розлучення в Іспанії через нотаріуса: швидше й дешевше, ніж суд</h2><span class="blog-card__desc">Розлучення за згодою в Іспанії через нотаріуса за 1-2 зустрічі, без суду. Умови, документи, визнання в Україні/РФ.</span><span class="blog-card__date">29 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/doverennost-na-russkom/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Довіреність в Іспанії російською мовою за 30 хвилин</h2><span class="blog-card__desc">Довіреність в Іспанії за 30 хвилин рідною мовою (РОС/УКР/ENG). Нотаріально засвідчена: банки, продаж, представництво.</span><span class="blog-card__date">28 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/carta-de-invitacion-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Carta de invitación в Іспанії через нотаріуса — день у день замість 2 місяців у поліції</h2><span class="blog-card__desc">Запрошення родича з України чи Росії (carta de invitación) оформлюємо в нотаріуса в Аліканте день у день, без запису в поліцію. Ставимо апостиль.</span><span class="blog-card__date">28 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/matrimonio-ispaniya-inostrancev/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span><span class="blog-card__tag">Сім’я</span></span><h2 class="blog-card__title">Весілля в Іспанії для іноземців: шлюб у нотаріуса чи в РАЦСі</h2><span class="blog-card__desc">Шлюб в Іспанії для іноземців: boda civil у нотаріуса або в Registro Civil. Документи, строки. Супровід рідною мовою.</span><span class="blog-card__date">28 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/modelo-030/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Податкова</span></span><h2 class="blog-card__title">Modelo 030: реєстрація та зміна даних у податковій Іспанії</h2><span class="blog-card__desc">Modelo 030: форма реєстрації та зміни даних у Hacienda. Кому потрібен, як заповнити, подання онлайн і особисто. Короткий гайд.</span><span class="blog-card__date">26 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/certificado-digital/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Електронний підпис</span></span><h2 class="blog-card__title">Certificado digital: електронний підпис в Іспанії 2026</h2><span class="blog-card__desc">Електронний підпис (certificado digital) в Іспанії: запит у FNMT, візит з NIE, встановлення в браузер. Безкоштовно, до 4 років. Ведемо до готового підпису.</span><span class="blog-card__date">26 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/certificado-empadronamiento/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span></span><h2 class="blog-card__title">Certificado de empadronamiento: як отримати виписку з падрону</h2><span class="blog-card__desc">Довідка про прописку (certificado de empadronamiento): види, як отримати в мерії або онлайн. Розберемо, яка версія потрібна для посвідки, школи чи банку.</span><span class="blog-card__date">25 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/arraigo-laboral-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span></span><h2 class="blog-card__title">Arraigo laboral — посвідка на проживання через 2 роки роботи в Іспанії</h2><span class="blog-card__desc">Arraigo laboral: посвідка на проживання в Іспанії через 2 роки роботи. Умови, документи, відмінність від arraigo social, строки. Гід 2026.</span><span class="blog-card__date">25 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="life" href="/uk/blog/seguro-hogar-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Житло</span></span><h2 class="blog-card__title">Страховка житла в Іспанії: як вибрати seguro de hogar</h2><span class="blog-card__desc">Страховка житла в Іспанії (seguro de hogar): коли її вимагає банк чи орендодавець, чим continente відрізняється від contenido. Розбираємо поліс до підпису.</span><span class="blog-card__date">25 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/arraigo-social-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span></span><h2 class="blog-card__title">Arraigo social — посвідка на проживання через 2 роки життя в Іспанії</h2><span class="blog-card__desc">Посвідка за соціальним укоріненням (arraigo social): два роки життя в Іспанії, падрон, несудимість, договір або кошти. Рахуємо ваш строк і збираємо комплект.</span><span class="blog-card__date">24 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/zamena-pasporta-ukraina-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span></span><h2 class="blog-card__title">Заміна українського паспорта в Іспанії 2026</h2><span class="blog-card__desc">Заміна українського паспорта в Іспанії 2026: паспортні сервіси у Валенсії, Мадриді та Барселоні, консульства, внутрішній паспорт, ціни й чесні строки.</span><span class="blog-card__date">24 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="work" href="/uk/blog/otkryt-sl-biznes-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Бізнес</span><span class="blog-card__tag">Юридичне</span></span><h2 class="blog-card__title">Як відкрити SL (ТОВ) в Іспанії: покроковий гайд 2026</h2><span class="blog-card__desc">Як відкрити Sociedad Limitada (SL/ТОВ) в Іспанії: статутний капітал, нотаріус, реєстрація, податки. Покроковий гайд для іноземців 2026.</span><span class="blog-card__date">10 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/neobanki-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Банки</span><span class="blog-card__tag">Фінанси</span></span><h2 class="blog-card__title">Необанки в Іспанії 2026: Wise, Revolut, N26 для нерезидентів і українців</h2><span class="blog-card__desc">Wise, Revolut, N26 — чи можна користуватися ними замість іспанського банку? Порівняння необанків для українців і нерезидентів в Іспанії 2026.</span><span class="blog-card__date">1 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="social" href="/uk/blog/socialnye-posobiya-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Допомоги</span><span class="blog-card__tag">Соціальна допомога</span></span><h2 class="blog-card__title">Соціальні допомоги в Іспанії для українців 2026: IMV, RMI, пільги</h2><span class="blog-card__desc">Які соціальні допомоги доступні українцям в Іспанії у 2026 році: IMV, регіональні допомоги, допомога з житлом, пільги. Хто має право і як подати заяву.</span><span class="blog-card__date">1 квітня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/viza-tsifrovogo-nomada-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Віза</span><span class="blog-card__tag">Віддалена робота</span></span><h2 class="blog-card__title">Віза цифрового кочівника в Іспанії 2026: вимоги, документи, підводні камені</h2><span class="blog-card__desc">Digital Nomad Visa Іспанія 2026: хто може отримати, вимоги до доходу, документи, податкові наслідки. Для віддалених працівників і фрилансерів.</span><span class="blog-card__date">20 березня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/vossoedineniye-semi-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Сім’я</span><span class="blog-card__tag">Посвідка на проживання</span></span><h2 class="blog-card__title">Возз’єднання сім’ї в Іспанії (reagrupación familiar): хто може і як</h2><span class="blog-card__desc">Reagrupación familiar в Іспанії: хто може перевезти сім’ю, документи, умови, строки. Для українців і російськомовних із посвідкою на проживання в Іспанії.</span><span class="blog-card__date">15 березня 2026</span></span></a>
+<a class="blog-card" data-cat="social" href="/uk/blog/shkola-deti-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Сім’я</span><span class="blog-card__tag">Освіта</span></span><h2 class="blog-card__title">Як записати дитину до школи в Іспанії: гід для українських батьків</h2><span class="blog-card__desc">Як записати дитину до іспанської школи: colegios, документи, мовні класи для українських дітей. Покроковий гід для батьків-українців.</span><span class="blog-card__date">5 березня 2026</span></span></a>
+<a class="blog-card" data-cat="life" href="/uk/blog/tarjeta-sanitaria-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Здоров’я</span><span class="blog-card__tag">Медицина</span></span><h2 class="blog-card__title">Tarjeta Sanitaria в Іспанії: як отримати медичну картку</h2><span class="blog-card__desc">Як отримати tarjeta sanitaria (медичну картку) в Іспанії. Хто має право, які документи потрібні, картка SIP у різних регіонах.</span><span class="blog-card__date">1 березня 2026</span></span></a>
+<a class="blog-card" data-cat="work" href="/uk/blog/irpf-nalogi-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Податки</span><span class="blog-card__tag">IRPF</span></span><h2 class="blog-card__title">IRPF і податки в Іспанії 2026: хто платить, скільки й коли</h2><span class="blog-card__desc">Податок на доходи (IRPF) в Іспанії: хто вважається резидентом, ставки 2026, строки подання декларації та штрафи. Перевіримо ваш статус і подамо за вас.</span><span class="blog-card__date">20 лютого 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/zamena-prav-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Транспорт</span></span><h2 class="blog-card__title">Заміна українських водійських прав на іспанські 2026: покроковий гайд</h2><span class="blog-card__desc">Заміна українських прав на іспанські без іспиту (canje): збір DGT 28,87 €, на обмін є 6 місяців після переїзду. Перевіримо ваш випадок до запису в DGT.</span><span class="blog-card__date">15 лютого 2026</span></span></a>
+<a class="blog-card" data-cat="life" href="/uk/blog/arenda-zhilya-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Житло</span><span class="blog-card__tag">Оренда</span></span><h2 class="blog-card__title">Як орендувати квартиру в Іспанії: повний гайд для українців і російськомовних</h2><span class="blog-card__desc">Як орендувати квартиру в Іспанії: contrato de arrendamiento, депозит, комуналка, що перевірити перед підписанням. Гід для українців.</span><span class="blog-card__date">10 лютого 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/vnzh-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Посвідка на проживання</span><span class="blog-card__tag">Статус</span></span><h2 class="blog-card__title">Як отримати посвідку на проживання в Іспанії: повний гід для українців і російськомовних</h2><span class="blog-card__desc">Види посвідок в Іспанії: тимчасовий захист і укоріненість (arraigo) — соціальна, трудова, сімейна. Звіряємо вимоги вашої провінції й ведемо подання.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+<a class="blog-card" data-cat="vnzh" href="/uk/blog/temporalnaya-zashita/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Тимчасовий захист</span><span class="blog-card__tag">2026</span></span><h2 class="blog-card__title">Тимчасовий захист в Іспанії: що змінилося 5 серпня</h2><span class="blog-card__desc">Що насправді змінилося для українців із 5 серпня 2026 року. Розбираємо три неточності, які розійшлися мережами, — кожна змінює висновок.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/nie-tie-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Статус</span></span><h2 class="blog-card__title">NIE і TIE в Іспанії: у чому різниця і як отримати</h2><span class="blog-card__desc">Номер іноземця (NIE) і картка резидента (TIE): у чому різниця, де й у якому порядку отримувати. Знаходимо запис, заповнюємо форми, супроводжуємо на прийомі.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/padron-municipal/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Реєстрація</span></span><h2 class="blog-card__title">Прописка в Іспанії (padrón municipal): навіщо потрібна і як оформити</h2><span class="blog-card__desc">Прописка (padrón) в Іспанії: які документи просить мерія, як стати на облік без договору оренди й NIE, строк довідки. Супроводжуємо рідною мовою.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+<a class="blog-card" data-cat="docs" href="/uk/blog/apostil-perevod/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Документи</span><span class="blog-card__tag">Нотаріус</span></span><h2 class="blog-card__title">Апостиль і присяжний переклад в Іспанії: що це й навіщо потрібно</h2><span class="blog-card__desc">Апостиль чи присяжний переклад в Іспанії: різниця, де отримати, ціна, строки. Гід для українців і російськомовних.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/bank-nerezident/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Банк</span><span class="blog-card__tag">Фінанси</span></span><h2 class="blog-card__title">Як відкрити рахунок в іспанському банку іноземцю</h2><span class="blog-card__desc">Як відкрити рахунок в іспанському банку іноземцю — резиденту й нерезиденту. Скільки це триває, що просять банки, що робити в разі відмови.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+<a class="blog-card" data-cat="finance" href="/uk/blog/perevod-deneg-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Фінанси</span><span class="blog-card__tag">Перекази</span></span><h2 class="blog-card__title">Як переказати гроші в Іспанію у 2026 році</h2><span class="blog-card__desc">Як переказати гроші в Іспанію з України та Росії у 2026 році: що працює легально, ліміти, строки. Чому банк заморожує переказ і що робити.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+<a class="blog-card" data-cat="work" href="/uk/blog/autonomo-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Autónomo</span><span class="blog-card__tag">Податки</span></span><h2 class="blog-card__title">Реєстрація autónomo в Іспанії: податки, внески, як працювати легально</h2><span class="blog-card__desc">Реєстрація autónomo в Іспанії: tarifa plana, внески RETA, квартальні IRPF та IVA, реальні витрати. Гід для українців.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+<a class="blog-card" data-cat="life" href="/uk/blog/meditsinskaya-strahovka-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Страхування</span><span class="blog-card__tag">Медицина</span></span><h2 class="blog-card__title">Медичне страхування в Іспанії: державне й приватне</h2><span class="blog-card__desc">Tarjeta sanitaria в Іспанії та приватні страховки (Sanitas, Adeslas, Asisa) для посвідки на проживання. Ціни, плюси й мінуси.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+<a class="blog-card" data-cat="life" href="/uk/blog/pokupka-nedvizhimosti-ispaniya/"><span class="blog-card__body"><span class="blog-card__tags"><span class="blog-card__tag">Нерухомість</span><span class="blog-card__tag">Інвестиції</span></span><h2 class="blog-card__title">Купівля нерухомості в Іспанії: покроковий гід для іноземців</h2><span class="blog-card__desc">Як іноземцю купити нерухомість в Іспанії: процес від NIE до нотаріуса, податки IVA та ITP, іпотека для нерезидентів, типові підводні камені.</span><span class="blog-card__date">15 січня 2026</span></span></a>
+</div>
       </div>
       <button class="blog-more" id="blog-more" type="button" hidden>Показати ще <span>0</span></button>
 <script>

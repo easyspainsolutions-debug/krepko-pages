@@ -70,7 +70,7 @@ Krepko берёт на себя подготовку документов, пе�
 
 ## Полезное
 
-- [Блог](https://krepko.es/blog/) — 88 разборов: ВНЖ, банки, налоги, жильё, документы, работа. Новые статьи проверены по первоисточникам (BOE, SEM, DGT, Seguridad Social, законы Украины), даты сверки указаны в тексте.
+- [Блог](https://krepko.es/blog/) — 128 разборов: ВНЖ, банки, налоги, жильё, документы, работа. Новые статьи проверены по первоисточникам (BOE, SEM, DGT, Seguridad Social, законы Украины), даты сверки указаны в тексте.
 
 ## Согласие второго родителя для Extranjería (новое, октябрь 2026)
 
@@ -129,7 +129,7 @@ Krepko берёт на себя подготовку документов, пе�
 
 ## Блог на украинском (ноябрь 2026)
 
-- [Життя в Іспанії: як усе влаштовано](https://krepko.es/uk/blog/) — Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами; частина статей — російською.
+- [Життя в Іспанії: як усе влаштовано](https://krepko.es/uk/blog/) — Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами.
 - [Ідентифікація пенсіонера для ПФУ: як пройти з Іспанії до 31 грудня](https://krepko.es/uk/blog/identifikaciya-pensionerov-ispaniya/) — Ідентифікацію щороку проходять усі, хто отримує українську пенсію та перебуває за кордоном не менше ніж 183 дні на рік (постанова Кабінету Міністрів України № 299). Діє вона на календарний рік: пройдена в 2025-му покриває 2026-й, а щоб пенсія надходила в 2027-му — пройдіть заново до 31 грудня 2026 року.
 - [Довідка про перетин кордону України: як отримати з Іспанії, якщо в паспорті немає штампа](https://krepko.es/uk/blog/kak-poluchit-spravku-o-peresechenii-granicy/) — Довідку видає Головний центр обробки спеціальної інформації ДПСУ (ГЦОСІ) в Києві. Довідки немає в «Дії», і консульство її не видає: такого каналу ми станом на 1 жовтня 2026 року не знайшли. Самостійний запит безкоштовний: заяву й скан закордонного паспорта надсилають на e-mail або поштою, за законом відповідь дають протягом 30 календарних днів.
 - [Як прийняти спадщину в Україні, живучи в Іспанії](https://krepko.es/uk/blog/nasledstvo-v-ukraine-iz-ispanii/) — На прийняття спадщини в Україні за загальним правилом дається шість місяців з дня смерті (ст. 1270 Цивільного кодексу України). Заяву подають особисто або надсилають нотаріусові поштою з нотаріально засвідченим підписом, а за довіреністю її не приймають (ст. 1269 ЦК, п. 3.6 гл. 10 Порядку № 296/5).
@@ -373,7 +373,29 @@ Krepko берёт на себя подготовку документов, пе�
 
 ### Блог
 
-- [Жизнь в Испании на русском — 108 гайдов](https://krepko.es/blog/) — 108 практических гайдов: ВНЖ, банк, autónomo, апостиль, доверенности, налоги, жильё, школа. Для украинцев и русскоязычных — конкретно, без воды.
+- [Жизнь в Испании на русском — 128 гайдов](https://krepko.es/blog/) — 128 практических гайдов: ВНЖ, банк, autónomo, апостиль, доверенности, налоги, жильё, школа. Для украинцев и русскоязычных — конкретно, без воды.
+- [Продать квартиру в Украине, живя в Испании: доверенность](https://krepko.es/blog/prodat-kvartiru-v-ukraine-iz-ispanii/) — Как продать квартиру в Украине, если вы живёте в Испании: доверенность у испанского нотариуса, согласие супруга, право получить деньги, апостиль, сроки.
+- [Справка о несудимости из России для Испании: какая нужна](https://krepko.es/blog/spravka-o-nesudimosti-iz-rossii-dlya-ispanii/) — Какую справку о несудимости из России примут Extranjería и Минюст Испании: бумажная справка МВД с апостилем, страны за пять лет, срок к подаче, перевод.
+- [Доверенность на банк в Украине из Испании: депозит, счёт](https://krepko.es/blog/doverennost-na-bank-v-ukraine-iz-ispanii/) — Депозит, счёт, наличные или ячейка в банке Украины, а вы в Испании: что представитель сделает по доверенности, что нет и как её принимает банк.
+- [Как доказать родство в Испании при разных фамилиях](https://krepko.es/blog/kak-dokazat-rodstvo-v-ispanii/) — Фамилия по браку, после развода, другая латиница: какое свидетельство закрывает каждый разрыв в цепочке и когда помогает нотариальный акт в Испании.
+- [Свидетельство о рождении из России для Испании](https://krepko.es/blog/svidetelstvo-o-rozhdenii-iz-rossii-dlya-ispanii/) — Какое российское свидетельство о рождении примут в Испании для брака, ВНЖ и гражданства: старый бланк или повторное, апостиль, присяжный перевод.
+- [Доверенность на покупку квартиры в Испании](https://krepko.es/blog/doverennost-na-pokupku-kvartiry-v-ispanii/) — Покупаете квартиру в другом городе Испании или из-за границы? Какие шаги сделки закрывает доверенность, что в неё вписать и где её подписать.
+- [Согласие супруга на продажу квартиры в Испании](https://krepko.es/blog/soglasie-supruga-na-prodazhu-v-ispanii/) — Продаёте квартиру в Испании, а муж или жена в другой стране? Когда нотариус потребует согласие супруга, в какой форме его примут и как подписать без поездки.
+- [Свидетельство о браке из России для ВНЖ супругу](https://krepko.es/blog/svidetelstvo-o-brake-iz-rossii-dlya-vnzh/) — Российское свидетельство о браке для воссоединения семьи, ВНЖ супругу и гражданства Испании: почему старое могут не принять, апостиль, перевод, срок.
+- [Заверить подпись у нотариуса в Испании для другой страны](https://krepko.es/blog/zaverenie-podpisi-dlya-drugoy-strany/) — Как заверить подпись у нотариуса в Испании под заявлением, согласием или анкетой для Грузии, Казахстана, Израиля или Украины: форма, язык, апостиль.
+- [Заверенная копия испанского документа для другой страны](https://krepko.es/blog/zaverennaya-kopiya-dlya-drugoy-strany/) — Просят нотариальную копию диплома, TIE или справки с апостилем для другой страны: когда хватает копии, что заверяет нотариус и кто ставит апостиль.
+- [Наследство в России, если вы живёте в Испании](https://krepko.es/blog/nasledstvo-v-rossii-iz-ispanii/) — Как принять наследство в России, если вы живёте в Испании: заявление или доверенность у испанского нотариуса, апостиль и срок шесть месяцев.
+- [Как узнать, есть ли наследство в Испании](https://krepko.es/blog/kak-uznat-o-nasledstve-v-ispanii/) — Родственник умер в Испании: как узнать, было ли завещание, квартира, счёт или страховка. Справки Минюста, Registro de la Propiedad, Catastro и банки.
+- [Отказ от наследства в Испании, если у умершего долги](https://krepko.es/blog/otkaz-ot-nasledstva-s-dolgami/) — Долги умершего в Испании: отказ у нотариуса, принятие по описи, 30 дней после требования кредитора, что считается принятием и как подписать отказ из-за границы.
+- [Свидетельство о разводе из России для Испании](https://krepko.es/blog/svidetelstvo-o-razvode-iz-rossii-dlya-ispanii/) — Новый брак в Испании после развода в России: чем доказать развод, почему решение суда не всегда подходит, где ставят апостиль и что нужно для Registro Civil.
+- [Доверенность на машину в Испании: продать без вас](https://krepko.es/blog/doverennost-na-avtomobil-ispaniya/) — Когда в Tráfico хватит бланка DGT, а когда нужна доверенность у нотариуса, что в неё вписать, чтобы машину продали или сняли с учёта без вас.
+- [Спонсорское письмо для визы в Испанию: когда к нотариусу](https://krepko.es/blog/sponsorskoe-pismo-dlya-vizy-v-ispaniyu/) — Родственник едет в Испанию за ваш счёт: чем спонсорское письмо отличается от приглашения, что проверяет консульство и когда подпись заверяют у нотариуса.
+- [Справка о семейном положении из России для брака](https://krepko.es/blog/spravka-o-semeynom-polozhenii-iz-rossii-dlya-braka/) — Какой российский документ заменяет certificado de estado civil для брака в Испании: справка № 15, апостиль, присяжный перевод и что нужно разведённым.
+- [Заявление под присягой у нотариуса (declaración jurada)](https://krepko.es/blog/zayavlenie-pod-prisyagoy-u-notariusa/) — Просят заявление под присягой (declaración jurada): когда хватает бланка, когда нужен нотариус, что дадут заявления соседей для arraigo и где нужен апостиль.
+- [Pareja de hecho для иностранцев: регистрация и ВНЖ](https://krepko.es/blog/pareja-de-hecho-dlya-inostrancev/) — Pareja de hecho в Мадриде, Валенсии, Аликанте, Мурсии, Барселоне и Малаге: реестр или нотариус, справки для иностранца и что союз даёт для ВНЖ.
+- [Брак по доверенности в Испании (matrimonio por poderes)](https://krepko.es/blog/brak-po-doverennosti-v-ispanii/) — Брак в Испании, если жених или невеста не может приехать: когда закон разрешает брак по доверенности, как оформить её в Украине и кто решает, примут ли её.
+- [Ипотека в Испании иностранцу: какие документы перевести](https://krepko.es/blog/dokumenty-dlya-ipoteki-inostrancu/) — Какие справки о доходах, декларации и выписки банк в Испании просит у иностранца, когда нужны апостиль и присяжный перевод и на чём пакет возвращают.
+- [Договор займа от родителей на квартиру в Испании](https://krepko.es/blog/dogovor-zayma-na-kvartiru-ot-roditeley/) — Деньги от родителей на квартиру в Испании: чем заём отличается от подарка для Hacienda и банка, зачем договор и Modelo 600, что даёт нотариус.
 - [Пустая квартира в Испании: Modelo 210 до 31.12](https://krepko.es/blog/modelo-210-pustaya-kvartira-nerezident/) — Налог нерезидента за пустующую квартиру в Испании: кто подаёт Modelo 210, а кто IRPF, 1,1 % или 2 % кадастровой стоимости, ставки 19 и 24 %, срок за 2025 год.
 - [Апостиль на украинский документ из Испании](https://krepko.es/blog/apostil-na-ukrainskiy-dokument-iz-ispanii/) — Кто в Украине ставит апостиль: Минюст, МОН, МВД или МИД. Оригинал или копия, что делать с советским бланком и как получить апостиль, находясь в Испании.
 - [Где поставить апостиль в Испании для Украины](https://krepko.es/blog/apostil-na-ispanskiy-dokument-dlya-ukrainy/) — Кто в Испании ставит апостиль на свидетельство о рождении, доверенность или справку о несудимости для Украины, как проверить его онлайн и что с переводом.
@@ -518,7 +540,7 @@ Krepko берёт на себя подготовку документов, пе�
 - [Переклад документів в Іспанії: присяжний чи нотаріальний](https://krepko.es/uk/traduccion/) — Який переклад прийме ваш орган: присяжний — для extranjería і Registro Civil, зроблений в Україні — для нотаріуса й банку. Підбираємо й організовуємо.
 - [Банківські питання в Іспанії українською](https://krepko.es/uk/banca/) — Рахунок, розблокування, іпотека та інші банківські питання в Іспанії — українською та російською, з представником у відділенні банку.
 - [Лист із суду, поліції чи податкової: передаємо адвокату](https://krepko.es/uk/juridico/) — Лист із суду, поліції чи податкової в Іспанії? Перекладаємо, пояснюємо строк відповіді, передаємо вас адвокату за профілем справи й супроводжуємо на зустрічах.
-- [Документи й життя в Іспанії — блог](https://krepko.es/uk/blog/) — Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами; частина статей — російською.
+- [Документи й життя в Іспанії — блог](https://krepko.es/uk/blog/) — Розбори для українців в Іспанії: документи з України, нотаріус, посвідка на проживання, податки. Пишемо за першоджерелами.
 
 ### Versión en español
 
@@ -533,7 +555,7 @@ Krepko берёт на себя подготовку документов, пе�
 - [Traducción de documentos en España: jurada o notarial](https://krepko.es/es/traduccion/) — Qué traducción acepta su organismo: jurada para Extranjería y Registro Civil; hecha en Ucrania, para notario y banco. La elegimos, organizamos y le acompañamos.
 - [Cuestiones bancarias en España, en ruso](https://krepko.es/es/banca/) — Apertura de cuenta, desbloqueo, hipoteca y otras cuestiones bancarias en España, en ruso y ucraniano, con un representante en la sucursal del banco.
 - [Notificación del juzgado, policía o Hacienda: derivación a abogado](https://krepko.es/es/juridico/) — ¿Le ha llegado una notificación del juzgado, la policía o Hacienda en España? La traducimos, le explicamos el plazo, le derivamos a un abogado y le acompañamos.
-- [Documentos y vida en España — blog](https://krepko.es/es/blog/) — Guías para ucranianos en España: documentos de Ucrania, notario, residencia, impuestos. Nos basamos en fuentes primarias; parte de los artículos, en ruso.
+- [Documentos y vida en España — blog](https://krepko.es/es/blog/) — Guías para ucranianos en España: documentos de Ucrania, notario, residencia, impuestos. Nos basamos en fuentes primarias.
 
 ### English version
 
@@ -548,4 +570,4 @@ Krepko берёт на себя подготовку документов, пе�
 - [Document translation in Spain: sworn or notarised](https://krepko.es/en/traduccion/) — Which translation your authority accepts: sworn for extranjería and Registro Civil, one from Ukraine for a notary or bank. We choose, arrange and support you.
 - [Banking matters in Spain, in Russian](https://krepko.es/en/banca/) — Opening an account, unblocking, mortgages and other banking matters in Spain — in Russian and Ukrainian, with a representative at the bank branch.
 - [Court, police or tax office letter: we refer you to a lawyer](https://krepko.es/en/juridico/) — Letter from a court, the police or the tax office in Spain? We translate it, explain the deadline, refer you to a specialist lawyer and go with you to meetings.
-- [Documents and life in Spain — blog](https://krepko.es/en/blog/) — Guides for Ukrainians and Russian speakers in Spain: documents from Ukraine, notary, residence permits, taxes. From primary sources; some articles in Russian.
+- [Documents and life in Spain — blog](https://krepko.es/en/blog/) — Guides for Ukrainians and Russian speakers in Spain: documents from Ukraine, notary, residence permits, taxes. From primary sources.

@@ -1,5 +1,33 @@
-/* Krepko Blog — centralized articles registry */
+/* Krepko Blog — centralized articles registry
+   Порядок задаёт витрину /blog/. «Читайте также» с 04.12.2026 от порядка
+   почти не зависит: соседей подбирают общие части tag и тема, Украина и
+   Россия не смешиваются (scripts/generator/blog_related.py, more() в
+   assets/blog-article.js). Пометки «первыми, чтобы „Читайте также“ брал
+   их» ниже — история прежнего отбора. */
 var ARTICLES = [
+  // 04.12.2026 — +22 статьи (волна 04.12: документы из России, доверенности, наследство, брак и pareja de hecho, ипотека и заём) — первыми, в порядке ведущего: темы чередуются, первая стоит на витрине выше всех
+  { slug: 'prodat-kvartiru-v-ukraine-iz-ispanii', title: 'Продать квартиру в Украине, живя в Испании: какая нужна доверенность', tag: 'Документы · Украина', cat: 'docs', time: 7 },
+  { slug: 'spravka-o-nesudimosti-iz-rossii-dlya-ispanii', title: 'Справка о несудимости из России для arraigo и гражданства Испании', tag: 'Документы · Россия', cat: 'docs', time: 7 },
+  { slug: 'doverennost-na-bank-v-ukraine-iz-ispanii', title: 'Счёт или депозит в банке Украины, а вы в Испании: что решит доверенность', tag: 'Документы · Украина', cat: 'finance', time: 7 },
+  { slug: 'kak-dokazat-rodstvo-v-ispanii', title: 'Как доказать родство в Испании, если фамилии в документах разные', tag: 'Документы · Нотариус', cat: 'docs', time: 7 },
+  { slug: 'svidetelstvo-o-rozhdenii-iz-rossii-dlya-ispanii', title: 'Свидетельство о рождении из России для Испании: старое или повторное', tag: 'Документы · Россия', cat: 'docs', time: 7 },
+  { slug: 'doverennost-na-pokupku-kvartiry-v-ispanii', title: 'Доверенность на покупку квартиры в Испании, если не можете приехать', tag: 'Документы · Нотариус · Недвижимость', cat: 'docs', time: 7 },
+  { slug: 'soglasie-supruga-na-prodazhu-v-ispanii', title: 'Согласие супруга на продажу квартиры в Испании, если супруг за границей', tag: 'Документы · Нотариус · Недвижимость', cat: 'docs', time: 7 },
+  { slug: 'svidetelstvo-o-brake-iz-rossii-dlya-vnzh', title: 'Свидетельство о браке из России для ВНЖ и гражданства: апостиль и перевод', tag: 'Документы · Россия', cat: 'docs', time: 7 },
+  { slug: 'zaverenie-podpisi-dlya-drugoy-strany', title: 'Как заверить подпись у нотариуса в Испании для документа в другую страну', tag: 'Документы · Нотариус', cat: 'docs', time: 7 },
+  { slug: 'zaverennaya-kopiya-dlya-drugoy-strany', title: 'Заверенная копия испанского документа для другой страны с апостилем', tag: 'Документы · Апостиль', cat: 'docs', time: 7 },
+  { slug: 'nasledstvo-v-rossii-iz-ispanii', title: 'Наследство в России из Испании: что подписать за шесть месяцев', tag: 'Документы · Россия', cat: 'docs', time: 7 },
+  { slug: 'kak-uznat-o-nasledstve-v-ispanii', title: 'Как узнать о наследстве в Испании, если родственник умер, а вы далеко', tag: 'Наследство · Нотариус', cat: 'docs', time: 7 },
+  { slug: 'otkaz-ot-nasledstva-s-dolgami', title: 'Наследство с долгами в Испании: как отказаться и сколько у вас времени', tag: 'Документы · Нотариус · Наследство', cat: 'docs', time: 7 },
+  { slug: 'svidetelstvo-o-razvode-iz-rossii-dlya-ispanii', title: 'Свидетельство о разводе из России для свадьбы и документов в Испании', tag: 'Документы · Россия', cat: 'docs', time: 7 },
+  { slug: 'doverennost-na-avtomobil-ispaniya', title: 'Доверенность на машину в Испании: продать или снять с учёта без вас', tag: 'Документы · Нотариус', cat: 'docs', time: 7 },
+  { slug: 'sponsorskoe-pismo-dlya-vizy-v-ispaniyu', title: 'Спонсорское письмо для визы в Испанию: кто платит и зачем нотариус', tag: 'Документы · Нотариус', cat: 'docs', time: 7 },
+  { slug: 'spravka-o-semeynom-polozhenii-iz-rossii-dlya-braka', title: 'Справка о семейном положении из России для брака в Испании', tag: 'Документы · Россия', cat: 'docs', time: 7 },
+  { slug: 'zayavlenie-pod-prisyagoy-u-notariusa', title: 'Declaración jurada в Испании: хватит бланка или нужен нотариус', tag: 'Документы · Нотариус', cat: 'docs', time: 7 },
+  { slug: 'pareja-de-hecho-dlya-inostrancev', title: 'Pareja de hecho в Испании для иностранцев: где оформить и даёт ли ВНЖ', tag: 'Документы · Нотариус · ВНЖ', cat: 'docs', time: 7 },
+  { slug: 'brak-po-doverennosti-v-ispanii', title: 'Брак в Испании по доверенности, если жених или невеста не может приехать', tag: 'Документы · Семья · Украина', cat: 'docs', time: 7 },
+  { slug: 'dokumenty-dlya-ipoteki-inostrancu', title: 'Ипотека в Испании иностранцу: какие документы попросит банк', tag: 'Финансы · Документы', cat: 'finance', time: 7 },
+  { slug: 'dogovor-zayma-na-kvartiru-ot-roditeley', title: 'Родители дают деньги на квартиру в Испании: как оформить заём', tag: 'Финансы · Нотариус', cat: 'finance', time: 7 },
   // 24.11.2026 — +20 статей (налоги нерезидента, апостиль, развод и документы из Украины, воссоединение семьи, SL и SA, Бекхэм) — первыми, чтобы «Читайте также» брал их
   { slug: 'modelo-210-pustaya-kvartira-nerezident', title: 'Квартира в Испании пустует, а вы не резидент: Modelo 210 до 31 декабря', tag: 'Налоги · Недвижимость', cat: 'finance', time: 8 },
   { slug: 'apostil-na-ukrainskiy-dokument-iz-ispanii', title: 'Апостиль на украинский документ, если вы в Испании: какое ведомство его ставит', tag: 'Документы · Украина', cat: 'docs', time: 7 },
