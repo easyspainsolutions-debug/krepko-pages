@@ -167,25 +167,34 @@ if (t) out[t] = true;
 return out;
 }
 var L = 'a-z0-9а-яёіїєґ';
-var UA_WORD = new RegExp('(?:^|[^' + L + '])(?:дії|дію|дією|дия)(?![' + L + '])');
-var RU_WORD = new RegExp('(?:^|[^' + L + '])(?:рф(?![' + L + '])|росі|rusia|russia)');
+var UA_WORD = new RegExp('(?:^|[^' + L + '])(?:дія|дия)(?![' + L + '])');
+var RU_WORD = new RegExp('(?:^|[^' + L + '])(?:рф|росія|росії|росію|росією|rusia|russia)(?![' + L + '])');
 function country(a) {
 var slug = String(a.slug || '').toLowerCase();
 var text = (slug + ' ' + (a.title || '') + ' ' + (a.tag || '')).toLowerCase();
-var ua = /украин|україн|пфу|дія|ukrain|ucrani/.test(text) || UA_WORD.test(text) ||
-/временн\S*\s+защит/.test(text);
+var ua = /украин|україн|пфу|ukrain|ucrani/.test(text) || UA_WORD.test(text) ||
+/временн[а-яё]*[ \u00a0]+защит/.test(text);
 var ru = /росси/.test(text) || RU_WORD.test(text) || slug.indexOf('rossi') >= 0;
 if (ua && ru) return 'both';
 return ua ? 'ua' : ru ? 'ru' : null;
 }
 function side(c) { return c === 'both' ? null : c; }
 var SLUG_STOP = ('v iz na dlya po o ot s u i k za do bez ili kak chto esli pod cherez ' +
-'gde ne net de la el en y drugoy kazhdye goda let delat').split(' ');
+'gde ne net de la el en y drugoy kazhdye goda let delat ' +
+'certificado prodlenie social').split(' ');
+var SLUG_ALIASES = [['empadron', 'padron']];
 function slugStems(a) {
 var out = [];
 String(a.slug || '').toLowerCase().split('-').forEach(function (w) {
+for (var j = 0; j < SLUG_ALIASES.length; j++) {
+if (w.indexOf(SLUG_ALIASES[j][0]) === 0) {
+w = SLUG_ALIASES[j][1] + w.slice(SLUG_ALIASES[j][0].length);
+break;
+}
+}
 if (!w || /^\d+$/.test(w) || SLUG_STOP.indexOf(w) >= 0 ||
-w.indexOf('ispan') === 0 || w.indexOf('dokument') === 0) return;
+w.indexOf('ispan') === 0 || w.indexOf('dokument') === 0 ||
+w.indexOf('notar') === 0) return;
 var stem = w.slice(0, 5);
 if (out.indexOf(stem) < 0) out.push(stem);
 });

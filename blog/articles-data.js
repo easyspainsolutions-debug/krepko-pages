@@ -26,7 +26,7 @@ var ARTICLES = [
   { slug: 'zayavlenie-pod-prisyagoy-u-notariusa', title: 'Declaración jurada в Испании: хватит бланка или нужен нотариус', tag: 'Документы · Нотариус', cat: 'docs', time: 7 },
   { slug: 'pareja-de-hecho-dlya-inostrancev', title: 'Pareja de hecho в Испании для иностранцев: где оформить и даёт ли ВНЖ', tag: 'Документы · Нотариус · ВНЖ', cat: 'docs', time: 7 },
   { slug: 'brak-po-doverennosti-v-ispanii', title: 'Брак в Испании по доверенности, если жених или невеста не может приехать', tag: 'Документы · Семья · Украина', cat: 'docs', time: 7 },
-  { slug: 'dokumenty-dlya-ipoteki-inostrancu', title: 'Ипотека в Испании иностранцу: какие документы попросит банк', tag: 'Финансы · Документы', cat: 'finance', time: 7 },
+  { slug: 'dokumenty-dlya-ipoteki-inostrancu', title: 'Ипотека в Испании иностранцу: какие документы попросит банк', tag: 'Финансы · Недвижимость', cat: 'finance', time: 7 },
   { slug: 'dogovor-zayma-na-kvartiru-ot-roditeley', title: 'Родители дают деньги на квартиру в Испании: как оформить заём', tag: 'Финансы · Нотариус', cat: 'finance', time: 7 },
   // 24.11.2026 — +20 статей (налоги нерезидента, апостиль, развод и документы из Украины, воссоединение семьи, SL и SA, Бекхэм) — первыми, чтобы «Читайте также» брал их
   { slug: 'modelo-210-pustaya-kvartira-nerezident', title: 'Квартира в Испании пустует, а вы не резидент: Modelo 210 до 31 декабря', tag: 'Налоги · Недвижимость', cat: 'finance', time: 8 },
