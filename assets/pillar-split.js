@@ -224,3 +224,19 @@ row.appendChild(el);
 });
 if (row.children.length) svg.parentNode.insertBefore(row, svg.nextSibling);
 })();
+(function () {
+var target = document.getElementById('sec-reviews');
+if (!target || !target.scrollIntoView) return;
+var rm = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+document.addEventListener('click', function (e) {
+if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+var a = e.target.closest && e.target.closest('a[href="#sec-reviews"]');
+if (!a) return;
+e.preventDefault();
+if (location.hash !== '#sec-reviews') {
+try { history.pushState(null, '', '#sec-reviews'); } catch (err) { }
+}
+target.scrollIntoView({ block: 'start', behavior: rm && rm.matches ? 'auto' : 'smooth' });
+try { document.dispatchEvent(new Event('krepko:wa-buttons')); } catch (err) {}
+});
+})();

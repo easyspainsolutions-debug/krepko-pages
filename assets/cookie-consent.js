@@ -35,13 +35,34 @@ s.src = 'https://www.clarity.ms/tag/' + encodeURIComponent(id);
 document.head.appendChild(s);
 window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
 }
-function hideBanner() {
+function hideBanner(animate) {
 var banner = document.getElementById('cookie-consent');
-if (banner) banner.setAttribute('hidden', '');
+if (!banner || banner.hasAttribute('hidden')) return;
+var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!animate || reduce || !banner.getBoundingClientRect().height) {
+banner.setAttribute('hidden', '');
+return;
+}
+if (banner.classList.contains('is-leaving')) return;
+var t;
+function done(e) {
+if (e && e.target !== banner) return;
+clearTimeout(t);
+banner.removeEventListener('animationend', done);
+banner.classList.remove('is-leaving');
+banner.setAttribute('hidden', '');
+}
+banner.classList.add('is-leaving');
+banner.addEventListener('animationend', done);
+t = setTimeout(done, 260);
 }
 function showBanner() {
 var banner = document.getElementById('cookie-consent');
-if (banner) banner.removeAttribute('hidden');
+if (!banner) return;
+var ref = document.referrer || '';
+var origin = window.location.origin;
+if (origin && ref.indexOf(origin + '/') === 0) banner.classList.add('is-still');
+banner.removeAttribute('hidden');
 }
 function onBannerClick(e) {
 var btn = e.target.closest('[data-consent]');
@@ -50,7 +71,7 @@ var value = btn.getAttribute('data-consent');
 if (value !== 'all' && value !== 'essential') return;
 setConsent(value);
 if (value === 'all') { loadGA(); loadClarity(); }
-hideBanner();
+hideBanner(true);
 }
 function init() {
 var consent = getConsent();
@@ -71,6 +92,13 @@ document.addEventListener('DOMContentLoaded', init);
 } else {
 init();
 }
+window.addEventListener('pageshow', function (e) {
+if (!e.persisted) return;
+var consent = getConsent();
+if (consent !== 'all' && consent !== 'essential') return;
+if (consent === 'all') { loadGA(); loadClarity(); }
+hideBanner();
+});
 window.krepkoResetConsent = function () {
 try { window.localStorage.removeItem(STORAGE_KEY); } catch (_) {}
 window.location.reload();

@@ -1,3 +1,4 @@
+document.addEventListener('touchstart', function () {}, { passive: true });
 (function () {
 'use strict';
 var root = document.documentElement;
@@ -178,25 +179,114 @@ document.addEventListener('krepko:wa-buttons', watchButtons);
 window.addEventListener('hashchange', watchButtons);
 })();
 (function () {
+var se = document.documentElement;
+function scrollNow(dy) {
+var sb = se.style.scrollBehavior;
+se.style.scrollBehavior = 'auto';
+window.scrollBy(0, dy);
+se.style.scrollBehavior = sb;
+}
+function groupOf(d) { return d.closest('.faq__list') || d.parentElement; }
 document.addEventListener('toggle', function (e) {
 var d = e.target;
 if (!d || d.tagName !== 'DETAILS' || !d.open) return;
 if (d.closest('.home-faq') || d.classList.contains('lang-sw')) return;
-var group = d.closest('.faq__list') || d.parentElement;
+var group = groupOf(d);
 if (!group) return;
 var top = d.getBoundingClientRect().top;
 var siblings = group.querySelectorAll(':scope > details[open]');
 for (var i = 0; i < siblings.length; i++) {
-if (siblings[i] !== d) siblings[i].open = false;
+var o = siblings[i];
+if (o === d || o._closing) continue;
+stop(o);
+o.open = false;
 }
 var shift = d.getBoundingClientRect().top - top;
-if (shift < -1) {
-var se = document.documentElement, sb = se.style.scrollBehavior;
-se.style.scrollBehavior = 'auto';
-window.scrollBy(0, shift);
-se.style.scrollBehavior = sb;
-}
+if (shift < -1) scrollNow(shift);
 }, true);
+var DUR = 240;
+var EASE = 'cubic-bezier(0.23, 1, 0.32, 1)';
+var path = location.pathname.replace(/^\/(uk|es|en)(?=\/|$)/, '') || '/';
+var HOME = path === '/' || path === '/index.html';
+var rm = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+if (HOME || typeof Element === 'undefined' || !Element.prototype.animate) return;
+function panel(d) { return d.querySelector(':scope > .faq__a'); }
+function clip(p, on) { p.style.overflow = on ? 'hidden' : ''; }
+function frameOf(p) {
+if (!p._anim) return null;
+var cs = getComputedStyle(p);
+return { height: cs.height, paddingBottom: cs.paddingBottom, opacity: cs.opacity };
+}
+function stop(d) {
+var p = panel(d);
+d._closing = false;
+d.classList.remove('is-closing');
+if (p && p._anim) { p._anim.cancel(); p._anim = null; clip(p, false); }
+}
+function run(d, p, frames, end) {
+var a = p.animate(frames, { duration: DUR, easing: EASE });
+p._anim = a;
+a.onfinish = function () {
+if (p._anim !== a) return;
+p._anim = null;
+clip(p, false);
+if (end) end();
+};
+setTimeout(function () { if (p._anim === a) a.finish(); }, DUR + 120);
+}
+function expand(d, p) {
+var from = frameOf(p);
+if (p._anim) { p._anim.cancel(); p._anim = null; }
+d._closing = false;
+d.classList.remove('is-closing');
+d.open = true;
+var cs = getComputedStyle(p);
+var to = { height: p.getBoundingClientRect().height + 'px', paddingBottom: cs.paddingBottom, opacity: 1 };
+clip(p, true);
+run(d, p, [from || { height: '0px', paddingBottom: '0px', opacity: 0 }, to], null);
+}
+function collapse(d, p) {
+var from = frameOf(p);
+if (p._anim) { p._anim.cancel(); p._anim = null; }
+if (!from) {
+var cs = getComputedStyle(p);
+from = { height: p.getBoundingClientRect().height + 'px', paddingBottom: cs.paddingBottom, opacity: 1 };
+}
+d._closing = true;
+d.classList.add('is-closing');
+clip(p, true);
+run(d, p, [from, { height: '0px', paddingBottom: '0px', opacity: 0 }], function () {
+d._closing = false;
+d.open = false;
+d.classList.remove('is-closing');
+});
+}
+window.addEventListener('click', function (e) {
+if (e.defaultPrevented || (rm && rm.matches)) return;
+var s = e.target && e.target.closest ? e.target.closest('summary') : null;
+var d = s && s.parentElement;
+if (!d || d.tagName !== 'DETAILS' || !d.classList.contains('faq__item')) return;
+if (d.closest('.home-faq') || d.querySelector(':scope > summary') !== s) return;
+var p = panel(d);
+if (!p) return;
+e.preventDefault();
+if (d.open && !d._closing) { collapse(d, p); return; }
+var group = groupOf(d);
+var top = d.getBoundingClientRect().top;
+var open = group ? group.querySelectorAll(':scope > details[open]') : [];
+for (var i = 0; i < open.length; i++) {
+var o = open[i];
+if (o === d || o._closing) continue;
+var op = panel(o);
+if (!op || (o.compareDocumentPosition(d) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+stop(o);
+o.open = false;
+} else collapse(o, op);
+}
+var shift = d.getBoundingClientRect().top - top;
+if (shift < -1) scrollNow(shift);
+expand(d, p);
+});
 })();
 (function(){
 var d = document.getElementById('site-menu-dialog');
@@ -210,9 +300,45 @@ var sheet = (getComputedStyle(document.documentElement).getPropertyValue('--k-bg
 themeMeta.setAttribute('content', d.hasAttribute('open') ? (sheet || themeIdle) : themeIdle);
 }).observe(d, {attributes: true, attributeFilter: ['open']});
 }
+var nativeClose = window.HTMLDialogElement && HTMLDialogElement.prototype.close;
+var rmMenu = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+var leaveSheet = null, leaveTimer = 0, leaveArg;
+function endLeave(){
+clearTimeout(leaveTimer);
+leaveTimer = 0;
+if (leaveSheet) leaveSheet.removeEventListener('animationend', onLeaveEnd);
+leaveSheet = null;
+d.classList.remove('is-closing');
+}
+function finishLeave(){
+if (!leaveSheet) return;
+var v = leaveArg;
+endLeave();
+if (d.open) nativeClose.call(d, v);
+}
+function onLeaveEnd(e){ if (e.target === leaveSheet) finishLeave(); }
+if (nativeClose) d.close = function(v){
+if (!d.open || leaveSheet) return;
+var ev = window.event;
+var toSearch = ev && ev.target && ev.target.closest && ev.target.closest('[data-open-search]');
+var sheet = d.querySelector('.site-menu__sheet');
+if ((rmMenu && rmMenu.matches) || toSearch || !sheet) { nativeClose.call(d, v); return; }
+leaveSheet = sheet;
+leaveArg = v;
+d.classList.add('is-closing');
+sheet.addEventListener('animationend', onLeaveEnd);
+leaveTimer = setTimeout(finishLeave, 260);
+};
+d.addEventListener('close', endLeave);
 d.addEventListener('click', function(e){ if (e.target === d) d.close(); });
+function closeNow(){
+if (leaveSheet) finishLeave();
+else if (!d.open) return;
+else if (nativeClose) nativeClose.call(d);
+else d.close();
+}
 d.addEventListener('keydown', function(e){
-if (e.key === 'Escape') { e.preventDefault(); d.close(); }
+if (e.key === 'Escape') { e.preventDefault(); closeNow(); }
 });
 var viaKey = false;
 document.addEventListener('keydown', function(){ viaKey = true; }, true);
