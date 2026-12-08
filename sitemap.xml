@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://krepko.es/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -1838,6 +1838,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-iz-ispanii-v-ukrainu/"/>
   </url>
   <url>
+    <loc>https://krepko.es/blog/modelo-210-arenda-nerezident/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/modelo-210-arenda-nerezident/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/blog/notarialnyy-perevod-ispaniya/</loc>
     <lastmod>2026-11-20</lastmod>
     <priority>0.6</priority>
@@ -2883,6 +2894,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-na-bank-v-ukraine-iz-ispanii/"/>
   </url>
   <url>
+    <loc>https://krepko.es/blog/doverennost-iz-ukrainy-dlya-ispanii/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/blog/razvod-v-ukraine-zhivya-v-ispanii/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.6</priority>
@@ -3566,7 +3588,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -5248,6 +5270,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-iz-ispanii-v-ukrainu/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/blog/modelo-210-arenda-nerezident/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/modelo-210-arenda-nerezident/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/blog/notarialnyy-perevod-ispaniya/</loc>
     <lastmod>2026-11-20</lastmod>
     <priority>0.6</priority>
@@ -6291,6 +6324,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/doverennost-na-bank-v-ukraine-iz-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/doverennost-na-bank-v-ukraine-iz-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-na-bank-v-ukraine-iz-ispanii/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/uk/blog/doverennost-iz-ukrainy-dlya-ispanii/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/razvod-v-ukraine-zhivya-v-ispanii/</loc>
@@ -7427,7 +7471,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -9109,6 +9153,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-iz-ispanii-v-ukrainu/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/blog/modelo-210-arenda-nerezident/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/modelo-210-arenda-nerezident/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/blog/notarialnyy-perevod-ispaniya/</loc>
     <lastmod>2026-11-20</lastmod>
     <priority>0.6</priority>
@@ -10154,6 +10209,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-na-bank-v-ukraine-iz-ispanii/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/blog/doverennost-iz-ukrainy-dlya-ispanii/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/blog/razvod-v-ukraine-zhivya-v-ispanii/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.6</priority>
@@ -11090,7 +11156,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -12772,6 +12838,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-iz-ispanii-v-ukrainu/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/blog/modelo-210-arenda-nerezident/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/modelo-210-arenda-nerezident/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/modelo-210-arenda-nerezident/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/blog/notarialnyy-perevod-ispaniya/</loc>
     <lastmod>2026-11-20</lastmod>
     <priority>0.6</priority>
@@ -13815,6 +13892,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/doverennost-na-bank-v-ukraine-iz-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/doverennost-na-bank-v-ukraine-iz-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-na-bank-v-ukraine-iz-ispanii/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/en/blog/doverennost-iz-ukrainy-dlya-ispanii/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/doverennost-iz-ukrainy-dlya-ispanii/"/>
   </url>
   <url>
     <loc>https://krepko.es/en/blog/razvod-v-ukraine-zhivya-v-ispanii/</loc>
