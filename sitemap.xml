@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://krepko.es/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -1772,6 +1772,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/net-shtampa-o-vezde-v-ispaniyu/"/>
   </url>
   <url>
+    <loc>https://krepko.es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/blog/vybory-29-noyabrya-vremennaya-zashita/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
@@ -2529,6 +2540,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/certificado-empadronamiento/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/certificado-empadronamiento/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/certificado-empadronamiento/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/blog/ipoteka-vyplachena-snyat-v-reestre/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
   </url>
   <url>
     <loc>https://krepko.es/blog/separacion-de-bienes-ispaniya/</loc>
@@ -3588,7 +3610,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -5204,6 +5226,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/net-shtampa-o-vezde-v-ispaniyu/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/blog/vybory-29-noyabrya-vremennaya-zashita/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
@@ -5961,6 +5994,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/certificado-empadronamiento/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/certificado-empadronamiento/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/certificado-empadronamiento/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/uk/blog/ipoteka-vyplachena-snyat-v-reestre/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/separacion-de-bienes-ispaniya/</loc>
@@ -7471,7 +7515,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -9087,6 +9131,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/net-shtampa-o-vezde-v-ispaniyu/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/blog/vybory-29-noyabrya-vremennaya-zashita/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
@@ -9844,6 +9899,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/certificado-empadronamiento/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/certificado-empadronamiento/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/certificado-empadronamiento/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/es/blog/ipoteka-vyplachena-snyat-v-reestre/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
   </url>
   <url>
     <loc>https://krepko.es/es/blog/separacion-de-bienes-ispaniya/</loc>
@@ -11156,7 +11222,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -12772,6 +12838,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/net-shtampa-o-vezde-v-ispaniyu/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/magistratura-v-ispanii-s-ukrainskim-diplomom/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/blog/vybory-29-noyabrya-vremennaya-zashita/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
@@ -13529,6 +13606,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/certificado-empadronamiento/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/certificado-empadronamiento/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/certificado-empadronamiento/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/en/blog/ipoteka-vyplachena-snyat-v-reestre/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/ipoteka-vyplachena-snyat-v-reestre/"/>
   </url>
   <url>
     <loc>https://krepko.es/en/blog/separacion-de-bienes-ispaniya/</loc>
