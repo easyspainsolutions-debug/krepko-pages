@@ -62,7 +62,7 @@
   <script src="/assets/analytics.js?v=5ec9830b17" defer></script>
   <script src="/assets/reviews-carousel.js?v=640ff63a51" defer></script>
   <link rel="stylesheet" href="/assets/partners.css?v=44d0a56749">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://krepko.es/es/partners/#webpage","url":"https://krepko.es/es/partners/","dateModified":"2026-11-24","inLanguage":"es","isPartOf":{"@type":"WebSite","@id":"https://krepko.es/#website","name":"Krepko","url":"https://krepko.es/"},"name":"Colaborar con Krepko — Alicante, documentos y trámites notariales","description":"Para abogados, inmobiliarias, empresas de reubicación y servicios afines: nos encargamos de la parte documental en España. El cliente sigue siendo suyo."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://krepko.es/es/partners/#webpage","url":"https://krepko.es/es/partners/","dateModified":"2026-12-13","inLanguage":"es","isPartOf":{"@type":"WebSite","@id":"https://krepko.es/#website","name":"Krepko","url":"https://krepko.es/"},"name":"Colaborar con Krepko — Alicante, documentos y trámites notariales","description":"Para abogados, inmobiliarias, empresas de reubicación y servicios afines: nos encargamos de la parte documental en España. El cliente sigue siendo suyo."}</script>
 <meta name="krepko-pulse" content="/api/p"><script src="/assets/pulse.js?v=87092227b9" defer></script><meta name="krepko-clarity" content="z3npvw3og1"><meta name="robots" content="max-image-preview:large"></head>
 <body data-skin="b">
   <a href="#main" class="skip-link">Ir al contenido</a>
@@ -329,17 +329,17 @@ Escribir por WhatsApp      </a>
   var f = document.getElementById('partners-form');
 
   function composeMessage() {
-    var parts = ['Hola, le escribo sobre la colaboración. Vengo de krepko.es/es/partners/'];
-    if (f && f.name.value) parts.push('Me llamo: ' + f.name.value.trim());
-    if (f && f.company.value) parts.push('Empresa: ' + f.company.value.trim());
-    if (f && f.what.value) parts.push('A qué nos dedicamos: ' + f.what.value.trim());
-    if (f && f.city.value) parts.push('Ciudad: ' + f.city.value.trim());
+    var parts = ["Hola, le escribo sobre la colaboración. Vengo de krepko.es/es/partners/"];
+    if (f && f.name.value) parts.push("Me llamo: " + f.name.value.trim());
+    if (f && f.company.value) parts.push("Empresa: " + f.company.value.trim());
+    if (f && f.what.value) parts.push("A qué nos dedicamos: " + f.what.value.trim());
+    if (f && f.city.value) parts.push("Ciudad: " + f.city.value.trim());
     return parts.join('\n');
   }
 
   var mailA = document.querySelector('.pb-alt a[href^="mailto:"]');
   if (mailA && f) mailA.addEventListener('click', function () {
-    mailA.href = 'mailto:hello@krepko.es?subject=' + encodeURIComponent('Colaboración')
+    mailA.href = 'mailto:hello@krepko.es?subject=' + encodeURIComponent("Colaboración")
       + '&body=' + encodeURIComponent(composeMessage());
   });
 

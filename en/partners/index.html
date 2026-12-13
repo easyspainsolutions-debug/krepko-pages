@@ -62,7 +62,7 @@
   <script src="/assets/analytics.js?v=5ec9830b17" defer></script>
   <script src="/assets/reviews-carousel.js?v=640ff63a51" defer></script>
   <link rel="stylesheet" href="/assets/partners.css?v=44d0a56749">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://krepko.es/en/partners/#webpage","url":"https://krepko.es/en/partners/","dateModified":"2026-11-24","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://krepko.es/#website","name":"Krepko","url":"https://krepko.es/"},"name":"Partnering with Krepko — Alicante, documents and notarial work","description":"For lawyers, estate agencies, relocation firms and related services: we handle the paperwork side in Spain. The client stays yours."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://krepko.es/en/partners/#webpage","url":"https://krepko.es/en/partners/","dateModified":"2026-12-13","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://krepko.es/#website","name":"Krepko","url":"https://krepko.es/"},"name":"Partnering with Krepko — Alicante, documents and notarial work","description":"For lawyers, estate agencies, relocation firms and related services: we handle the paperwork side in Spain. The client stays yours."}</script>
 <meta name="krepko-pulse" content="/api/p"><script src="/assets/pulse.js?v=87092227b9" defer></script><meta name="krepko-clarity" content="z3npvw3og1"><meta name="robots" content="max-image-preview:large"></head>
 <body data-skin="b">
   <a href="#main" class="skip-link">Skip to content</a>
@@ -329,17 +329,17 @@ Message us on WhatsApp      </a>
   var f = document.getElementById('partners-form');
 
   function composeMessage() {
-    var parts = ['Hello, I'm getting in touch about a partnership. I'm writing from krepko.es/en/partners/'];
-    if (f && f.name.value) parts.push('My name is: ' + f.name.value.trim());
-    if (f && f.company.value) parts.push('Company: ' + f.company.value.trim());
-    if (f && f.what.value) parts.push('What we do: ' + f.what.value.trim());
-    if (f && f.city.value) parts.push('City: ' + f.city.value.trim());
+    var parts = ["Hello, I'm getting in touch about a partnership. I'm writing from krepko.es/en/partners/"];
+    if (f && f.name.value) parts.push("My name is: " + f.name.value.trim());
+    if (f && f.company.value) parts.push("Company: " + f.company.value.trim());
+    if (f && f.what.value) parts.push("What we do: " + f.what.value.trim());
+    if (f && f.city.value) parts.push("City: " + f.city.value.trim());
     return parts.join('\n');
   }
 
   var mailA = document.querySelector('.pb-alt a[href^="mailto:"]');
   if (mailA && f) mailA.addEventListener('click', function () {
-    mailA.href = 'mailto:hello@krepko.es?subject=' + encodeURIComponent('Partnership')
+    mailA.href = 'mailto:hello@krepko.es?subject=' + encodeURIComponent("Partnership")
       + '&body=' + encodeURIComponent(composeMessage());
   });
 

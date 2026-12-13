@@ -62,7 +62,7 @@
   <script src="/assets/analytics.js?v=5ec9830b17" defer></script>
   <script src="/assets/reviews-carousel.js?v=640ff63a51" defer></script>
   <link rel="stylesheet" href="/assets/partners.css?v=44d0a56749">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://krepko.es/uk/partners/#webpage","url":"https://krepko.es/uk/partners/","dateModified":"2026-11-24","inLanguage":"uk","isPartOf":{"@type":"WebSite","@id":"https://krepko.es/#website","name":"Krepko","url":"https://krepko.es/"},"name":"Партнерство з Krepko — Аліканте, документи й нотаріат","description":"Юристам, агенціям нерухомості, релокації та суміжним послугам: закриваємо документальну частину в Іспанії. Клієнт залишається ваш."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://krepko.es/uk/partners/#webpage","url":"https://krepko.es/uk/partners/","dateModified":"2026-12-13","inLanguage":"uk","isPartOf":{"@type":"WebSite","@id":"https://krepko.es/#website","name":"Krepko","url":"https://krepko.es/"},"name":"Партнерство з Krepko — Аліканте, документи й нотаріат","description":"Юристам, агенціям нерухомості, релокації та суміжним послугам: закриваємо документальну частину в Іспанії. Клієнт залишається ваш."}</script>
 <meta name="krepko-pulse" content="/api/p"><script src="/assets/pulse.js?v=87092227b9" defer></script><meta name="krepko-clarity" content="z3npvw3og1"><meta name="robots" content="max-image-preview:large"></head>
 <body data-skin="b">
   <a href="#main" class="skip-link">Перейти до вмісту</a>
@@ -329,17 +329,17 @@
   var f = document.getElementById('partners-form');
 
   function composeMessage() {
-    var parts = ['Добрий день! Пишу щодо партнерства. Я з krepko.es/uk/partners/'];
-    if (f && f.name.value) parts.push('Мене звати: ' + f.name.value.trim());
-    if (f && f.company.value) parts.push('Компанія: ' + f.company.value.trim());
-    if (f && f.what.value) parts.push('Чим займаємося: ' + f.what.value.trim());
-    if (f && f.city.value) parts.push('Місто: ' + f.city.value.trim());
+    var parts = ["Добрий день! Пишу щодо партнерства. Я з krepko.es/uk/partners/"];
+    if (f && f.name.value) parts.push("Мене звати: " + f.name.value.trim());
+    if (f && f.company.value) parts.push("Компанія: " + f.company.value.trim());
+    if (f && f.what.value) parts.push("Чим займаємося: " + f.what.value.trim());
+    if (f && f.city.value) parts.push("Місто: " + f.city.value.trim());
     return parts.join('\n');
   }
 
   var mailA = document.querySelector('.pb-alt a[href^="mailto:"]');
   if (mailA && f) mailA.addEventListener('click', function () {
-    mailA.href = 'mailto:hello@krepko.es?subject=' + encodeURIComponent('Партнерство')
+    mailA.href = 'mailto:hello@krepko.es?subject=' + encodeURIComponent("Партнерство")
       + '&body=' + encodeURIComponent(composeMessage());
   });
 
