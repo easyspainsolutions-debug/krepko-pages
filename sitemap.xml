@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://krepko.es/traduccion/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/traduccion/"/>
@@ -189,7 +189,7 @@
   </url>
   <url>
     <loc>https://krepko.es/ukraina/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/"/>
@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>https://krepko.es/rossiya/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/"/>
@@ -1550,6 +1550,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/legalizacion/apostil-ispania/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/legalizacion/apostil-ispania/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/legalizacion/apostil-ispania/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/traduccion/prisyazhnyy-perevod-s-russkogo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
   </url>
   <url>
     <loc>https://krepko.es/blog/zaverenie-podpisi-dlya-drugoy-strany/</loc>
@@ -3577,7 +3588,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/traduccion/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/traduccion/"/>
@@ -3665,7 +3676,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/ukraina/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/"/>
@@ -3687,7 +3698,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/rossiya/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/"/>
@@ -5004,6 +5015,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/legalizacion/apostil-ispania/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/legalizacion/apostil-ispania/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/legalizacion/apostil-ispania/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/uk/traduccion/prisyazhnyy-perevod-s-russkogo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/zaverenie-podpisi-dlya-drugoy-strany/</loc>
@@ -6954,7 +6976,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/ukraina/perevod-prisyazhnyy/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/perevod-prisyazhnyy/"/>
@@ -6976,7 +6998,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/ukraina/spravka-o-nesudimosti/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/spravka-o-nesudimosti/"/>
@@ -7096,6 +7118,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/ukraina/svidetelstvo-rozhdenii-dubli/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/ukraina/spravka-o-nesudimosti-dlya-inostrancev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/rossiya/svidetelstvo-o-brake-iz-rossii/</loc>
     <lastmod>2026-11-08</lastmod>
     <priority>0.7</priority>
@@ -7140,8 +7173,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/rossiya/svidetelstvo-o-razvode-iz-rossii/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/rossiya/spravka-o-nesudimosti-iz-rossii/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii/"/>
@@ -7207,7 +7251,7 @@
   </url>
   <url>
     <loc>https://krepko.es/ukraina/perevod-prisyazhnyy/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/perevod-prisyazhnyy/"/>
@@ -7229,7 +7273,7 @@
   </url>
   <url>
     <loc>https://krepko.es/ukraina/spravka-o-nesudimosti/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/spravka-o-nesudimosti/"/>
@@ -7349,6 +7393,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/ukraina/svidetelstvo-rozhdenii-dubli/"/>
   </url>
   <url>
+    <loc>https://krepko.es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/rossiya/svidetelstvo-o-brake-iz-rossii/</loc>
     <lastmod>2026-11-08</lastmod>
     <priority>0.7</priority>
@@ -7393,8 +7448,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/rossiya/svidetelstvo-o-razvode-iz-rossii/"/>
   </url>
   <url>
+    <loc>https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii/"/>
@@ -7482,7 +7548,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/traduccion/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/traduccion/"/>
@@ -7570,7 +7636,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/ukraina/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/"/>
@@ -7592,7 +7658,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/rossiya/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/"/>
@@ -8909,6 +8975,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/legalizacion/apostil-ispania/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/legalizacion/apostil-ispania/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/legalizacion/apostil-ispania/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/es/traduccion/prisyazhnyy-perevod-s-russkogo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
   </url>
   <url>
     <loc>https://krepko.es/es/blog/zaverenie-podpisi-dlya-drugoy-strany/</loc>
@@ -10859,7 +10936,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/ukraina/perevod-prisyazhnyy/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/perevod-prisyazhnyy/"/>
@@ -10881,7 +10958,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/ukraina/spravka-o-nesudimosti/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/spravka-o-nesudimosti/"/>
@@ -11001,6 +11078,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/ukraina/svidetelstvo-rozhdenii-dubli/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/rossiya/svidetelstvo-o-brake-iz-rossii/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -11045,8 +11133,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/rossiya/svidetelstvo-o-razvode-iz-rossii/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/rossiya/spravka-o-nesudimosti-iz-rossii/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii/"/>
@@ -11189,7 +11288,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/traduccion/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/traduccion/"/>
@@ -11277,7 +11376,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/ukraina/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/"/>
@@ -11299,7 +11398,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/rossiya/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/"/>
@@ -12616,6 +12715,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/legalizacion/apostil-ispania/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/legalizacion/apostil-ispania/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/legalizacion/apostil-ispania/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/en/traduccion/prisyazhnyy-perevod-s-russkogo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/traduccion/prisyazhnyy-perevod-s-russkogo/"/>
   </url>
   <url>
     <loc>https://krepko.es/en/blog/zaverenie-podpisi-dlya-drugoy-strany/</loc>
@@ -14566,7 +14676,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/ukraina/perevod-prisyazhnyy/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/perevod-prisyazhnyy/"/>
@@ -14588,7 +14698,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/ukraina/spravka-o-nesudimosti/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/spravka-o-nesudimosti/"/>
@@ -14708,6 +14818,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/ukraina/svidetelstvo-rozhdenii-dubli/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/ukraina/spravka-o-nesudimosti-dlya-inostrancev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/ukraina/spravka-o-nesudimosti-dlya-inostrancev/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/rossiya/svidetelstvo-o-brake-iz-rossii/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -14752,8 +14873,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/rossiya/svidetelstvo-o-razvode-iz-rossii/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii-dlya-inostrancev/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/rossiya/spravka-o-nesudimosti-iz-rossii/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/spravka-o-nesudimosti-iz-rossii/"/>
