@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://krepko.es/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -409,7 +409,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/sdelki-s-inostrannymi-grazhdanami/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/sdelki-s-inostrannymi-grazhdanami/"/>
@@ -464,7 +464,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/predstavlenie-interesov-naslednikov/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/predstavlenie-interesov-naslednikov/"/>
@@ -541,7 +541,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/pokupka-nedvizhimosti/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/pokupka-nedvizhimosti/"/>
@@ -838,7 +838,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/prinyatie-nasledstva/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/prinyatie-nasledstva/"/>
@@ -970,7 +970,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/doverennost-na-pokupku-nedvizhimosti/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-pokupku-nedvizhimosti/"/>
@@ -1519,6 +1519,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/doverennost-na-avtomobil/malaga/"/>
   </url>
   <url>
+    <loc>https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/legalizacion/zaverenie-podpisi-na-dokumente/</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
@@ -1938,7 +1949,7 @@
   </url>
   <url>
     <loc>https://krepko.es/blog/bank-nerezident/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/bank-nerezident/"/>
@@ -1960,7 +1971,7 @@
   </url>
   <url>
     <loc>https://krepko.es/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/"/>
@@ -2089,6 +2100,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/nasledstvo-v-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/nasledstvo-v-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/nasledstvo-v-ispanii/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/blog/sl-v-ispanii-dlya-ukraintsev/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
   </url>
   <url>
     <loc>https://krepko.es/blog/otvet-na-requerimiento-uge-viza-kochevnika/</loc>
@@ -2254,6 +2276,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/blog/fop-v-ukraine-zhivya-v-ispanii/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
   </url>
   <url>
     <loc>https://krepko.es/blog/modelo-720-kvartira-v-ukraine-ili-rossii/</loc>
@@ -2428,6 +2461,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
   </url>
   <url>
@@ -2438,6 +2472,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
   </url>
   <url>
@@ -2503,6 +2538,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
   </url>
   <url>
@@ -2799,6 +2835,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
   </url>
   <url>
@@ -3166,7 +3203,7 @@
   </url>
   <url>
     <loc>https://krepko.es/migracion/nie-tie/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/nie-tie/"/>
@@ -3672,7 +3709,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -3925,7 +3962,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/sdelki-s-inostrannymi-grazhdanami/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/sdelki-s-inostrannymi-grazhdanami/"/>
@@ -3980,7 +4017,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/predstavlenie-interesov-naslednikov/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/predstavlenie-interesov-naslednikov/"/>
@@ -4057,7 +4094,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/pokupka-nedvizhimosti/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/pokupka-nedvizhimosti/"/>
@@ -4354,7 +4391,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/prinyatie-nasledstva/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/prinyatie-nasledstva/"/>
@@ -4486,7 +4523,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/doverennost-na-pokupku-nedvizhimosti/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-pokupku-nedvizhimosti/"/>
@@ -5035,6 +5072,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/doverennost-na-avtomobil/malaga/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/legalizacion/spravka-o-nesudimosti-iz-ispanii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/legalizacion/zaverenie-podpisi-na-dokumente/</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
@@ -5454,7 +5502,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/bank-nerezident/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/bank-nerezident/"/>
@@ -5476,7 +5524,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/"/>
@@ -5605,6 +5653,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/nasledstvo-v-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/nasledstvo-v-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/nasledstvo-v-ispanii/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/uk/blog/sl-v-ispanii-dlya-ukraintsev/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/otvet-na-requerimiento-uge-viza-kochevnika/</loc>
@@ -5770,6 +5829,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/uk/blog/fop-v-ukraine-zhivya-v-ispanii/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
   </url>
   <url>
     <loc>https://krepko.es/uk/blog/modelo-720-kvartira-v-ukraine-ili-rossii/</loc>
@@ -5944,6 +6014,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
   </url>
   <url>
@@ -5954,6 +6025,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
   </url>
   <url>
@@ -6019,6 +6091,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
   </url>
   <url>
@@ -6315,6 +6388,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
   </url>
   <url>
@@ -6682,7 +6756,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/migracion/nie-tie/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/nie-tie/"/>
@@ -7705,7 +7779,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -7958,7 +8032,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/sdelki-s-inostrannymi-grazhdanami/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/sdelki-s-inostrannymi-grazhdanami/"/>
@@ -8013,7 +8087,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/predstavlenie-interesov-naslednikov/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/predstavlenie-interesov-naslednikov/"/>
@@ -8090,7 +8164,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/pokupka-nedvizhimosti/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/pokupka-nedvizhimosti/"/>
@@ -8387,7 +8461,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/prinyatie-nasledstva/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/prinyatie-nasledstva/"/>
@@ -8519,7 +8593,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/doverennost-na-pokupku-nedvizhimosti/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-pokupku-nedvizhimosti/"/>
@@ -9068,6 +9142,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/doverennost-na-avtomobil/malaga/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/legalizacion/spravka-o-nesudimosti-iz-ispanii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/legalizacion/zaverenie-podpisi-na-dokumente/</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
@@ -9487,7 +9572,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/blog/bank-nerezident/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/bank-nerezident/"/>
@@ -9509,7 +9594,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/"/>
@@ -9638,6 +9723,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/nasledstvo-v-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/nasledstvo-v-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/nasledstvo-v-ispanii/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/es/blog/sl-v-ispanii-dlya-ukraintsev/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
   </url>
   <url>
     <loc>https://krepko.es/es/blog/otvet-na-requerimiento-uge-viza-kochevnika/</loc>
@@ -9803,6 +9899,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/es/blog/fop-v-ukraine-zhivya-v-ispanii/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
   </url>
   <url>
     <loc>https://krepko.es/es/blog/modelo-720-kvartira-v-ukraine-ili-rossii/</loc>
@@ -9977,6 +10084,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
   </url>
   <url>
@@ -9987,6 +10095,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
   </url>
   <url>
@@ -10052,6 +10161,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
   </url>
   <url>
@@ -10348,6 +10458,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
   </url>
   <url>
@@ -10715,7 +10826,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/migracion/nie-tie/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/nie-tie/"/>
@@ -11507,7 +11618,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/"/>
@@ -11760,7 +11871,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/sdelki-s-inostrannymi-grazhdanami/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/sdelki-s-inostrannymi-grazhdanami/"/>
@@ -11815,7 +11926,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/predstavlenie-interesov-naslednikov/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/predstavlenie-interesov-naslednikov/"/>
@@ -11892,7 +12003,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/pokupka-nedvizhimosti/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/pokupka-nedvizhimosti/"/>
@@ -12189,7 +12300,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/prinyatie-nasledstva/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/prinyatie-nasledstva/"/>
@@ -12321,7 +12432,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/doverennost-na-pokupku-nedvizhimosti/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-pokupku-nedvizhimosti/"/>
@@ -12870,6 +12981,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/doverennost-na-avtomobil/malaga/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/legalizacion/spravka-o-nesudimosti-iz-ispanii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/legalizacion/zaverenie-podpisi-na-dokumente/</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
@@ -13289,7 +13411,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/blog/bank-nerezident/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/bank-nerezident/"/>
@@ -13311,7 +13433,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/nasledstvo-v-ispanii-naslednik-za-granitsey/"/>
@@ -13440,6 +13562,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/nasledstvo-v-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/nasledstvo-v-ispanii/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/nasledstvo-v-ispanii/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/en/blog/sl-v-ispanii-dlya-ukraintsev/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/sl-v-ispanii-dlya-ukraintsev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/sl-v-ispanii-dlya-ukraintsev/"/>
   </url>
   <url>
     <loc>https://krepko.es/en/blog/otvet-na-requerimiento-uge-viza-kochevnika/</loc>
@@ -13607,6 +13740,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/zapros-spravki-o-nesudimosti-iz-ukrainy/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/blog/fop-v-ukraine-zhivya-v-ispanii/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/fop-v-ukraine-zhivya-v-ispanii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/blog/modelo-720-kvartira-v-ukraine-ili-rossii/</loc>
     <lastmod>2026-11-05</lastmod>
     <priority>0.6</priority>
@@ -13772,6 +13916,28 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/irpf-nalogi-ispaniya/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/spravka-o-nesudimosti-iz-kakih-stran-trebuet-ispaniya/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/en/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/dokumenty-iz-rossii-dlya-grazhdanstva-ispanii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/blog/nasledstvo-v-rossii-iz-ispanii/</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.6</priority>
@@ -13825,6 +13991,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/obyazatelnaya-deklaraciya-irpf/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/obyazatelnaya-deklaraciya-irpf/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/obyazatelnaya-deklaraciya-irpf/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/en/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/perevod-svidetelstva-o-rozhdenii-na-ispanskiy/"/>
   </url>
   <url>
     <loc>https://krepko.es/en/blog/dogovor-zayma-na-kvartiru-ot-roditeley/</loc>
@@ -14111,6 +14288,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/spravka-o-nesudimosti-ispaniya-ukraina/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/spravka-o-nesudimosti-ispaniya-ukraina/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/spravka-o-nesudimosti-ispaniya-ukraina/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/en/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/dokumenty-iz-ukrainy-dlya-grazhdanstva-ispanii/"/>
   </url>
   <url>
     <loc>https://krepko.es/en/blog/doverennost-na-pokupku-kvartiry-v-ispanii/</loc>
@@ -14477,7 +14665,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/migracion/nie-tie/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/nie-tie/"/>
