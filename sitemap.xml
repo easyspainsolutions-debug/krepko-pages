@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/"/>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://krepko.es/migracion/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/"/>
@@ -2597,6 +2597,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/grazhdanstvo-ispanii-cherez-10-let/"/>
   </url>
   <url>
+    <loc>https://krepko.es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/blog/obyazatelnaya-deklaraciya-irpf/</loc>
     <lastmod>2026-11-11</lastmod>
     <priority>0.6</priority>
@@ -3269,7 +3280,7 @@
   </url>
   <url>
     <loc>https://krepko.es/migracion/vnzh-rebenka/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/vnzh-rebenka/"/>
@@ -3324,7 +3335,7 @@
   </url>
   <url>
     <loc>https://krepko.es/migracion/grazhdanstvo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo/"/>
@@ -3354,6 +3365,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/arraigo-socioformativo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/arraigo-socioformativo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/arraigo-socioformativo/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/migracion/grazhdanstvo-rebenku/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
     <loc>https://krepko.es/tramites/rastamozhka-avto/</loc>
@@ -3742,7 +3764,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/"/>
@@ -3808,7 +3830,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/migracion/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/"/>
@@ -6238,6 +6260,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/grazhdanstvo-ispanii-cherez-10-let/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/blog/vpisat-brak-iz-ukrainy-v-registro-civil/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/blog/obyazatelnaya-deklaraciya-irpf/</loc>
     <lastmod>2026-11-11</lastmod>
     <priority>0.6</priority>
@@ -6910,7 +6943,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/migracion/vnzh-rebenka/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/vnzh-rebenka/"/>
@@ -6965,7 +6998,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/migracion/grazhdanstvo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo/"/>
@@ -6995,6 +7028,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/arraigo-socioformativo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/arraigo-socioformativo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/arraigo-socioformativo/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/uk/migracion/grazhdanstvo-rebenku/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/rastamozhka-avto/</loc>
@@ -7900,7 +7944,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/"/>
@@ -7966,7 +8010,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/migracion/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/"/>
@@ -10396,6 +10440,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/grazhdanstvo-ispanii-cherez-10-let/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/blog/obyazatelnaya-deklaraciya-irpf/</loc>
     <lastmod>2026-11-11</lastmod>
     <priority>0.6</priority>
@@ -11155,6 +11210,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/arraigo-socioformativo/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/migracion/grazhdanstvo-rebenku/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/tramites/rastamozhka-avto/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -11827,7 +11893,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/"/>
@@ -11893,7 +11959,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/migracion/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/"/>
@@ -14323,6 +14389,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/grazhdanstvo-ispanii-cherez-10-let/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/blog/vpisat-brak-iz-ukrainy-v-registro-civil/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/blog/vpisat-brak-iz-ukrainy-v-registro-civil/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/blog/obyazatelnaya-deklaraciya-irpf/</loc>
     <lastmod>2026-11-11</lastmod>
     <priority>0.6</priority>
@@ -15080,6 +15157,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/arraigo-socioformativo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/arraigo-socioformativo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/arraigo-socioformativo/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/en/migracion/grazhdanstvo-rebenku/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/grazhdanstvo-rebenku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/rastamozhka-avto/</loc>
