@@ -10,6 +10,10 @@ spot(document.querySelector('.final-cta .desk-alt'),
 document.querySelector('.final-cta a[data-cta="final"]'), '(min-width: 1024px)');
 var card = document.querySelector('body[data-quiet] .pillar-split[data-svc-layout="rail"] .pillar-doc > .sell-head');
 if (card) spot(card.querySelector('.desk-alt'), card.querySelector('.sell-cta a[href*="wa.me/"]'), '(min-width: 1280px)', 2);
+['head', 'final'].forEach(function (k) {
+var c = document.querySelector('.article-body .svc-card--' + k);
+if (c) spot(c.querySelector('.desk-alt'), c.querySelector('a[data-cta="blog-' + k + '"]'), '(min-width: 1024px)', 2);
+});
 if (!spots.length) return;
 var ECC = [0, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28];
 var BLOCKS = [0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8];
@@ -244,6 +248,7 @@ applyMask(best);
 format(best);
 return m;
 }
+var QR_TAG = ' (QR)';
 function qrUrl(btn, box) {
 var u;
 try { u = new URL(btn.getAttribute('href'), location.href); } catch (e) { return null; }
@@ -252,6 +257,7 @@ var at = text.search(/\. (?:Я [сз]|Vengo de|I'm writing from) krepko\.es\//);
 if (at < 0) return null;
 var msg = /^\. (?:Vengo de|I'm writing from) /.test(text.slice(at)) ? text
 : (box.getAttribute('data-hi') || '') + text.slice(at);
+msg += QR_TAG;
 return 'https://wa.me' + u.pathname + '?text=' + encodeURIComponent(msg).replace(/%2F/g, '/');
 }
 function svg(m) {
