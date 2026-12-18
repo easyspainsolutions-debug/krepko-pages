@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://krepko.es/banca/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/banca/"/>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/"/>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://krepko.es/migracion/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/"/>
@@ -145,7 +145,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/"/>
@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>https://krepko.es/rossiya/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/"/>
@@ -320,6 +320,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/services/"/>
   </url>
   <url>
+    <loc>https://krepko.es/banca/schet-nerezidentu/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/banca/schet-nerezidentu/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/banca/perevod-deneg/</loc>
     <lastmod>2026-11-08</lastmod>
     <priority>0.7</priority>
@@ -365,7 +376,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/doverennost-na-rodnom-yazyke/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-rodnom-yazyke/"/>
@@ -519,7 +530,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/doverennost-na-razvod/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/"/>
@@ -562,6 +573,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/notarialnoe-soglasie/"/>
   </url>
   <url>
+    <loc>https://krepko.es/notario/doverennost-dlya-rossii/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/doverennost-dlya-rossii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/notario/uchrezhdenie-kompanii/</loc>
     <lastmod>2026-10-29</lastmod>
     <priority>0.7</priority>
@@ -593,6 +615,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/affidevit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/affidevit/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/affidevit/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/notario/notarialnyy-razvod/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/notarialnyy-razvod/"/>
   </url>
   <url>
     <loc>https://krepko.es/notario/soglasie-na-vyezd-rebenka/</loc>
@@ -860,7 +893,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/dokumenty-dlya-otkrytiya-scheta/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/dokumenty-dlya-otkrytiya-scheta/"/>
@@ -1135,7 +1168,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/doverennost-na-razvod/barcelona/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/barcelona/"/>
@@ -1146,7 +1179,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/doverennost-na-razvod/valencia/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/valencia/"/>
@@ -1157,7 +1190,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/doverennost-na-razvod/madrid/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/madrid/"/>
@@ -1168,7 +1201,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/doverennost-na-razvod/alicante/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/alicante/"/>
@@ -1179,7 +1212,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/doverennost-na-razvod/murcia/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/murcia/"/>
@@ -1190,7 +1223,7 @@
   </url>
   <url>
     <loc>https://krepko.es/notario/doverennost-na-razvod/malaga/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/malaga/"/>
@@ -3301,6 +3334,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/arraigo-social/"/>
   </url>
   <url>
+    <loc>https://krepko.es/migracion/zapis-na-ccse-dele/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/zapis-na-ccse-dele/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/migracion/nie-tie/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -3335,7 +3379,7 @@
   </url>
   <url>
     <loc>https://krepko.es/migracion/grazhdanstvo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo/"/>
@@ -3378,6 +3422,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
+    <loc>https://krepko.es/tramites/registraciya-clave/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/tramites/registraciya-clave/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/tramites/rastamozhka-avto/</loc>
     <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
@@ -3390,7 +3445,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/firma-digital/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/"/>
@@ -3445,7 +3500,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/firma-digital/barcelona/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/barcelona/"/>
@@ -3456,7 +3511,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/firma-digital/valencia/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/valencia/"/>
@@ -3467,7 +3522,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/firma-digital/madrid/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/madrid/"/>
@@ -3478,7 +3533,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/firma-digital/alicante/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/alicante/"/>
@@ -3489,7 +3544,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/firma-digital/murcia/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/murcia/"/>
@@ -3500,7 +3555,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/firma-digital/malaga/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/malaga/"/>
@@ -3720,7 +3775,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/banca/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/banca/"/>
@@ -3764,7 +3819,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/"/>
@@ -3830,7 +3885,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/migracion/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/"/>
@@ -3841,7 +3896,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/"/>
@@ -3896,7 +3951,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/rossiya/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/"/>
@@ -3983,6 +4038,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/services/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/banca/schet-nerezidentu/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/banca/schet-nerezidentu/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/banca/perevod-deneg/</loc>
     <lastmod>2026-11-08</lastmod>
     <priority>0.7</priority>
@@ -4028,7 +4094,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/doverennost-na-rodnom-yazyke/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-rodnom-yazyke/"/>
@@ -4182,7 +4248,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/doverennost-na-razvod/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/"/>
@@ -4225,6 +4291,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/notarialnoe-soglasie/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/notario/doverennost-dlya-rossii/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/doverennost-dlya-rossii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/notario/uchrezhdenie-kompanii/</loc>
     <lastmod>2026-10-29</lastmod>
     <priority>0.7</priority>
@@ -4256,6 +4333,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/affidevit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/affidevit/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/affidevit/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/uk/notario/notarialnyy-razvod/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/notarialnyy-razvod/"/>
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/soglasie-na-vyezd-rebenka/</loc>
@@ -4523,7 +4611,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/dokumenty-dlya-otkrytiya-scheta/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/dokumenty-dlya-otkrytiya-scheta/"/>
@@ -4798,7 +4886,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/doverennost-na-razvod/barcelona/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/barcelona/"/>
@@ -4809,7 +4897,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/doverennost-na-razvod/valencia/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/valencia/"/>
@@ -4820,7 +4908,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/doverennost-na-razvod/madrid/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/madrid/"/>
@@ -4831,7 +4919,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/doverennost-na-razvod/alicante/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/alicante/"/>
@@ -4842,7 +4930,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/doverennost-na-razvod/murcia/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/murcia/"/>
@@ -4853,7 +4941,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/notario/doverennost-na-razvod/malaga/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/malaga/"/>
@@ -6964,6 +7052,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/arraigo-social/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/migracion/zapis-na-ccse-dele/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/zapis-na-ccse-dele/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/migracion/nie-tie/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -6998,7 +7097,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/migracion/grazhdanstvo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo/"/>
@@ -7041,6 +7140,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/tramites/registraciya-clave/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/tramites/registraciya-clave/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/tramites/rastamozhka-avto/</loc>
     <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
@@ -7053,7 +7163,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/firma-digital/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/"/>
@@ -7108,7 +7218,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/firma-digital/barcelona/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/barcelona/"/>
@@ -7119,7 +7229,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/firma-digital/valencia/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/valencia/"/>
@@ -7130,7 +7240,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/firma-digital/madrid/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/madrid/"/>
@@ -7141,7 +7251,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/firma-digital/alicante/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/alicante/"/>
@@ -7152,7 +7262,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/firma-digital/murcia/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/murcia/"/>
@@ -7163,7 +7273,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/firma-digital/malaga/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/malaga/"/>
@@ -7515,7 +7625,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/ukraina/svidetelstvo-rozhdenii-dubli/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/svidetelstvo-rozhdenii-dubli/"/>
@@ -7801,7 +7911,7 @@
   </url>
   <url>
     <loc>https://krepko.es/ukraina/svidetelstvo-rozhdenii-dubli/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/svidetelstvo-rozhdenii-dubli/"/>
@@ -7900,7 +8010,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/banca/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/banca/"/>
@@ -7944,7 +8054,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/"/>
@@ -8010,7 +8120,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/migracion/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/"/>
@@ -8021,7 +8131,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/"/>
@@ -8076,7 +8186,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/rossiya/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/"/>
@@ -8163,6 +8273,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/services/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/banca/schet-nerezidentu/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/banca/schet-nerezidentu/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/banca/perevod-deneg/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -8208,7 +8329,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/doverennost-na-rodnom-yazyke/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-rodnom-yazyke/"/>
@@ -8362,7 +8483,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/doverennost-na-razvod/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/"/>
@@ -8405,6 +8526,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/notarialnoe-soglasie/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/notario/doverennost-dlya-rossii/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/doverennost-dlya-rossii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/notario/uchrezhdenie-kompanii/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -8436,6 +8568,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/affidevit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/affidevit/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/affidevit/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/es/notario/notarialnyy-razvod/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/notarialnyy-razvod/"/>
   </url>
   <url>
     <loc>https://krepko.es/es/notario/soglasie-na-vyezd-rebenka/</loc>
@@ -8703,7 +8846,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/dokumenty-dlya-otkrytiya-scheta/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/dokumenty-dlya-otkrytiya-scheta/"/>
@@ -8978,7 +9121,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/doverennost-na-razvod/barcelona/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/barcelona/"/>
@@ -8989,7 +9132,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/doverennost-na-razvod/valencia/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/valencia/"/>
@@ -9000,7 +9143,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/doverennost-na-razvod/madrid/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/madrid/"/>
@@ -9011,7 +9154,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/doverennost-na-razvod/alicante/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/alicante/"/>
@@ -9022,7 +9165,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/doverennost-na-razvod/murcia/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/murcia/"/>
@@ -9033,7 +9176,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/notario/doverennost-na-razvod/malaga/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/malaga/"/>
@@ -11144,6 +11287,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/arraigo-social/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/migracion/zapis-na-ccse-dele/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/zapis-na-ccse-dele/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/migracion/nie-tie/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -11178,7 +11332,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/migracion/grazhdanstvo/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo/"/>
@@ -11221,6 +11375,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/tramites/registraciya-clave/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/tramites/registraciya-clave/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/tramites/rastamozhka-avto/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -11233,7 +11398,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/firma-digital/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/"/>
@@ -11288,7 +11453,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/firma-digital/barcelona/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/barcelona/"/>
@@ -11299,7 +11464,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/firma-digital/valencia/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/valencia/"/>
@@ -11310,7 +11475,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/firma-digital/madrid/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/madrid/"/>
@@ -11321,7 +11486,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/firma-digital/alicante/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/alicante/"/>
@@ -11332,7 +11497,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/firma-digital/murcia/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/murcia/"/>
@@ -11343,7 +11508,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/firma-digital/malaga/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/malaga/"/>
@@ -11695,7 +11860,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/ukraina/svidetelstvo-rozhdenii-dubli/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/svidetelstvo-rozhdenii-dubli/"/>
@@ -11849,7 +12014,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/banca/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/banca/"/>
@@ -11893,7 +12058,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/"/>
@@ -11959,7 +12124,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/migracion/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/"/>
@@ -11970,7 +12135,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/"/>
@@ -12025,7 +12190,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/rossiya/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/rossiya/"/>
@@ -12112,6 +12277,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/services/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/banca/schet-nerezidentu/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/banca/schet-nerezidentu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/banca/schet-nerezidentu/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/banca/perevod-deneg/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -12157,7 +12333,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/doverennost-na-rodnom-yazyke/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-rodnom-yazyke/"/>
@@ -12311,7 +12487,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/doverennost-na-razvod/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/"/>
@@ -12354,6 +12530,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/notarialnoe-soglasie/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/notario/doverennost-dlya-rossii/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/doverennost-dlya-rossii/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/doverennost-dlya-rossii/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/notario/uchrezhdenie-kompanii/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -12385,6 +12572,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/affidevit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/affidevit/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/affidevit/"/>
+  </url>
+  <url>
+    <loc>https://krepko.es/en/notario/notarialnyy-razvod/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/notario/notarialnyy-razvod/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/notario/notarialnyy-razvod/"/>
   </url>
   <url>
     <loc>https://krepko.es/en/notario/soglasie-na-vyezd-rebenka/</loc>
@@ -12652,7 +12850,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/dokumenty-dlya-otkrytiya-scheta/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/dokumenty-dlya-otkrytiya-scheta/"/>
@@ -12927,7 +13125,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/doverennost-na-razvod/barcelona/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/barcelona/"/>
@@ -12938,7 +13136,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/doverennost-na-razvod/valencia/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/valencia/"/>
@@ -12949,7 +13147,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/doverennost-na-razvod/madrid/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/madrid/"/>
@@ -12960,7 +13158,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/doverennost-na-razvod/alicante/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/alicante/"/>
@@ -12971,7 +13169,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/doverennost-na-razvod/murcia/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/murcia/"/>
@@ -12982,7 +13180,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/notario/doverennost-na-razvod/malaga/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/notario/doverennost-na-razvod/malaga/"/>
@@ -15093,6 +15291,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/arraigo-social/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/migracion/zapis-na-ccse-dele/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/migracion/zapis-na-ccse-dele/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/zapis-na-ccse-dele/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/migracion/nie-tie/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -15127,7 +15336,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/migracion/grazhdanstvo/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/migracion/grazhdanstvo/"/>
@@ -15170,6 +15379,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/tramites/registraciya-clave/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/tramites/registraciya-clave/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/tramites/registraciya-clave/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/tramites/rastamozhka-avto/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -15182,7 +15402,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/firma-digital/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/"/>
@@ -15237,7 +15457,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/firma-digital/barcelona/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/barcelona/"/>
@@ -15248,7 +15468,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/firma-digital/valencia/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/valencia/"/>
@@ -15259,7 +15479,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/firma-digital/madrid/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/madrid/"/>
@@ -15270,7 +15490,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/firma-digital/alicante/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/alicante/"/>
@@ -15281,7 +15501,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/firma-digital/murcia/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/murcia/"/>
@@ -15292,7 +15512,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/firma-digital/malaga/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/firma-digital/malaga/"/>
@@ -15644,7 +15864,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/ukraina/svidetelstvo-rozhdenii-dubli/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/svidetelstvo-rozhdenii-dubli/"/>
