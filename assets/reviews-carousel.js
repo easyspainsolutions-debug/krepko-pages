@@ -48,6 +48,12 @@ var next = document.getElementById('rv-next');
 if (!track) return;
 var cards = track.querySelectorAll('.rv');
 var idx = 0;
+function perRow(){
+var w = cards.length ? cards[0].offsetWidth : 0;
+return w ? Math.max(1, Math.round(track.clientWidth / w)) : 1;
+}
+function lastStart(){ return Math.max(0, cards.length - perRow()); }
+function pos(i){ return cards[i].offsetLeft - cards[0].offsetLeft; }
 var dots = null, dotBtns = [];
 if (cards.length > 1) {
 dots = document.createElement('div');
@@ -66,7 +72,7 @@ track.parentNode.insertBefore(dots, track.nextSibling);
 var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var lock = -1, lockT = 0;
 function go(i){
-idx = Math.max(0, Math.min(cards.length - 1, i));
+idx = Math.max(0, Math.min(lastStart(), i));
 lock = idx;
 clearTimeout(lockT);
 lockT = setTimeout(function () {
@@ -74,24 +80,24 @@ lock = -1;
 var n = nearest();
 if (n !== idx) { idx = n; sync(); }
 }, 1200);
-track.scrollTo({ left: cards[idx].offsetLeft, behavior: reduce ? 'auto' : 'smooth' });
+track.scrollTo({ left: pos(idx), behavior: reduce ? 'auto' : 'smooth' });
 sync();
 }
 function sync(){
 if (prev) prev.disabled = idx <= 0;
-if (next) next.disabled = idx >= cards.length - 1;
+if (next) next.disabled = idx >= lastStart();
 dotBtns.forEach(function (b, i) {
 b.classList.toggle('is-on', i === idx);
 if (i === idx) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
 });
 }
-if (prev) prev.addEventListener('click', function(){ go(idx - 1); });
-if (next) next.addEventListener('click', function(){ go(idx + 1); });
+if (prev) prev.addEventListener('click', function(){ var p = perRow(); go((Math.ceil(idx / p) - 1) * p); });
+if (next) next.addEventListener('click', function(){ var p = perRow(); go((Math.floor(idx / p) + 1) * p); });
 var raf = 0;
 function nearest(){
 var x = track.scrollLeft, best = 0, bd = 1e9;
 Array.prototype.forEach.call(cards, function (c, i) {
-var d = Math.abs(c.offsetLeft - x);
+var d = Math.abs(pos(i) - x);
 if (d < bd) { bd = d; best = i; }
 });
 return best;
@@ -109,7 +115,8 @@ if (n !== idx) { idx = n; sync(); }
 });
 }, {passive: true});
 window.addEventListener('resize', function(){
-track.scrollLeft = cards[idx] ? cards[idx].offsetLeft : 0;
+idx = Math.min(idx, lastStart());
+track.scrollLeft = cards[idx] ? pos(idx) : 0;
 sync();
 }, {passive: true});
 sync();

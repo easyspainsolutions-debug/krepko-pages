@@ -208,7 +208,8 @@ else { nav.addEventListener('click', function () { setTimeout(fit, 350); }); }
 (function () {
 var svg = document.querySelector('.cmap .cmap__svg');
 if (!svg || svg.parentNode.querySelector('.cmap__row')) return;
-if (document.querySelector('.pillar-split[data-svc-layout]')) return;
+if (document.querySelector('.pillar-split[data-svc-layout]') &&
+!document.querySelector('.pillar-split[data-svc-layout] ~ .city-blocks')) return;
 var row = document.createElement('p');
 row.className = 'cmap__row';
 [].forEach.call(svg.querySelectorAll('.cmap__city'), function (city) {

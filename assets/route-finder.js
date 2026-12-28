@@ -8,10 +8,20 @@ var box = document.querySelector('[data-deadline]');
 if (!box) return;
 var target = new Date(box.getAttribute('data-deadline') + 'T00:00:00');
 if (isNaN(target)) return;
+if (new Date() - target >= 86400000) {
+box.hidden = true;
+box.style.display = 'none';
+return;
+}
 var out = box.querySelector('[data-deadline-count]');
 if (!out) return;
 var days = Math.ceil((target - new Date()) / 86400000);
-if (days <= 0) return;
+if (days <= 0) {
+out.textContent = ES ? 'hoy es el último día' : EN ? 'today is the last day'
+: UK ? 'сьогодні останній день' : 'сегодня последний день';
+out.hidden = false;
+return;
+}
 if (ES || EN) {
 out.textContent = ES ? (days === 1 ? 'queda 1 día' : 'quedan ' + days + ' días')
 : (days === 1 ? '1 day left' : days + ' days left');
@@ -23,7 +33,8 @@ if (n < 11 || n > 14) {
 if (n10 === 1) { word = 'день'; one = true; }
 else if (n10 >= 2 && n10 <= 4) word = UK ? 'дні' : 'дня';
 }
-out.textContent = (UK ? (one ? 'залишився ' : 'залишилося ') : 'осталось ') + days + ' ' + word;
+out.textContent = (UK ? (one ? 'залишився ' : 'залишилося ') : (one ? 'остался ' : 'осталось '))
++ days + ' ' + word;
 out.hidden = false;
 })();
 var thread = document.getElementById('rfinder-thread');

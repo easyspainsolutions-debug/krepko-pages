@@ -43,7 +43,8 @@ var BLOCKS = [
 ['.final-cta', 'final-cta'], ['#sec-reviews', 'reviews'], ['.cmap', 'map'],
 ['.pillar-guides', 'guides'], ['.pillar-cards-block', 'cards'], ['.inline-cta', 'inline-cta'],
 ['.cta-block', 'article-cta'], ['.article-services', 'services'], ['.article-promo', 'promo'],
-['.site-footer', 'footer']
+['.site-footer', 'footer'],
+['.l404 main', '404']
 ];
 function sectionName(el) {
 if (el.id) return el.id.slice(0, 48);
