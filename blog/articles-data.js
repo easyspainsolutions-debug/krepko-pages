@@ -56,7 +56,7 @@ var ARTICLES = [
   { slug: 'apostil-na-ukrainskiy-dokument-iz-ispanii', title: 'Апостиль на украинский документ, если вы в Испании: какое ведомство его ставит', tag: 'Документы · Украина', cat: 'docs', time: 7 },
   { slug: 'apostil-na-ispanskiy-dokument-dlya-ukrainy', title: 'Апостиль на испанский документ для Украины: кто ставит и где подать', tag: 'Документы · Украина', cat: 'docs', time: 8 },
   { slug: 'mashina-na-ukrainskih-nomerah-v-ispanii', title: 'Машина на украинских номерах в Испании: сколько ездить и когда ставить на учёт', tag: 'Транспорт · Украина', cat: 'life', time: 8 },
-  { slug: 'vnzh-rodstvenniku-grazhdanina-ispanii', title: 'ВНЖ родителям, детям и партнёру гражданина Испании в 2026 году', tag: 'ВНЖ · Семья', cat: 'vnzh', time: 9 },
+  { slug: 'vnzh-rodstvenniku-grazhdanina-ispanii', title: 'ВНЖ родителям, детям и партнёру гражданина Испании', tag: 'ВНЖ · Семья', cat: 'vnzh', time: 9 },
   { slug: 'dohod-dlya-vossoedineniya-semi-2026', title: 'Сколько денег нужно для воссоединения семьи в Испании в 2026 году', tag: 'ВНЖ · Семья', cat: 'vnzh', time: 8 },
   { slug: 'sa-ili-sl-ispaniya', title: 'SA или SL в Испании: капитал, ответственность и что выбрать иностранцу', tag: 'Бизнес · Нотариус', cat: 'work', time: 8 },
   { slug: 'prodlenie-padrona-kazhdye-2-goda', title: 'Продление прописки каждые 2 года: кого касается и что будет, если пропустить', tag: 'Документы · Прописка', cat: 'docs', time: 8 },

@@ -12,11 +12,7 @@
   <meta name="theme-color" content="#FFFFFF">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="/assets/tokens.css?v=36d59b805f">
-  <link rel="stylesheet" href="/assets/light-scale.css?v=f5fb8bdc9a">
-  <link rel="stylesheet" href="/assets/module-section.css?v=fbfdad5aaf">
-  <link rel="stylesheet" href="/assets/module-cta.css?v=2fcdd48310">
-  <link rel="stylesheet" href="/assets/module-card.css?v=ad605dacca">
-  <link rel="stylesheet" href="/assets/module-hero.css?v=1c4f9ba7a5">
+  <link rel="stylesheet" href="/assets/light-scale.css?v=ce9ad9e7a3">
   <link rel="stylesheet" href="/assets/module-process.css?v=064ec29531">
 <script src="/assets/site-nav.js?v=7574035498" defer></script>
   <script src="/assets/cursor.js?v=bf0d6e8b67" defer></script>
@@ -26,7 +22,7 @@
 
   <link rel="stylesheet" href="/assets/site-nav.css?v=22a7300948">
   <link rel="stylesheet" href="/assets/site-footer.css?v=6a813b5825">
-  <link rel="stylesheet" href="/assets/a11y.css?v=02e8ecca79">
+  <link rel="stylesheet" href="/assets/a11y.css?v=00d6d182f2">
   <link rel="stylesheet" href="/assets/desktop.css?v=8b8743c64a" media="(min-width: 900px)">
   <link rel="stylesheet" href="/assets/blog-legacy.css?v=7e5fe39334">
   <link rel="stylesheet" href="/assets/blog-grid.css?v=3e55c8c6e1">
@@ -56,7 +52,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://krepko.es/en/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://krepko.es/en/blog/"},{"@type":"ListItem","position":3,"name":"Certificate won't download","item":"https://krepko.es/en/blog/ne-skachivaetsya-certificado-fnmt/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I download the FNMT certificate on a different computer, not the one I made the request on?","acceptedAnswer":{"@type":"Answer","text":"No. FNMT requires the certificate to be downloaded on the same computer and under the same user account where the request was made, and, according to its explanation of the technical side, in the same browser too: the private key is stored in the Configurador FNMT-RCM program on that computer. On other devices the certificate is installed from a backup made after the download, as described in the article on transferring the certificate."}},{"@type":"Question","name":"I forgot the password I created when making the request. Can it be recovered?","acceptedAnswer":{"@type":"Answer","text":"No. FNMT warns on the request page that you will need this password again for the download, and that a forgotten password cannot be recovered and the request will have to be started again. This means a new code and a new office visit to verify your identity."}},{"@type":"Question","name":"I went to the office, but the download says “No se ha encontrado el número de petición”. What should I do?","acceptedAnswer":{"@type":"Answer","text":"According to FNMT's explanation, this happens if your identity has not yet been verified at the office or the office did not complete the procedure properly. On the procedure page FNMT says the certificate can be downloaded about an hour after the visit, so first check the details you entered and wait if necessary. If the error does not go away, FNMT asks you to send it an email with the subject “NO GENERADO” stating your NIE, first surname, request code, and the date and office where your identity was verified; the address is in question 1074 on the FNMT website."}},{"@type":"Question","name":"How long do I have to download the certificate after the office visit?","acceptedAnswer":{"@type":"Answer","text":"On the procedure pages FNMT does not give a deadline after which the download is no longer possible, but it advises downloading the certificate as soon as possible. Until the download, do not change anything on the computer: do not format it, and do not update or reinstall the browser or Configurador FNMT-RCM. According to FNMT's explanations, such changes can make the installation fail, and without the private key the whole route has to be started again. The exception is the case where Configurador does not ask for the password during the download: for this FNMT gives a reinstallation procedure with a copy of the .fnmt folder."}},{"@type":"Question","name":"I want to reinstall Windows. Can I reinstall first and download the certificate afterwards?","acceptedAnswer":{"@type":"Answer","text":"No, the order is the other way round. FNMT asks you not to format the computer between the request and the download, and if Configurador is uninstalled before the download and the backup, everything starts again. First download the certificate and save a backup in a .pfx or .p12 file, and after reinstalling, install the certificate from it."}},{"@type":"Question","name":"The whole family is getting certificates on one computer. Can the codes get mixed up?","acceptedAnswer":{"@type":"Answer","text":"They can, and FNMT names this as one of the causes of the error “No existe solicitud de Certificado para los datos que ha introducido”: the code entered was not issued for this document number. Each person enters their own NIE, their own first surname and the code from the email received for their request. If the error persists, FNMT suggests a new request for that NIE and a new office visit with the most recent code received."}}]}</script>
   <script src="/assets/analytics.js?v=5ec9830b17" defer></script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FNMT certificate won't download: what to check | Krepko">
   <meta name="twitter:description" content="FNMT certificate won't download after the office visit: same computer and browser, FNMT program (Configurador), password, errors, when a new request is needed.">
@@ -65,12 +61,13 @@
 <link rel="stylesheet" href="/assets/blog-light.css?v=a8e13a9992">
 <link rel="stylesheet" href="/assets/site-search.css?v=4f514c8e89">
   <link rel="stylesheet" href="/assets/cursor.css?v=9d81d484c7">
-<script src="/assets/site-search.js?v=6b61fe6586" defer></script>
+<script src="/assets/site-search.js?v=31d5cdcff6" defer></script>
   <link rel="stylesheet" href="/assets/sticky-cta.css?v=ed2f2ff198">
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&amp;display=swap" rel="stylesheet" data-theme-fonts>
 <link rel="stylesheet" href="/assets/theme-b.css?v=4b1ff90eb3" data-theme-skin>
 <meta name="krepko-pulse" content="/api/p"><script src="/assets/pulse.js?v=ae367c3201" defer></script><meta name="krepko-clarity" content="z3npvw3og1"></head>
 <body data-skin="b">
+  <a href="#main" class="skip-link">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar" id="scroll-progress-bar"></span></div>
 <div class="topbar">
   <div class="topbar__inner">
