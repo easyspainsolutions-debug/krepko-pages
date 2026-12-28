@@ -5,6 +5,7 @@ var LANG = ((root && root.getAttribute('lang')) || '').slice(0, 2);
 var UK = LANG === 'uk';
 var DLG0 = document.getElementById ? document.getElementById('site-search-dialog') : null;
 var OWN_INDEX = (DLG0 && DLG0.getAttribute && DLG0.getAttribute('data-search-index')) || '';
+var DIR_C = (DLG0 && DLG0.getAttribute && DLG0.getAttribute('data-dir-c')) || '';
 var ES = LANG === 'es' || LANG === 'en';
 var INDEX_URL = OWN_INDEX || (ES ? '/search-index.' + LANG + '.json'
 : (UK ? '/search-index.uk.json' : '/search-index.json'));
@@ -151,6 +152,19 @@ if (s) return Math.max(4, Math.round(s * 0.7));
 }
 return 0;
 }
+var PRIO = null;
+function prio(e) {
+if (e.c === 'Направление' || e.c === 'Напрям' ||
+(typeof DIR_C === 'string' && DIR_C && e.c === DIR_C)) return 0;
+if (!PRIO) {
+PRIO = {};
+if (typeof document !== 'undefined' && document.querySelectorAll) {
+var a = document.querySelectorAll('.site-search__start a[href]');
+for (var i = 0; i < a.length; i++) PRIO[a[i].getAttribute('href')] = i + 1;
+}
+}
+return PRIO[e.u] || 99;
+}
 function collect(pool, toks, minMatched) {
 var hits = [];
 for (var i = 0; i < pool.length; i++) {
@@ -164,7 +178,9 @@ if (s) { matched++; total += s; }
 if (matched >= minMatched) hits.push({ e: e, s: total, n: matched });
 }
 hits.sort(function (a, b) {
-return b.n - a.n || b.s - a.s || a.e.t.length - b.e.t.length;
+return b.n - a.n || b.s - a.s ||
+(a.s >= 55 * a.n ? prio(a.e) - prio(b.e) : 0) ||
+a.e.t.length - b.e.t.length;
 });
 return hits.slice(0, 12).map(function (h) { return h.e; });
 }
@@ -209,10 +225,17 @@ pos = spans[k][1];
 if (pos < text.length) frag.appendChild(document.createTextNode(text.slice(pos)));
 return frag;
 }
+var SERVICE_WORDS = ('контакт контакты телефон отзывы цена цены стоимость прайс ' +
+'контакти відгук відгуки ціна ціни вартість ' +
+'contacto contactos telefono opinion opiniones resena resenas precio precios tarifa tarifas formulario ' +
+'contact contacts phone review reviews price prices cost fee fees').split(' ');
 function find(index, query) {
 var q = String(query || '').trim();
 var toks = tokenize(q);
 if (!toks.length && norm(q).length >= 2) toks = [norm(q)];
+if (toks.length && toks.every(function (t) { return SERVICE_WORDS.indexOf(t) !== -1; })) {
+return { toks: toks, services: [], blog: [] };
+}
 if (!index || q.length < 2) return { toks: toks, services: [], blog: [] };
 return {
 toks: toks,
@@ -239,7 +262,6 @@ var groupTpl = tpl && tpl.content ? tpl.content.querySelector('.site-search__gro
 var allTpl = tpl && tpl.content ? tpl.content.querySelector('.site-search__all') : null;
 var WA_Q = dlg.getAttribute('data-wa-q') || '';
 var NONE = dlg.getAttribute('data-none') || '';
-var DIR_C = dlg.getAttribute('data-dir-c') || '';
 var desk = window.matchMedia ? window.matchMedia('(min-width: 900px)') : { matches: false };
 var MAX_ROWS = 7;
 var MAX_ARTICLES = 2;

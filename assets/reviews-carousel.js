@@ -56,8 +56,8 @@ Array.prototype.forEach.call(cards, function (c, i) {
 var b = document.createElement('button');
 b.type = 'button';
 var lang = (document.documentElement.getAttribute('lang') || '').slice(0, 2);
-var DOT = { uk: ['Відгук ', ' з '], es: ['Opinión ', ' de '], en: ['Review ', ' of '] }[lang] || ['Отзыв ', ' из '];
-b.setAttribute('aria-label', DOT[0] + (i + 1) + DOT[1] + cards.length);
+var DOT = { uk: 'Відгук ', es: 'Opinión ', en: 'Review ' }[lang] || 'Отзыв ';
+b.setAttribute('aria-label', DOT + (i + 1));
 b.addEventListener('click', function () { go(i); });
 dots.appendChild(b); dotBtns.push(b);
 });
@@ -80,7 +80,10 @@ sync();
 function sync(){
 if (prev) prev.disabled = idx <= 0;
 if (next) next.disabled = idx >= cards.length - 1;
-dotBtns.forEach(function (b, i) { b.classList.toggle('is-on', i === idx); });
+dotBtns.forEach(function (b, i) {
+b.classList.toggle('is-on', i === idx);
+if (i === idx) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+});
 }
 if (prev) prev.addEventListener('click', function(){ go(idx - 1); });
 if (next) next.addEventListener('click', function(){ go(idx + 1); });

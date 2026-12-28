@@ -28,6 +28,13 @@ if (LANG === 'en') {
 'be do does can how what where need want get have has it this that about ' +
 'please help spain i').split(' ').forEach(function (w) { STOP[w] = 1; });
 }
+var SERVICE_WORDS = ('контакт контакты телефон отзывы цена цены стоимость прайс ' +
+'контакти відгук відгуки ціна ціни вартість ' +
+'contacto contactos telefono opinion opiniones resena resenas precio precios tarifa tarifas formulario ' +
+'contact contacts phone review reviews price prices cost fee fees').split(' ');
+function onlyServiceWords(toks) {
+return toks.length > 0 && toks.every(function (t) { return SERVICE_WORDS.indexOf(t) !== -1; });
+}
 var SUFFIXES = UK ? ['иями', 'ього', 'ьому',
 'ями', 'ами', 'ого', 'его', 'ому', 'ему', 'ыми', 'ими', 'іми', 'ові', 'еві', 'єві',
 'ах', 'ях', 'ов', 'ев', 'ей', 'ий', 'ый', 'ая', 'яя', 'ое', 'ее', 'ую', 'юю',
@@ -488,7 +495,7 @@ var p = (u || '').replace(/^\/(uk|es|en)(?=\/)/, '').split('/').filter(Boolean);
 return p.length >= 2 ? p[0] : '';
 }
 function otherHits(toks, own) {
-if (!index || !moreList) return [];
+if (!index || !moreList || onlyServiceWords(toks)) return [];
 var pool = index.all.filter(function (e) {
 var seg = segOf(e.u);
 return seg && seg !== hubSeg && !SKIP[e.c] && e.u.indexOf('#') < 0 && !own[e.u];
@@ -529,7 +536,7 @@ return;
 }
 filtering = true;
 withKeywords(rows, index);
-var hits = relevant(match(rows, toks));
+var hits = onlyServiceWords(toks) ? [] : relevant(match(rows, toks));
 var ownHit = {};
 hits.forEach(function (r) { if (r.u && r.x === '') ownHit[r.u] = 1; });
 rows.forEach(function (r) { r._hit = false; });

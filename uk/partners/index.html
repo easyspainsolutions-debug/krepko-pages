@@ -32,21 +32,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&amp;display=swap" rel="stylesheet" data-theme-fonts>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&amp;text=Krepko&amp;display=swap" rel="stylesheet" data-theme-fonts>
 <link rel="stylesheet" href="/assets/theme-b.css?v=4b1ff90eb3" data-theme-skin>
   <link rel="stylesheet" href="/assets/tokens.css?v=36d59b805f">
-  <link rel="stylesheet" href="/assets/light-scale.css?v=ed6c13f050">
+  <link rel="stylesheet" href="/assets/light-scale.css?v=f5fb8bdc9a">
   <link rel="stylesheet" href="/assets/module-section.css?v=fbfdad5aaf">
   <link rel="stylesheet" href="/assets/module-cta.css?v=2fcdd48310">
   <link rel="stylesheet" href="/assets/sticky-cta.css?v=ed2f2ff198">
   <link rel="stylesheet" href="/assets/module-card.css?v=ad605dacca">
   <link rel="stylesheet" href="/assets/module-hero.css?v=1c4f9ba7a5">
   <link rel="stylesheet" href="/assets/module-process.css?v=064ec29531">
-  <link rel="stylesheet" href="/assets/site-nav.css?v=eee43cedaa">
+  <link rel="stylesheet" href="/assets/site-nav.css?v=5aef3b40a2">
   <script src="/assets/site-nav.js?v=f7e74946c9" defer></script>
-  <link rel="stylesheet" href="/assets/site-search.css?v=c7a07d2f1a">
-  <script src="/assets/site-search.js?v=d4df4c3a73" defer></script>
-  <link rel="stylesheet" href="/assets/site-footer.css?v=6b9f5f1a83">
+  <link rel="stylesheet" href="/assets/site-search.css?v=4f514c8e89">
+  <script src="/assets/site-search.js?v=6b61fe6586" defer></script>
+  <link rel="stylesheet" href="/assets/site-footer.css?v=6a813b5825">
   <link rel="stylesheet" href="/assets/a11y.css?v=02e8ecca79">
   <link rel="stylesheet" href="/assets/krepko-base.css?v=35d4293d46">
   <link rel="stylesheet" href="/assets/desktop.css?v=8b8743c64a" media="(min-width: 900px)">
@@ -60,9 +59,9 @@
        WhatsApp UTM-attribution + custom events cta_click_*, pricing_view, blog_finish_read.
        Documented Phase-1 requirement (Аналитика-стратегия §IV/§VII/§XII). -->
   <script src="/assets/analytics.js?v=5ec9830b17" defer></script>
-  <script src="/assets/reviews-carousel.js?v=640ff63a51" defer></script>
+  <script src="/assets/reviews-carousel.js?v=79d1f07dd8" defer></script>
   <link rel="stylesheet" href="/assets/partners.css?v=44d0a56749">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://krepko.es/uk/partners/#webpage","url":"https://krepko.es/uk/partners/","dateModified":"2026-12-13","inLanguage":"uk","isPartOf":{"@type":"WebSite","@id":"https://krepko.es/#website","name":"Krepko","url":"https://krepko.es/"},"name":"Партнерство з Krepko — Аліканте, документи й нотаріат","description":"Юристам, агенціям нерухомості, релокації та суміжним послугам: закриваємо документальну частину в Іспанії. Клієнт залишається ваш."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://krepko.es/uk/partners/#webpage","url":"https://krepko.es/uk/partners/","dateModified":"2026-12-28","inLanguage":"uk","isPartOf":{"@type":"WebSite","@id":"https://krepko.es/#website","name":"Krepko","url":"https://krepko.es/"},"name":"Партнерство з Krepko — Аліканте, документи й нотаріат","description":"Юристам, агенціям нерухомості, релокації та суміжним послугам: закриваємо документальну частину в Іспанії. Клієнт залишається ваш."}</script>
 <meta name="krepko-pulse" content="/api/p"><script src="/assets/pulse.js?v=87092227b9" defer></script><meta name="krepko-clarity" content="z3npvw3og1"><meta name="robots" content="max-image-preview:large"></head>
 <body data-skin="b">
   <a href="#main" class="skip-link">Перейти до вмісту</a>
@@ -427,7 +426,11 @@
       var lift = Math.max(0, r.top - headerH);
       slides.forEach(function (s, i) {
         var d = progress - i;
-        var op = 1 - Math.min(1, Math.abs(d) * 2.2);       /* быстрый кроссфейд */
+        /* 28.12.2026: было op = 1 - min(1, |d| * 2.2) — полная яркость лишь в ±4,5 %
+           шага, почти при любой прокрутке текст и поля бледные. Теперь плато:
+           слайд непрозрачен при |d| ≤ 0,3 (60 % шага), гаснет за 0,2 шага у середины */
+        var a = Math.abs(d);
+        var op = a <= 0.3 ? 1 : Math.max(0, 1 - (a - 0.3) / 0.2);
         s.style.opacity = Math.max(0, op);
         s.style.transform = 'translateY(' + (d * -18 - lift) + 'px)';
         s.style.pointerEvents = (i === idx) ? 'auto' : 'none';
