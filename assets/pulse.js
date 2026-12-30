@@ -98,6 +98,7 @@ scrollTimer = setTimeout(function () { scrollTimer = 0; onScroll(); }, 250);
 var INTERACTIVE = 'a,button,summary,input,select,textarea,label,[role="button"],[onclick],[tabindex]';
 var lastClicks = [];
 var wa = 0, exitKind = '';
+var briefHit = 0;
 function push(kind, label, target, el) {
 if (ev.length >= MAX_EV) return;
 ev.push({
@@ -119,6 +120,11 @@ return (el.tagName || '').toLowerCase() + cls;
 document.addEventListener('click', function (e) {
 var t = e.target;
 if (!t || !t.closest || e.isTrusted === false) return;
+var wb = t.closest('.wa-brief');
+if (wb && !t.closest('a[href]')) {
+if (!briefHit && t.closest('label,input')) { briefHit = 1; push('btn', '', 'brief', wb); }
+return;
+}
 var now = Date.now();
 lastClicks.push([now, e.clientX, e.clientY]);
 lastClicks = lastClicks.filter(function (c) { return now - c[0] < 1000; });
@@ -220,6 +226,10 @@ return r.host === location.host ? r.pathname : r.host;
 function send(final) {
 tick();
 onScroll();
+if (!seenSet['#brief']) {
+var wbx = document.querySelector('.wa-brief');
+if (wbx && wbx.offsetHeight > 0) { seenSet['#brief'] = 1; seen.push('#brief'); }
+}
 seq += 1;
 var payload = {
 v: 1,
