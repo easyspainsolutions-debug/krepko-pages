@@ -34,14 +34,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&amp;display=swap" rel="stylesheet" data-theme-fonts>
 <link rel="stylesheet" href="/assets/theme-b.css?v=4b1ff90eb3" data-theme-skin>
   <link rel="stylesheet" href="/assets/tokens.css?v=36d59b805f">
-  <link rel="stylesheet" href="/assets/light-scale.css?v=ce9ad9e7a3">
+  <link rel="stylesheet" href="/assets/light-scale.css?v=73d34f8f1c">
   <link rel="stylesheet" href="/assets/module-section.css?v=fbfdad5aaf">
   <link rel="stylesheet" href="/assets/module-cta.css?v=2fcdd48310">
   <link rel="stylesheet" href="/assets/sticky-cta.css?v=ed2f2ff198">
   <link rel="stylesheet" href="/assets/module-card.css?v=ad605dacca">
   <link rel="stylesheet" href="/assets/module-hero.css?v=1c4f9ba7a5">
   <link rel="stylesheet" href="/assets/module-process.css?v=064ec29531">
-  <link rel="stylesheet" href="/assets/site-nav.css?v=22a7300948">
+  <link rel="stylesheet" href="/assets/site-nav.css?v=8688e5a454">
   <script src="/assets/site-nav.js?v=7574035498" defer></script>
   <link rel="stylesheet" href="/assets/site-search.css?v=4f514c8e89">
   <script src="/assets/site-search.js?v=31d5cdcff6" defer></script>
@@ -50,7 +50,7 @@
   <link rel="stylesheet" href="/assets/krepko-base.css?v=35d4293d46">
   <link rel="stylesheet" href="/assets/desktop.css?v=8b8743c64a" media="(min-width: 900px)">
   <link rel="stylesheet" href="/assets/page-about.css?v=46294ac637">
-  <link rel="stylesheet" href="/assets/cookie-consent.css?v=ebd00da87c">
+  <link rel="stylesheet" href="/assets/cookie-consent.css?v=724fd3b8a1">
   <link rel="stylesheet" href="/assets/cursor.css?v=9d81d484c7">
   <link rel="stylesheet" href="/assets/no-underline.css?v=50bdbea6f9">
   <script src="/assets/cursor.js?v=bf0d6e8b67" defer></script>
@@ -62,7 +62,7 @@
   <script src="/assets/reviews-carousel.js?v=8f450f160f" defer></script>
   <link rel="preload" as="image" href="/assets/daniil.jpg" media="(max-width: 899px)" fetchpriority="high">
   <link rel="stylesheet" href="/assets/sell-head.css?v=f13b2fbddf">
-  <link rel="stylesheet" href="/assets/reviews-block.css?v=a985643544">
+  <link rel="stylesheet" href="/assets/reviews-block.css?v=63cf78fb38">
   <link rel="stylesheet" href="/assets/home-v3.css?v=14ad2afe60">
   <script src="/assets/home-redesign.js?v=eb4f871872" defer></script>
   <meta property="og:image:width" content="1200">
@@ -75,7 +75,18 @@
 <meta name="krepko-pulse" content="/api/p"><script src="/assets/pulse.js?v=ae367c3201" defer></script><meta name="krepko-clarity" content="z3npvw3og1"><meta name="robots" content="max-image-preview:large"></head>
 <body data-skin="b">
   <a href="#main" class="skip-link">Ir al contenido</a>
-<div class="topbar">
+<div class="cookie-consent" id="cookie-consent" hidden role="region" aria-label="Aviso sobre cookies" aria-live="polite" aria-atomic="true">
+  <div class="cookie-consent__inner">
+    <div class="cookie-consent__text">
+      <p class="cookie-consent__title">Este sitio usa cookies</p>
+      <p class="cookie-consent__desc">Analítica de terceros, sin publicidad. <a href="/es/cookies/">Política de cookies</a>.</p>
+    </div>
+    <div class="cookie-consent__actions">
+      <button class="cookie-consent__btn cookie-consent__btn--essential" type="button" data-consent="essential">Solo las necesarias</button>
+      <button class="cookie-consent__btn cookie-consent__btn--accept" type="button" data-consent="all">Aceptar todas</button>
+    </div>
+  </div>
+</div><div class="topbar">
   <div class="topbar__inner">
     <div class="topbar__contacts">
       <a class="topbar__item" href="mailto:hello@krepko.es">
@@ -787,18 +798,7 @@ Escribir por WhatsApp      </a>
     </div>
 
   </div>
-</footer><div class="cookie-consent" id="cookie-consent" hidden role="region" aria-label="Aviso sobre cookies" aria-live="polite" aria-atomic="true">
-  <div class="cookie-consent__inner">
-    <div class="cookie-consent__text">
-      <p class="cookie-consent__title">Este sitio usa cookies</p>
-      <p class="cookie-consent__desc">Analítica de terceros, sin publicidad. <a href="/es/cookies/">Política de cookies</a>.</p>
-    </div>
-    <div class="cookie-consent__actions">
-      <button class="cookie-consent__btn cookie-consent__btn--essential" type="button" data-consent="essential">Solo las necesarias</button>
-      <button class="cookie-consent__btn cookie-consent__btn--accept" type="button" data-consent="all">Aceptar todas</button>
-    </div>
-  </div>
-</div><div class="sticky-cta" id="sticky-cta" hidden>
+</footer><div class="sticky-cta" id="sticky-cta" hidden>
   <button class="sticky-cta__find" type="button" data-open-search aria-haspopup="dialog" aria-controls="site-search-dialog">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     Buscar

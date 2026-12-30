@@ -326,11 +326,17 @@
     /* маркер страницы в заготовке WhatsApp — битый адрес, с которого пришли
        (Kommo видит, какая ссылка устарела); без скрипта остаётся «krepko.es/».
        28.12.2026: кнопок четыре, по одной в блоке языка; путь берётся целиком,
-       с /uk/, /es/, /en/ — маркер «krepko.es/es/…», как на страницах языка */
+       с /uk/, /es/, /en/ — маркер «krepko.es/es/…», как на страницах языка.
+       30.12.2026: location.pathname уже закодирован, encodeURI кодировал его
+       второй раз («%D0%BD» → «%25D0%25BD», в чат приходил «krepko.es/%D0%BD…»),
+       а «&» и «+» рвали параметр text. Путь раскодируем и кодируем как часть
+       параметра; «/» оставляем читаемыми. */
     (function () {
       var b = document.querySelectorAll('.btn');
       var p = location.pathname.replace(/^\/+/, '');
-      for (var i = 0; p && i < b.length; i++) b[i].href = b[i].href.replace(/krepko\.es\/$/, 'krepko.es/' + encodeURI(p));
+      try { p = decodeURIComponent(p); } catch (e) {}
+      p = encodeURIComponent(p).replace(/%2F/gi, '/');
+      for (var i = 0; p && i < b.length; i++) b[i].href = b[i].href.replace(/krepko\.es\/$/, 'krepko.es/' + p);
     })();
   </script>
 </body>

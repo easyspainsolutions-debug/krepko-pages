@@ -14,20 +14,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="/assets/tokens.css?v=36d59b805f">
-  <link rel="stylesheet" href="/assets/light-scale.css?v=ce9ad9e7a3">
+  <link rel="stylesheet" href="/assets/light-scale.css?v=73d34f8f1c">
   <link rel="stylesheet" href="/assets/module-section.css?v=fbfdad5aaf">
   <link rel="stylesheet" href="/assets/module-cta.css?v=2fcdd48310">
   <link rel="stylesheet" href="/assets/module-card.css?v=ad605dacca">
   <link rel="stylesheet" href="/assets/module-hero.css?v=1c4f9ba7a5">
   <link rel="stylesheet" href="/assets/module-process.css?v=064ec29531">
-  <link rel="stylesheet" href="/assets/site-nav.css?v=22a7300948">
+  <link rel="stylesheet" href="/assets/site-nav.css?v=8688e5a454">
   <link rel="stylesheet" href="/assets/site-search.css?v=4f514c8e89">
   <link rel="stylesheet" href="/assets/site-footer.css?v=6a813b5825">
   <link rel="stylesheet" href="/assets/a11y.css?v=00d6d182f2">
   <link rel="stylesheet" href="/assets/krepko-base.css?v=35d4293d46">
   <link rel="stylesheet" href="/assets/desktop.css?v=8b8743c64a" media="(min-width: 900px)">
   <link rel="stylesheet" href="/assets/page-about.css?v=46294ac637">
-  <link rel="stylesheet" href="/assets/cookie-consent.css?v=ebd00da87c">
+  <link rel="stylesheet" href="/assets/cookie-consent.css?v=724fd3b8a1">
   <link rel="stylesheet" href="/assets/page-legal.css?v=e9738a2840">
   <link rel="stylesheet" href="/assets/cursor.css?v=9d81d484c7">
   <script src="/assets/cookie-consent.js?v=a19ff376cf" defer></script>
@@ -65,6 +65,18 @@
 <meta name="krepko-pulse" content="/api/p"><script src="/assets/pulse.js?v=ae367c3201" defer></script><meta name="krepko-clarity" content="z3npvw3og1"></head>
 <body data-skin="b">
   <a href="#main" class="skip-link">Перейти к содержимому</a>
+<div class="cookie-consent" id="cookie-consent" hidden role="region" aria-label="Уведомление о cookies" aria-live="polite" aria-atomic="true">
+  <div class="cookie-consent__inner">
+    <div class="cookie-consent__text">
+      <p class="cookie-consent__title">Сайт использует cookies</p>
+      <p class="cookie-consent__desc">Сторонняя аналитика, без рекламы. <a href="/cookies/">Политика cookies</a>.</p>
+    </div>
+    <div class="cookie-consent__actions">
+      <button class="cookie-consent__btn cookie-consent__btn--essential" type="button" data-consent="essential">Только необходимые</button>
+      <button class="cookie-consent__btn cookie-consent__btn--accept" type="button" data-consent="all">Принять все</button>
+    </div>
+  </div>
+</div>
   <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar" id="scroll-progress-bar"></span></div>
 <div class="topbar">
   <div class="topbar__inner">
@@ -553,9 +565,9 @@
       <div class="site-footer__legalmeta">
         <div class="site-footer__meta">© 2026 Krepko</div>
         <nav class="site-footer__legal" aria-label="Юридическая информация">
-          <a href="/aviso-legal/">Aviso legal</a>
-          <a href="/privacidad/">Privacidad</a>
-          <a href="/terminos/">Términos</a>
+          <a href="/aviso-legal/"><span lang="es">Aviso legal</span></a>
+          <a href="/privacidad/"><span lang="es">Privacidad</span></a>
+          <a href="/terminos/"><span lang="es">Términos</span></a>
           <a href="/cookies/">Cookies</a>
 <a href="/uk/terminos/" hreflang="uk" lang="uk">Українська</a>
 <a href="/es/terminos/" hreflang="es" lang="es">Español</a>
@@ -567,18 +579,6 @@
   </div>
 </footer>
 
-<div class="cookie-consent" id="cookie-consent" hidden role="region" aria-label="Уведомление о cookies" aria-live="polite" aria-atomic="true">
-  <div class="cookie-consent__inner">
-    <div class="cookie-consent__text">
-      <p class="cookie-consent__title">Сайт использует cookies</p>
-      <p class="cookie-consent__desc">Сторонняя аналитика, без рекламы. <a href="/cookies/">Политика cookies</a>.</p>
-    </div>
-    <div class="cookie-consent__actions">
-      <button class="cookie-consent__btn cookie-consent__btn--essential" type="button" data-consent="essential">Только необходимые</button>
-      <button class="cookie-consent__btn cookie-consent__btn--accept" type="button" data-consent="all">Принять все</button>
-    </div>
-  </div>
-</div>
 <div class="sticky-cta" id="sticky-cta" hidden>
   <button class="sticky-cta__find" type="button" data-open-search aria-haspopup="dialog" aria-controls="site-search-dialog">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>

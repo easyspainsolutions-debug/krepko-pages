@@ -6,16 +6,25 @@ var ES = LANG === 'es', EN = LANG === 'en';
 (function () {
 var box = document.querySelector('[data-deadline]');
 if (!box) return;
-var target = new Date(box.getAttribute('data-deadline') + 'T00:00:00');
-if (isNaN(target)) return;
-if (new Date() - target >= 86400000) {
+var dm = /^(\d{4})-(\d{2})-(\d{2})$/.exec(box.getAttribute('data-deadline') || '');
+if (!dm || dm[2] < 1 || dm[2] > 12 || dm[3] < 1 || dm[3] > 31) return;
+function madridToday(now) {
+try {
+var p = {};
+new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Madrid', year: 'numeric', month: 'numeric', day: 'numeric' })
+.formatToParts(now).forEach(function (x) { p[x.type] = +x.value; });
+if (p.year && p.month && p.day) return Date.UTC(p.year, p.month - 1, p.day);
+} catch (e) {}
+return Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+}
+var days = Math.round((Date.UTC(+dm[1], dm[2] - 1, +dm[3]) - madridToday(new Date())) / 86400000);
+if (days < 0) {
 box.hidden = true;
 box.style.display = 'none';
 return;
 }
 var out = box.querySelector('[data-deadline-count]');
 if (!out) return;
-var days = Math.ceil((target - new Date()) / 86400000);
 if (days <= 0) {
 out.textContent = ES ? 'hoy es el último día' : EN ? 'today is the last day'
 : UK ? 'сьогодні останній день' : 'сегодня последний день';
@@ -340,6 +349,14 @@ if (html != null) e.innerHTML = html;
 return e;
 }
 var answers = {}, step = 0;
+var fromClick = false;
+function takeFocus(node) {
+if (!fromClick || !node) return;
+var a = document.activeElement;
+if (a && a !== document.body && !thread.contains(a)) return;
+node.tabIndex = -1;
+node.focus();
+}
 function afterTyping(delay, done) {
 if (reduce) { done(); return; }
 var typing = el('div', 'rfinder__typing rfinder__in',
@@ -362,6 +379,7 @@ b.type = 'button';
 var lonely = idx === q.opts.length - 1 && q.opts.length % 2 === 1;
 if (o.t.length > 20 || lonely) b.classList.add('rfinder__opt--wide');
 b.addEventListener('click', function () {
+fromClick = true;
 answers[q.key] = o.v;
 opts.remove();
 thread.appendChild(el('div', 'rfinder__said rfinder__in', '<span>' + o.t + '</span>'));
@@ -372,6 +390,7 @@ else finish();
 opts.appendChild(b);
 });
 thread.appendChild(opts);
+takeFocus(row.querySelector('.rfinder__bubble'));
 });
 }
 function finish() {
@@ -398,8 +417,10 @@ TXT.cta + '</a>' +
 '</div>');
 thread.appendChild(box);
 thread.appendChild(el('p', 'rfinder__disclaimer', TXT.disclaimer));
+takeFocus(box.querySelector('.rfinder__route'));
 try { document.dispatchEvent(new Event('krepko:wa-buttons')); } catch (e) {}
 box.querySelector('.rfinder__restart').addEventListener('click', function () {
+fromClick = true;
 thread.innerHTML = '';
 try { document.dispatchEvent(new Event('krepko:wa-buttons')); } catch (e) {}
 answers = {};

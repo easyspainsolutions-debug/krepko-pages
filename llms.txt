@@ -182,9 +182,9 @@ Services: [notarial procedures](https://krepko.es/en/notario/), [documents from 
 
 ### Нотариус
 
-- [Нотариус в Испании на русском — доверенности, акты](https://krepko.es/notario/) — Доверенности, согласия, акты у испанского нотариуса: составляем текст, согласуем, переводим на подписании, оформляем апостиль и доставку. По всей Испании.
+- [Нотариус в Испании на русском — доверенности, акты](https://krepko.es/notario/) — Доверенности, согласия, акты у испанского нотариуса: составляем текст, согласовываем, переводим на подписании, оформляем апостиль и доставку. По всей Испании.
 - [Доверенность на родном языке у нотариуса в Испании](https://krepko.es/notario/doverennost-na-rodnom-yazyke/) — Доверенность для любой страны, кроме Испании: текст сразу на нужном вам языке, подписание у испанского нотариуса, апостиль и отправка оригинала.
-- [Генеральная доверенность в Испании на русском](https://krepko.es/notario/doverennost-generalnaya/) — Генеральная доверенность у испанского нотариуса: готовим текст под вашу задачу, согласуем с нотариусом, переводим на подписании, ставим апостиль.
+- [Генеральная доверенность в Испании на русском](https://krepko.es/notario/doverennost-generalnaya/) — Генеральная доверенность у испанского нотариуса: готовим текст под вашу задачу, согласовываем с нотариусом, переводим на подписании, ставим апостиль.
 - [Доверенность на представление интересов в Испании](https://krepko.es/notario/doverennost-na-predstavlenie-interesov/) — Доверенность на представление интересов в госорганах и организациях Испании: готовим текст под задачу, переводим, у нотариуса — с представителем.
 - [Доверенность на автомобиль в Испании на русском](https://krepko.es/notario/doverennost-na-avtomobil/) — Доверенность на автомобиль — продажа, покупка, DGT, штрафы: готовим текст, переводим, сопровождаем у нотариуса. Представитель действует без вашего визита.
 - [Доверенность на банковский счёт в Испании на русском](https://krepko.es/notario/doverennost-na-bank/) — Доверенность на банковский счёт — открыть, закрыть, платежи, выписки: готовим текст, переводим на подписании, ставим апостиль, если счёт за границей.
@@ -195,7 +195,7 @@ Services: [notarial procedures](https://krepko.es/en/notario/), [documents from 
 - [Доверенность для юридических лиц в Испании на русском](https://krepko.es/notario/doverennost-dlya-yuridicheskih-lits/) — Доверенность от компании на представителя в Испании — банки, налоговая, реестры: готовим текст под полномочия, переводим, сопровождаем у нотариуса.
 - [Отозвать доверенность в Испании на русском](https://krepko.es/notario/otozvat-doverennost/) — Отзыв доверенности: готовим акт отзыва, сопровождаем у нотариуса, уведомляем представителя и организации, где доверенность работала.
 - [Доверенность для России у нотариуса в Испании](https://krepko.es/notario/doverennost-dlya-rossii/) — Доверенность в Испании для России: готовим текст на испанском и русском, сопровождаем подписание, ставим апостиль и отправляем оригинал в Россию.
-- [Личное заявление у нотариуса в Испании на русском](https://krepko.es/notario/lichnoe-zayavlenie/) — Личное заявление с нотариальным заверением: пишем текст на вашем языке, согласуем с нотариусом, ставим апостиль, отправляем адресату.
+- [Личное заявление у нотариуса в Испании на русском](https://krepko.es/notario/lichnoe-zayavlenie/) — Личное заявление с нотариальным заверением: пишем текст на вашем языке, согласовываем с нотариусом, ставим апостиль, отправляем адресату.
 - [Нотариальное согласие в Испании на русском](https://krepko.es/notario/notarialnoe-soglasie/) — Нотариальное согласие под требование организации: готовим текст, у нотариуса — с представителем и переводом, ставим апостиль — от черновика до отправки.
 - [Согласие супруга в Испании на русском](https://krepko.es/notario/soglasie-supruga/) — Согласие супруга на сделку с общим имуществом: готовим текст под конкретную сделку, переводим, сопровождаем у нотариуса, ставим апостиль при нужде.
 - [Согласие на выезд ребёнка за границу у нотариуса](https://krepko.es/notario/soglasie-na-vyezd-rebenka/) — Согласие на выезд ребёнка из Испании с одним родителем или сопровождающим: текст на нужном языке, один визит, апостиль, если нужен. Платите по факту подписания.
@@ -206,7 +206,7 @@ Services: [notarial procedures](https://krepko.es/en/notario/), [documents from 
 - [Финансовые гарантии для визы и учёбы на русском](https://krepko.es/notario/finansovye-garantii/) — Подтверждение финансовых гарантий для визы или учёбы: готовим текст под требования организации, у нотариуса — с представителем, ставим апостиль.
 - [Аффидевит в Испании на русском](https://krepko.es/notario/affidevit/) — Аффидевит у испанского нотариуса для иностранных инстанций: текст сразу на нужном вам языке, подписание с представителем, затем апостиль и отправка адресату.
 - [Заявление под присягой в Испании (declaración jurada)](https://krepko.es/notario/deklaraciya/) — Заявление под присягой для испанских органов и организаций: готовим текст под требование, переводим, у нотариуса — с представителем, подаём по назначению.
-- [Заключение брака в Испании на русском](https://krepko.es/notario/zaklyuchenie-braka/) — Заключение брака в Испании, и если партнёр за границей: собираем досье, документы из Украины с апостилем, делаем присяжный перевод, записываем к нотариусу.
+- [Заключение брака в Испании на русском](https://krepko.es/notario/zaklyuchenie-braka/) — Заключение брака в Испании, и если партнёр за границей: собираем досье, документы из Украины с апостилем, делаем присяжный перевод, готовим подписание.
 - [Доверенность на заключение брака в Испании на русском](https://krepko.es/notario/doverennost-na-brak/) — Доверенность на брак у нотариуса в Испании, если вы не можете прийти на свою свадьбу: готовим текст на вашем языке, сопровождаем подписание, ставим апостиль.
 - [Фактический союз в Испании (pareja de hecho) на русском](https://krepko.es/notario/pareja-de-hecho/) — Фактический союз (pareja de hecho): проверяем требования региона, собираем документы, переводим, сопровождаем акт у нотариуса, регистрируем союз.
 - [Брачный договор в Испании на русском](https://krepko.es/notario/brachnyj-dogovor/) — Брачный договор в Испании: подбираем режим имущества, готовим договор, переводим на подписании у нотариуса, регистрируем — до брака или в браке.
@@ -393,7 +393,7 @@ Services: [notarial procedures](https://krepko.es/en/notario/), [documents from 
 ### Легализация
 
 - [Апостиль и заверение документов в Испании](https://krepko.es/legalizacion/) — Апостиль на испанские документы, заверение копий и подписей: готовим, подаём и возвращаем оригинал. Срок ставит нотариальная коллегия, есть срочная подача.
-- [Апостиль на испанский документ на русском](https://krepko.es/legalizacion/apostil-ispania/) — Апостиль на испанский документ для подачи за границей: проверяем, нужен ли он, подаём в нужный орган и возвращаем оригинал. Обычно 3–4 рабочих дня.
+- [Апостиль на испанский документ на русском](https://krepko.es/legalizacion/apostil-ispania/) — Апостиль на испанский документ для подачи за границей: проверяем, нужен ли он, подаём в нужный орган и возвращаем оригинал. Обычно 1–3 рабочих дня.
 - [Справка о несудимости из Испании с апостилем на русском](https://krepko.es/legalizacion/spravka-o-nesudimosti-iz-ispanii/) — Испанская справка о несудимости для подачи за границей: подаём заявление в Минюст через представителя и оформляем апостиль. Можно, даже если вы уже уехали.
 - [Заверение подписи у нотариуса в Испании на русском](https://krepko.es/legalizacion/zaverenie-podpisi-na-dokumente/) — Заверение подписи у испанского нотариуса на документе на вашем языке: готовим текст, сопровождаем подписание, ставим апостиль и отправляем куда нужно.
 - [Заверение копии испанского документа на русском](https://krepko.es/legalizacion/zaverenie-kopii-ispanskogo/) — Нотариальное заверение копии испанского документа: нотариус сверяет копию с оригиналом, а для заграницы ставим апостиль. Готовим и проводим заверение.
@@ -582,6 +582,7 @@ Services: [notarial procedures](https://krepko.es/en/notario/), [documents from 
 
 ### Українська версія
 
+- [Усі сторінки українською — llms.txt](https://krepko.es/uk/llms.txt)
 - [Krepko — нотаріус, посвідка, документи в Іспанії](https://krepko.es/uk/) — Krepko — супровід в Іспанії російською та українською: нотаріус, посвідка, документи. Спеціаліст відповість за 15 хвилин, щодня з 9 до 20.
 - [Нотаріус в Іспанії українською — довіреності, акти](https://krepko.es/uk/notario/) — Довіреності, згоди, акти в іспанського нотаріуса: складаємо текст, погоджуємо, перекладаємо на підписанні, оформлюємо апостиль і доставку. По всій Іспанії.
 - [Документи з України — отримати, не виїжджаючи з Іспанії](https://krepko.es/uk/ukraina/) — Довідки, свідоцтва, довіреності та інші документи з України — з апостилем і перекладом, готові до подання в Іспанії. Без вашої поїздки.
@@ -597,6 +598,7 @@ Services: [notarial procedures](https://krepko.es/en/notario/), [documents from 
 
 ### Versión en español
 
+- [Todas las páginas en español — llms.txt](https://krepko.es/es/llms.txt)
 - [Krepko (krepko.es) — trámites en España, en ruso y ucraniano](https://krepko.es/es/) — Krepko: firmas ante notario, extranjería, documentos de Ucrania e impuestos en España. Preparamos los documentos y le atendemos en ruso o en ucraniano.
 - [Firmas ante notario en España, en ruso: poderes y actas](https://krepko.es/es/notario/) — Poderes, consentimientos y actas ante notario: borrador, revisión con la notaría, traducción en la firma, apostilla y envío. En toda España.
 - [Documentos de Ucrania: obtenerlos sin salir de España](https://krepko.es/es/ukraina/) — Certificados, poderes y otros documentos de Ucrania, con apostilla y traducción, listos para presentar en España. Pedido y entrega sin que usted viaje.
@@ -612,6 +614,7 @@ Services: [notarial procedures](https://krepko.es/en/notario/), [documents from 
 
 ### English version
 
+- [All pages in English — llms.txt](https://krepko.es/en/llms.txt)
 - [Krepko (krepko.es) — paperwork in Spain, in Russian and Ukrainian](https://krepko.es/en/) — Krepko: notary signings, immigration paperwork, documents from Ukraine and taxes in Spain. We prepare the documents and assist you in Russian or Ukrainian.
 - [Notary signings in Spain, in Russian: powers of attorney](https://krepko.es/en/notario/) — Powers of attorney, consents, deeds before a Spanish notary: we draft and agree the text, translate at signing, arrange apostille and delivery. Across Spain.
 - [Documents from Ukraine — get them without leaving Spain](https://krepko.es/en/ukraina/) — Certificates, powers of attorney and other documents from Ukraine, with apostille and translation, ready to submit in Spain. Ordered and received remotely.
