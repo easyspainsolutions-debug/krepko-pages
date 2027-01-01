@@ -145,7 +145,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/"/>
@@ -3433,6 +3433,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
+    <loc>https://krepko.es/tramites/homologacion-diploma/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/tramites/homologacion-diploma/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/tramites/zapis-v-shkolu/</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
@@ -3511,7 +3522,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/homologacion-bachillerato/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-bachillerato/"/>
@@ -3720,7 +3731,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/homologacion-bachillerato/barcelona/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-bachillerato/barcelona/"/>
@@ -3731,7 +3742,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/homologacion-bachillerato/valencia/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-bachillerato/valencia/"/>
@@ -3742,7 +3753,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/homologacion-bachillerato/madrid/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-bachillerato/madrid/"/>
@@ -3753,7 +3764,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/homologacion-bachillerato/alicante/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-bachillerato/alicante/"/>
@@ -3764,7 +3775,7 @@
   </url>
   <url>
     <loc>https://krepko.es/tramites/homologacion-bachillerato/murcia/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-bachillerato/murcia/"/>
@@ -3918,7 +3929,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/"/>
@@ -7173,6 +7184,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
+    <loc>https://krepko.es/uk/tramites/homologacion-diploma/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/tramites/homologacion-diploma/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/uk/tramites/zapis-v-shkolu/</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
@@ -7251,7 +7273,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/tramites/homologacion-bachillerato/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-bachillerato/"/>
@@ -7614,7 +7636,7 @@
   </url>
   <url>
     <loc>https://krepko.es/uk/ukraina/diplom-apostil/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/diplom-apostil/"/>
@@ -7900,7 +7922,7 @@
   </url>
   <url>
     <loc>https://krepko.es/ukraina/diplom-apostil/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/diplom-apostil/"/>
@@ -8175,7 +8197,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/"/>
@@ -11430,6 +11452,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
+    <loc>https://krepko.es/es/tramites/homologacion-diploma/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/tramites/homologacion-diploma/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/es/tramites/zapis-v-shkolu/</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
@@ -11508,7 +11541,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/tramites/homologacion-bachillerato/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-bachillerato/"/>
@@ -11871,7 +11904,7 @@
   </url>
   <url>
     <loc>https://krepko.es/es/ukraina/diplom-apostil/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/diplom-apostil/"/>
@@ -12201,7 +12234,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/"/>
@@ -15456,6 +15489,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/migracion/grazhdanstvo-rebenku/"/>
   </url>
   <url>
+    <loc>https://krepko.es/en/tramites/homologacion-diploma/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://krepko.es/uk/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://krepko.es/es/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://krepko.es/en/tramites/homologacion-diploma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krepko.es/tramites/homologacion-diploma/"/>
+  </url>
+  <url>
     <loc>https://krepko.es/en/tramites/zapis-v-shkolu/</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
@@ -15534,7 +15578,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/tramites/homologacion-bachillerato/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/tramites/homologacion-bachillerato/"/>
@@ -15897,7 +15941,7 @@
   </url>
   <url>
     <loc>https://krepko.es/en/ukraina/diplom-apostil/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="ru" href="https://krepko.es/ukraina/diplom-apostil/"/>
